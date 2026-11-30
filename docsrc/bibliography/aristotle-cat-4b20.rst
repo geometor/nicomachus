@@ -2,7 +2,7 @@
 :year: -335
 :year_label: ca. 335 BCE
 :citation_key: aristotle_cat_4b20
-:description: Aristotle — Categories & Posterior Analytics (c. 335 BCE) - Citation Key: aristotle:cat:4b20 | Locus: ``Cat. 6, 4b20–5b10; Cat. 12, 14a29; Anal. Post. I.27, 87a31 (`geometor/aristotle`)`` - Significance…
+:description: Aristotle — Categories & Posterior Analytics (c. 335 BCE) - Citation Key: aristotle:cat:4b20 | Locus: Cat. 6, 4b20–5b10; Cat. 12, 14a29; Anal. Post. I.27, 87a31 (`geometor/aristotle`) - Significance…
 
 .. _cite-aristotle-cat-4b20:
 
