@@ -17,25 +17,9 @@ Nicomachus of Gerasa
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/cube-most-perfect-proportion.svg
-         :alt: Cube and most perfect musical proportion in Nicomachus
-         :target: introductio_arithmetica/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Hoche 1866 & D'Ooge 1926 · Books I–II · Boethius Parallel
-
-      **Introduction to Arithmetic (*Ἀριθμητικὴ Εἰσαγωγή*)** — Surveys the classification of even, odd, and perfect numbers (via the Sieve of Eratosthenes), the five species of inequality unfolded from equality, polygonal and solid figurate numbers, and the ten Neo-Pythagorean means culminating in the *most perfect* musical proportion.
-
-      .. container:: home-actions
-
-         * :doc:`Open Introduction to Arithmetic → <introductio_arithmetica/index>`
-         * :doc:`Book I (Number & Ratio) → <introductio_arithmetica/book_01/index>`
-         * :doc:`Book II (Figurate & Means) → <introductio_arithmetica/book_02/index>`
+.. card:: introductio_arithmetica/index
+   :layout: hero
+   :highlights: Book I (Number & Ratio) <introductio_arithmetica/book_01/index>, Book II (Figurate & Means) <introductio_arithmetica/book_02/index>
 
 Key Features
 ------------

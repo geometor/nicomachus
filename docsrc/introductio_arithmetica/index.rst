@@ -14,6 +14,9 @@
 :hero: /_static/figures/quadrivium-tetrad.svg
 :tracks: English: index | Greek: title-el
 :excerpt: Nicomachus's foundational Neo-Pythagorean treatise on the quadrivium, ratio unfolding, figurate numbers, arithmetic gnomons, and harmonic proportion.
+:kicker: Hoche 1866 & D'Ooge 1926 · Books I–II · Boethius Parallel
+:description: Surveys the classification of even, odd, and perfect numbers (via the Sieve of Eratosthenes), the five species of inequality unfolded from equality, polygonal.
+:card_image: _static/figures/cube-most-perfect-proportion.svg
 
 .. _introductio-arithmetica:
 .. _introductio-arithmetica-index:
