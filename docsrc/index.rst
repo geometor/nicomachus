@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <introductio_arithmetica/people/index>` — Nicomachus, Pythagoras, Plato, Eratosthenes, Boethius, Hoche, and D'Ooge
-      * :doc:`Concordance <introductio_arithmetica/concordance>` & :doc:`Bibliography <introductio_arithmetica/bibliography>` — Hoche–D'Ooge–Boethius mapping and critical editions
+      * :doc:`Concordance <introductio_arithmetica/concordance>` & :doc:`Bibliography </bibliography/index>` — Hoche–D'Ooge–Boethius mapping and critical editions
       * :doc:`Glossary <introductio_arithmetica/glossary>` — Greek arithmetic, ratio, and harmonic terminology
 
    .. container:: home-col
@@ -76,3 +76,5 @@ Reference & Project
    log/index
    changelog
    modules/index
+   concordance
+   bibliography/index
