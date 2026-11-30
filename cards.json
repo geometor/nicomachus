@@ -27,6 +27,265 @@
         "about-index"
       ]
     },
+    "bibliography/archytas-dk47b1": {
+      "id": "bibliography/archytas-dk47b1",
+      "docname": "bibliography/archytas-dk47b1",
+      "type": "reference",
+      "title": "Archytas of Tarentum — Harmonics, Fragment B1 & B2 (DK 47 B1–B2) (c. 390 BCE)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/archytas-dk47b1.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Archytas of Tarentum — Harmonics, Fragment B1 & B2 (DK 47 B1–B2) (c. 390 BCE) - Citation Key: archytas:dk47b1 | Locus: apud Nicomachum I.3.4 (Hoche pp. 6–7) & Porphyry In Ptol. Harm. - Significance: Authentic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Archytas of Tarentum — Harmonics, Fragment B1 & B2 (DK 47 B1–B2) (c. 390 BCE)",
+      "facets": {
+        "year": "-390",
+        "year_sort": -390,
+        "year_label": "ca. 390 BCE",
+        "year_display": "ca. 390 BCE"
+      },
+      "bib": {
+        "citation_key": "archytas_dk47b1"
+      },
+      "labels": [
+        "cite-archytas-dk47b1"
+      ]
+    },
+    "bibliography/aristotle-cat-4b20": {
+      "id": "bibliography/aristotle-cat-4b20",
+      "docname": "bibliography/aristotle-cat-4b20",
+      "type": "reference",
+      "title": "Aristotle — Categories & Posterior Analytics (c. 335 BCE)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/aristotle-cat-4b20.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Aristotle — Categories & Posterior Analytics (c. 335 BCE) - Citation Key: aristotle:cat:4b20 | Locus: Cat. 6, 4b20–5b10; Cat. 12, 14a29; Anal. Post. I.27, 87a31 (`geometor/aristotle`) - Significance…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Aristotle — Categories & Posterior Analytics (c. 335 BCE)",
+      "facets": {
+        "year": "-335",
+        "year_sort": -335,
+        "year_label": "ca. 335 BCE",
+        "year_display": "ca. 335 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_cat_4b20"
+      },
+      "labels": [
+        "cite-aristotle-cat-4b20"
+      ]
+    },
+    "bibliography/dooge-1926": {
+      "id": "bibliography/dooge-1926",
+      "docname": "bibliography/dooge-1926",
+      "type": "reference",
+      "title": "Martin Luther D’Ooge (trans.), with F. E. Robbins & L. C. Karpinski — Nicomachus of Gerasa: Introduction to Arithmetic (1926)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/dooge-1926.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Martin Luther D’Ooge (trans.), with F. E. Robbins & L. C. Karpinski — Nicomachus of Gerasa: Introduction to Arithmetic (1926) - Citation Key: dooge:1926 | Locus: New York: Macmillan / University of Michigan…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Martin Luther D’Ooge (trans.), with F. E. Robbins & L. C. Karpinski — Nicomachus of Gerasa: Introduction to Arithmetic (1926)",
+      "facets": {
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "dooge_1926"
+      },
+      "labels": [
+        "cite-dooge-1926"
+      ]
+    },
+    "bibliography/euclid-elements-vii-ix": {
+      "id": "bibliography/euclid-elements-vii-ix",
+      "docname": "bibliography/euclid-elements-vii-ix",
+      "type": "reference",
+      "title": "Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/euclid-elements-vii-ix.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE) - Citation Key: euclid:elements:vii-ix | Locus: VI.13, VII.1–2, VII.Def.22, IX.20, IX.35–36 (`geometor/euclid`, `geometor/elements`)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_elements_vii_ix"
+      },
+      "labels": [
+        "cite-euclid-elements-vii-ix"
+      ]
+    },
+    "bibliography/heath-hgm-1921": {
+      "id": "bibliography/heath-hgm-1921",
+      "docname": "bibliography/heath-hgm-1921",
+      "type": "reference",
+      "title": "Sir Thomas Little Heath — A History of Greek Mathematics, Vol. I: From Thales to Euclid (1921)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/heath-hgm-1921.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Sir Thomas Little Heath — A History of Greek Mathematics, Vol. I: From Thales to Euclid (1921) - Citation Key: heath:hgm:1921 | Locus: Oxford: Clarendon Press, 1921 (pp. 97–115) - Significance: Authoritative…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Sir Thomas Little Heath — A History of Greek Mathematics, Vol. I: From Thales to Euclid (1921)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1921"
+      },
+      "bib": {
+        "citation_key": "heath_hgm_1921"
+      },
+      "labels": [
+        "cite-heath-hgm-1921"
+      ]
+    },
+    "bibliography/hoche-1866": {
+      "id": "bibliography/hoche-1866",
+      "docname": "bibliography/hoche-1866",
+      "type": "reference",
+      "title": "Nicomachus of Gerasa (ed. Richard Hoche) — Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II (1866)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/hoche-1866.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Nicomachus of Gerasa (ed. Richard Hoche) — Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II (1866) - Citation Key: hoche:1866 | Locus: Leipzig: B. G. Teubner, 1866 (pp. i–xi, 1–147; CTS…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Nicomachus of Gerasa (ed. Richard Hoche) — Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II (1866)",
+      "facets": {
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE",
+        "edition_year": "1866"
+      },
+      "bib": {
+        "citation_key": "hoche_1866"
+      },
+      "labels": [
+        "cite-hoche-1866"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/nicomachus/bibliography/",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Works cited and referenced inside the original treatises (through 120).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/plato-epinomis-991d-992a": {
+      "id": "bibliography/plato-epinomis-991d-992a",
+      "docname": "bibliography/plato-epinomis-991d-992a",
+      "type": "reference",
+      "title": "Plato (or Philip of Opus) — Epinomis (c. 347 BCE)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/plato-epinomis-991d-992a.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Plato (or Philip of Opus) — Epinomis (c. 347 BCE) - Citation Key: plato:epinomis:991d-992a | Locus: 991d–992a - Significance: Quoted by Nicomachus at I.3.5 on the ‘single natural bond’ (δεσμὸς πεφυκώς) uniting…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Plato (or Philip of Opus) — Epinomis (c. 347 BCE)",
+      "facets": {
+        "year": "-347",
+        "year_sort": -347,
+        "year_label": "ca. 347 BCE",
+        "year_display": "ca. 347 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_epinomis_991d_992a"
+      },
+      "labels": [
+        "cite-plato-epinomis-991d-992a"
+      ]
+    },
+    "bibliography/plato-rep-vii-525a-534e": {
+      "id": "bibliography/plato-rep-vii-525a-534e",
+      "docname": "bibliography/plato-rep-vii-525a-534e",
+      "type": "reference",
+      "title": "Plato — Republic (c. 375 BCE)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/plato-rep-vii-525a-534e.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Plato — Republic (c. 375 BCE) - Citation Key: plato:rep:vii-525a-534e | Locus: VII, 525a–534e & VIII, 546b–c (`geometor/plato`) - Significance: Quoted by Nicomachus at I.3.7 (527d–e: purifying the ‘eye of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Plato — Republic (c. 375 BCE)",
+      "facets": {
+        "year": "-375",
+        "year_sort": -375,
+        "year_label": "ca. 375 BCE",
+        "year_display": "ca. 375 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_rep_vii_525a_534e"
+      },
+      "labels": [
+        "cite-plato-rep-vii-525a-534e"
+      ]
+    },
+    "bibliography/plato-timaeus-27d-36d": {
+      "id": "bibliography/plato-timaeus-27d-36d",
+      "docname": "bibliography/plato-timaeus-27d-36d",
+      "type": "reference",
+      "title": "Plato — Timaeus (c. 360 BCE)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/plato-timaeus-27d-36d.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Plato — Timaeus (c. 360 BCE) - Citation Key: plato:timaeus:27d-36d | Locus: 27d–28a, 31b–32c, 35a–36d (`geometor/plato`) - Significance: Quoted verbatim by Nicomachus at I.2.3 (27d: eternal Being vs.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Plato — Timaeus (c. 360 BCE)",
+      "facets": {
+        "year": "-360",
+        "year_sort": -360,
+        "year_label": "ca. 360 BCE",
+        "year_display": "ca. 360 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_timaeus_27d_36d"
+      },
+      "labels": [
+        "cite-plato-timaeus-27d-36d"
+      ]
+    },
+    "bibliography/theon-hiller-1878": {
+      "id": "bibliography/theon-hiller-1878",
+      "docname": "bibliography/theon-hiller-1878",
+      "type": "reference",
+      "title": "Theon of Smyrna (ed. Eduard Hiller) — Expositio Rerum Mathematicarum ad Legendum Platonem Utilium (2nd cent. CE / ed. 1878)",
+      "url": "https://geometor.github.io/nicomachus/bibliography/theon-hiller-1878.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Theon of Smyrna (ed. Eduard Hiller) — Expositio Rerum Mathematicarum ad Legendum Platonem Utilium (2nd cent. CE / ed. 1878) - Citation Key: theon:hiller:1878 | Locus: Leipzig: B. G. Teubner, 1878 (pp. 107–111 on…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Theon of Smyrna (ed. Eduard Hiller) — Expositio Rerum Mathematicarum ad Legendum Platonem Utilium (2nd cent. CE / ed. 1878)",
+      "facets": {
+        "year": "120",
+        "year_sort": 120,
+        "year_label": "ca. 120 CE",
+        "year_display": "ca. 120 CE",
+        "edition_year": "1878"
+      },
+      "bib": {
+        "citation_key": "theon_hiller_1878"
+      },
+      "labels": [
+        "cite-theon-hiller-1878"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -38,6 +297,24 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/nicomachus/concordance.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following nicomachus.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "nicomachus-concordance",
+        "cite-pappus-synagoge-iii",
+        "cite-proclus-in-euclid-35-37",
+        "cite-aquinas-in-boethium-trinitate"
+      ]
     },
     "demos/index": {
       "id": "demos/index",
@@ -67,38 +344,6 @@
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "Nicomachus of Gerasa Medallion"
-    },
-    "introductio_arithmetica/bibliography": {
-      "id": "introductio_arithmetica/bibliography",
-      "docname": "introductio_arithmetica/bibliography",
-      "type": "article",
-      "title": "Bibliography — Critical Editions & References",
-      "url": "https://geometor.github.io/nicomachus/introductio_arithmetica/bibliography.html",
-      "kicker": "GEOMETOR • nicomachus",
-      "description": "Authoritative editions, ancient commentaries, and companion mathematical treatises (17 entries) cited across Introductio Arithmetica.",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
-      "image_alt": "Bibliography — Critical Editions & References",
-      "labels": [
-        "bibliography",
-        "cite-hoche-1866",
-        "cite-dooge-1926",
-        "cite-boethius-friedlein-1867",
-        "cite-iamblichus-pistelli-1894",
-        "cite-philoponus-hoche-1864",
-        "cite-theon-hiller-1878",
-        "cite-archytas-dk47b1",
-        "cite-plato-timaeus-27d-36d",
-        "cite-plato-rep-vii-525a-534e",
-        "cite-plato-epinomis-991d-992a",
-        "cite-aristotle-cat-4b20",
-        "cite-euclid-elements-vii-ix",
-        "cite-pappus-synagoge-iii",
-        "cite-proclus-in-euclid-35-37",
-        "cite-aquinas-in-boethium-trinitate",
-        "cite-pacioli-divina-proportione-1509",
-        "cite-heath-hgm-1921"
-      ]
     },
     "introductio_arithmetica/book_01/ch_01/el": {
       "id": "introductio_arithmetica/book_01/ch_01/el",
@@ -5574,6 +5819,31 @@
         "nicomachus-modules"
       ]
     },
+    "sources/boethius-friedlein-1867": {
+      "id": "sources/boethius-friedlein-1867",
+      "docname": "sources/boethius-friedlein-1867",
+      "type": "source_record",
+      "title": "Anicius Manlius Severinus Boethius (ed. Gottfried Friedlein) — De Institutione Arithmetica Libri Duo, De Institutione Musica",
+      "url": "https://geometor.github.io/nicomachus/sources/boethius-friedlein-1867.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Anicius Manlius Severinus Boethius (ed. Gottfried Friedlein) — De Institutione Arithmetica Libri Duo, De Institutione Musica Libri Quinque (c. 505 CE / ed. 1867) - Citation Key: boethius:friedlein:1867 | Locus…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Anicius Manlius Severinus Boethius (ed. Gottfried Friedlein) — De Institutione Arithmetica Libri Duo, De Institutione Musica",
+      "facets": {
+        "year": "505",
+        "year_sort": 505,
+        "year_label": "ca. 505 CE",
+        "year_display": "ca. 505 CE",
+        "edition_year": "1867"
+      },
+      "bib": {
+        "citation_key": "boethius_friedlein_1867"
+      },
+      "labels": [
+        "cite-boethius-friedlein-1867"
+      ]
+    },
     "sources/dooge-1926-michigan": {
       "id": "sources/dooge-1926-michigan",
       "docname": "sources/dooge-1926-michigan",
@@ -5627,6 +5897,31 @@
         "source-hoche-1866-teubner"
       ]
     },
+    "sources/iamblichus-pistelli-1894": {
+      "id": "sources/iamblichus-pistelli-1894",
+      "docname": "sources/iamblichus-pistelli-1894",
+      "type": "source_record",
+      "title": "Iamblichus of Chalcis (ed. Ermenegildo Pistelli) — In Nicomachi Arithmeticam Introductionem Liber (c. 300 CE / ed. 1894)",
+      "url": "https://geometor.github.io/nicomachus/sources/iamblichus-pistelli-1894.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Iamblichus of Chalcis (ed. Ermenegildo Pistelli) — In Nicomachi Arithmeticam Introductionem Liber (c. 300 CE / ed. 1894) - Citation Key: iamblichus:pistelli:1894 | Locus: Leipzig: B. G. Teubner, 1894…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Iamblichus of Chalcis (ed. Ermenegildo Pistelli) — In Nicomachi Arithmeticam Introductionem Liber (c. 300 CE / ed. 1894)",
+      "facets": {
+        "year": "300",
+        "year_sort": 300,
+        "year_label": "ca. 300 CE",
+        "year_display": "ca. 300 CE",
+        "edition_year": "1894"
+      },
+      "bib": {
+        "citation_key": "iamblichus_pistelli_1894"
+      },
+      "labels": [
+        "cite-iamblichus-pistelli-1894"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -5639,6 +5934,54 @@
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/pacioli-divina-proportione-1509": {
+      "id": "sources/pacioli-divina-proportione-1509",
+      "docname": "sources/pacioli-divina-proportione-1509",
+      "type": "source_record",
+      "title": "Luca Pacioli — Summa de Arithmetica (1494) & De Divina Proportione (1509) (1509)",
+      "url": "https://geometor.github.io/nicomachus/sources/pacioli-divina-proportione-1509.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Luca Pacioli — Summa de Arithmetica (1494) & De Divina Proportione (1509) (1509) - Citation Key: pacioli:divina-proportione:1509 | Locus: Venice, 1494 / 1509 (`geometor/pacioli`) - Significance: Renaissance…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Luca Pacioli — Summa de Arithmetica (1494) & De Divina Proportione (1509) (1509)",
+      "facets": {
+        "year": "1494",
+        "year_sort": 1494,
+        "year_display": "1494",
+        "edition_year": "1509"
+      },
+      "bib": {
+        "citation_key": "pacioli_divina_proportione_1509"
+      },
+      "labels": [
+        "cite-pacioli-divina-proportione-1509"
+      ]
+    },
+    "sources/philoponus-hoche-1864": {
+      "id": "sources/philoponus-hoche-1864",
+      "docname": "sources/philoponus-hoche-1864",
+      "type": "source_record",
+      "title": "John Philoponus (ed. Richard Hoche) — Ioannis Philoponi in Nicomachi Arithmeticam Introductionem Libri Duo (6th cent. CE / ed.",
+      "url": "https://geometor.github.io/nicomachus/sources/philoponus-hoche-1864.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "John Philoponus (ed. Richard Hoche) — Ioannis Philoponi in Nicomachi Arithmeticam Introductionem Libri Duo (6th cent. CE / ed. 1864–1867) - Citation Key: philoponus:hoche:1864 | Locus: Wesel / Berlin: Bagel &…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "John Philoponus (ed. Richard Hoche) — Ioannis Philoponi in Nicomachi Arithmeticam Introductionem Libri Duo (6th cent. CE / ed.",
+      "facets": {
+        "year": "1864",
+        "year_sort": 1864,
+        "year_display": "1864",
+        "edition_year": "1867"
+      },
+      "bib": {
+        "citation_key": "philoponus_hoche_1864"
+      },
+      "labels": [
+        "cite-philoponus-hoche-1864"
       ]
     },
     "usage/index": {
@@ -5660,25 +6003,22 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
+    "cite-archytas-dk47b1": "bibliography/archytas-dk47b1",
+    "cite-aristotle-cat-4b20": "bibliography/aristotle-cat-4b20",
+    "cite-dooge-1926": "bibliography/dooge-1926",
+    "cite-euclid-elements-vii-ix": "bibliography/euclid-elements-vii-ix",
+    "cite-heath-hgm-1921": "bibliography/heath-hgm-1921",
+    "cite-hoche-1866": "bibliography/hoche-1866",
+    "bibliography": "bibliography/index",
+    "cite-plato-epinomis-991d-992a": "bibliography/plato-epinomis-991d-992a",
+    "cite-plato-rep-vii-525a-534e": "bibliography/plato-rep-vii-525a-534e",
+    "cite-plato-timaeus-27d-36d": "bibliography/plato-timaeus-27d-36d",
+    "cite-theon-hiller-1878": "bibliography/theon-hiller-1878",
+    "nicomachus-concordance": "concordance",
+    "cite-pappus-synagoge-iii": "concordance",
+    "cite-proclus-in-euclid-35-37": "concordance",
+    "cite-aquinas-in-boethium-trinitate": "concordance",
     "demos": "demos/index",
-    "bibliography": "introductio_arithmetica/bibliography",
-    "cite-hoche-1866": "introductio_arithmetica/bibliography",
-    "cite-dooge-1926": "introductio_arithmetica/bibliography",
-    "cite-boethius-friedlein-1867": "introductio_arithmetica/bibliography",
-    "cite-iamblichus-pistelli-1894": "introductio_arithmetica/bibliography",
-    "cite-philoponus-hoche-1864": "introductio_arithmetica/bibliography",
-    "cite-theon-hiller-1878": "introductio_arithmetica/bibliography",
-    "cite-archytas-dk47b1": "introductio_arithmetica/bibliography",
-    "cite-plato-timaeus-27d-36d": "introductio_arithmetica/bibliography",
-    "cite-plato-rep-vii-525a-534e": "introductio_arithmetica/bibliography",
-    "cite-plato-epinomis-991d-992a": "introductio_arithmetica/bibliography",
-    "cite-aristotle-cat-4b20": "introductio_arithmetica/bibliography",
-    "cite-euclid-elements-vii-ix": "introductio_arithmetica/bibliography",
-    "cite-pappus-synagoge-iii": "introductio_arithmetica/bibliography",
-    "cite-proclus-in-euclid-35-37": "introductio_arithmetica/bibliography",
-    "cite-aquinas-in-boethium-trinitate": "introductio_arithmetica/bibliography",
-    "cite-pacioli-divina-proportione-1509": "introductio_arithmetica/bibliography",
-    "cite-heath-hgm-1921": "introductio_arithmetica/bibliography",
     "unit-1-philosophy-quadrivium-primes-el": "introductio_arithmetica/book_01/ch_01/el",
     "sec_01_philosophy_quadrivium_primes-el": "introductio_arithmetica/book_01/ch_01/el",
     "nicomachus-el-1-1": "introductio_arithmetica/book_01/ch_01/el",
@@ -6102,9 +6442,13 @@
     "person-theon-of-smyrna": "introductio_arithmetica/people/theon-of-smyrna",
     "introductio-arithmetica-title-el": "introductio_arithmetica/title-el",
     "nicomachus-modules": "modules/index",
+    "cite-boethius-friedlein-1867": "sources/boethius-friedlein-1867",
     "source-dooge-1926-michigan": "sources/dooge-1926-michigan",
     "source-hoche-1866-teubner": "sources/hoche-1866-teubner",
+    "cite-iamblichus-pistelli-1894": "sources/iamblichus-pistelli-1894",
     "sources": "sources/index",
+    "cite-pacioli-divina-proportione-1509": "sources/pacioli-divina-proportione-1509",
+    "cite-philoponus-hoche-1864": "sources/philoponus-hoche-1864",
     "usage": "usage/index"
   }
 }
