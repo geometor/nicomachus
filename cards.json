@@ -58,7 +58,7 @@
       "title": "Aristotle — Categories & Posterior Analytics (c. 335 BCE)",
       "url": "https://geometor.github.io/nicomachus/bibliography/aristotle-cat-4b20.html",
       "kicker": "GEOMETOR • nicomachus",
-      "description": "Aristotle — Categories & Posterior Analytics (c. 335 BCE) - Citation Key: aristotle:cat:4b20 | Locus: Cat. 6, 4b20–5b10; Cat. 12, 14a29; Anal. Post. I.27, 87a31 (`geometor/aristotle`) - Significance…",
+      "description": "Aristotle — Categories & Posterior Analytics (c. 335 BCE) - Citation Key: aristotle:cat:4b20 | Locus: Cat. 6, 4b20–5b10; Cat. 12, 14a29; Anal. Post. I.27, 87a31 (geometor/aristotle) - Significance…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "Aristotle — Categories & Posterior Analytics (c. 335 BCE)",
@@ -107,7 +107,7 @@
       "title": "Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE)",
       "url": "https://geometor.github.io/nicomachus/bibliography/euclid-elements-vii-ix.html",
       "kicker": "GEOMETOR • nicomachus",
-      "description": "Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE) - Citation Key: euclid:elements:vii-ix | Locus: VI.13, VII.1–2, VII.Def.22, IX.20, IX.35–36 (`geometor/euclid`, `geometor/elements`)…",
+      "description": "Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE) - Citation Key: euclid:elements:vii-ix | Locus: VI.13, VII.1–2, VII.Def.22, IX.20, IX.35–36 (geometor/euclid, geometor/elements)…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE)",
@@ -220,7 +220,7 @@
       "title": "Plato — Republic (c. 375 BCE)",
       "url": "https://geometor.github.io/nicomachus/bibliography/plato-rep-vii-525a-534e.html",
       "kicker": "GEOMETOR • nicomachus",
-      "description": "Plato — Republic (c. 375 BCE) - Citation Key: plato:rep:vii-525a-534e | Locus: VII, 525a–534e & VIII, 546b–c (`geometor/plato`) - Significance: Quoted by Nicomachus at I.3.7 (527d–e: purifying the ‘eye of…",
+      "description": "Plato — Republic (c. 375 BCE) - Citation Key: plato:rep:vii-525a-534e | Locus: VII, 525a–534e & VIII, 546b–c (geometor/plato) - Significance: Quoted by Nicomachus at I.3.7 (527d–e: purifying the ‘eye of…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "Plato — Republic (c. 375 BCE)",
@@ -244,7 +244,7 @@
       "title": "Plato — Timaeus (c. 360 BCE)",
       "url": "https://geometor.github.io/nicomachus/bibliography/plato-timaeus-27d-36d.html",
       "kicker": "GEOMETOR • nicomachus",
-      "description": "Plato — Timaeus (c. 360 BCE) - Citation Key: plato:timaeus:27d-36d | Locus: 27d–28a, 31b–32c, 35a–36d (`geometor/plato`) - Significance: Quoted verbatim by Nicomachus at I.2.3 (27d: eternal Being vs.…",
+      "description": "Plato — Timaeus (c. 360 BCE) - Citation Key: plato:timaeus:27d-36d | Locus: 27d–28a, 31b–32c, 35a–36d (geometor/plato) - Significance: Quoted verbatim by Nicomachus at I.2.3 (27d: eternal Being vs.…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "Plato — Timaeus (c. 360 BCE)",
@@ -298,22 +298,100 @@
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/aquinas-in-boethium-trinitate": {
+      "id": "concordance/aquinas-in-boethium-trinitate",
+      "docname": "concordance/aquinas-in-boethium-trinitate",
+      "type": "reference",
+      "title": "Aquinas In Boethium Trinitate",
+      "url": "https://geometor.github.io/nicomachus/concordance/aquinas-in-boethium-trinitate.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Thomas Aquinas — Super Boetium De Trinitate (c. 1257–1259) (1257) Thomas Aquinas — Super Boetium De Trinitate (c. 1257–1259) - Citation Key: aquinas:in-boethium-trinitate | Locus: qq. 5–6…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Aquinas In Boethium Trinitate",
+      "facets": {
+        "year": "1257",
+        "year_sort": 1257,
+        "year_display": "1257",
+        "edition_year": "1259",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "aquinas_in_boethium_trinitate"
+      },
+      "labels": [
+        "cite-aquinas-in-boethium-trinitate"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/nicomachus/concordance.html",
+      "url": "https://geometor.github.io/nicomachus/concordance/",
       "kicker": "GEOMETOR • nicomachus",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following nicomachus.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "nicomachus-concordance",
-        "cite-pappus-synagoge-iii",
-        "cite-proclus-in-euclid-35-37",
-        "cite-aquinas-in-boethium-trinitate"
+        "nicomachus-concordance"
+      ]
+    },
+    "concordance/pappus-synagoge-iii": {
+      "id": "concordance/pappus-synagoge-iii",
+      "docname": "concordance/pappus-synagoge-iii",
+      "type": "reference",
+      "title": "Pappus Synagoge Iii",
+      "url": "https://geometor.github.io/nicomachus/concordance/pappus-synagoge-iii.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Pappus of Alexandria — Synagoge (Mathematical Collection), Book III (c. 320 CE) (ca. 320 CE) Pappus of Alexandria — Synagoge (Mathematical Collection), Book III (c. 320 CE) - Citation Key: pappus:synagoge:iii…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Pappus Synagoge Iii",
+      "facets": {
+        "year": "320",
+        "year_sort": 320,
+        "year_label": "ca. 320 CE",
+        "year_display": "ca. 320 CE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge_iii"
+      },
+      "labels": [
+        "cite-pappus-synagoge-iii"
+      ]
+    },
+    "concordance/proclus-in-euclid-35-37": {
+      "id": "concordance/proclus-in-euclid-35-37",
+      "docname": "concordance/proclus-in-euclid-35-37",
+      "type": "reference",
+      "title": "Proclus In Euclid 35 37",
+      "url": "https://geometor.github.io/nicomachus/concordance/proclus-in-euclid-35-37.html",
+      "kicker": "GEOMETOR • nicomachus",
+      "description": "Proclus Diadochus — Commentary on the First Book of Euclid’s Elements (c. 470 CE) (ca. 470 CE) Proclus Diadochus — Commentary on the First Book of Euclid’s Elements (c. 470 CE) - Citation Key…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
+      "image_alt": "Proclus In Euclid 35 37",
+      "facets": {
+        "year": "470",
+        "year_sort": 470,
+        "year_label": "ca. 470 CE",
+        "year_display": "ca. 470 CE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "proclus_in_euclid_35_37"
+      },
+      "labels": [
+        "cite-proclus-in-euclid-35-37"
       ]
     },
     "demos/index": {
@@ -5866,6 +5944,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "dooge_1926_michigan"
+      },
       "labels": [
         "source-dooge-1926-michigan"
       ]
@@ -5892,6 +5973,9 @@
           "Greek",
           "Latin"
         ]
+      },
+      "bib": {
+        "citation_key": "hoche_1866_teubner"
       },
       "labels": [
         "source-hoche-1866-teubner"
@@ -5943,7 +6027,7 @@
       "title": "Luca Pacioli — Summa de Arithmetica (1494) & De Divina Proportione (1509) (1509)",
       "url": "https://geometor.github.io/nicomachus/sources/pacioli-divina-proportione-1509.html",
       "kicker": "GEOMETOR • nicomachus",
-      "description": "Luca Pacioli — Summa de Arithmetica (1494) & De Divina Proportione (1509) (1509) - Citation Key: pacioli:divina-proportione:1509 | Locus: Venice, 1494 / 1509 (`geometor/pacioli`) - Significance: Renaissance…",
+      "description": "Luca Pacioli — Summa de Arithmetica (1494) & De Divina Proportione (1509) (1509) - Citation Key: pacioli:divina-proportione:1509 | Locus: Venice, 1494 / 1509 (geometor/pacioli) - Significance: Renaissance…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "Luca Pacioli — Summa de Arithmetica (1494) & De Divina Proportione (1509) (1509)",
@@ -6014,10 +6098,10 @@
     "cite-plato-rep-vii-525a-534e": "bibliography/plato-rep-vii-525a-534e",
     "cite-plato-timaeus-27d-36d": "bibliography/plato-timaeus-27d-36d",
     "cite-theon-hiller-1878": "bibliography/theon-hiller-1878",
-    "nicomachus-concordance": "concordance",
-    "cite-pappus-synagoge-iii": "concordance",
-    "cite-proclus-in-euclid-35-37": "concordance",
-    "cite-aquinas-in-boethium-trinitate": "concordance",
+    "cite-aquinas-in-boethium-trinitate": "concordance/aquinas-in-boethium-trinitate",
+    "nicomachus-concordance": "concordance/index",
+    "cite-pappus-synagoge-iii": "concordance/pappus-synagoge-iii",
+    "cite-proclus-in-euclid-35-37": "concordance/proclus-in-euclid-35-37",
     "demos": "demos/index",
     "unit-1-philosophy-quadrivium-primes-el": "introductio_arithmetica/book_01/ch_01/el",
     "sec_01_philosophy_quadrivium_primes-el": "introductio_arithmetica/book_01/ch_01/el",

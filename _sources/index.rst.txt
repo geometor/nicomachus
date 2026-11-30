@@ -76,5 +76,5 @@ Reference & Project
    log/index
    changelog
    modules/index
-   concordance
+   concordance/index
    bibliography/index

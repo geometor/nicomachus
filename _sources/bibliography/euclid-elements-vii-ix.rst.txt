@@ -3,7 +3,7 @@
 :year_label: ca. 300 BCE
 :card_ref: euclid:heath/index
 :citation_key: euclid_elements_vii_ix
-:description: Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE) - Citation Key: euclid:elements:vii-ix | Locus: ``VI.13, VII.1–2, VII.Def.22, IX.20, IX.35–36 (`geometor/euclid`, `geometor/elements`)``…
+:description: Euclid — Elements (Στοιχεῖα), Books V, VI, VII–IX (c. 300 BCE) - Citation Key: euclid:elements:vii-ix | Locus: VI.13, VII.1–2, VII.Def.22, IX.20, IX.35–36 (`geometor/euclid`, `geometor/elements`)…
 
 .. _cite-euclid-elements-vii-ix:
 
