@@ -6013,7 +6013,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/nicomachus/sources/",
       "kicker": "GEOMETOR • nicomachus",
-      "description_source": "empty",
+      "description": "Introduction to Arithmetic is transcribed directly from Public Domain archival scans indexed in resources/introductio_arithmetica/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
