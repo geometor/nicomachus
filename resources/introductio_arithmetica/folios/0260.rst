@@ -1,0 +1,28 @@
+:folio: 0260
+:page: 244
+:book: Book II
+:unit: book_02/ch_10
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 244 — book_02/ch_10
+
+.. picture:: 0260.g2.svg
+   :alt: Calibrated vector diagram for 0260.g2
+   :caption: D'Ooge (1926, p. 244): Regular pentagonal gnomon-dot diagrams (1)–(4). (Interactive Vector)
+
+.. picture:: 0260.g1.svg
+   :alt: Calibrated vector diagram for 0260.g1
+   :caption: D'Ooge (1926, p. 244): Pentagonal alpha-pebble figures (1, 5, 12). (Interactive Vector)
+
+unity is first potentially; :math:`5` is second, made from :math:`1 + 4`; and :math:`12` is third, from the first two together with :math:`7` piled onto them so that it may have a side of :math:`3`, just as :math:`5` before it had a side of :math:`2`:
+
+.. code-block:: text
+
+   [1]     [2]       [3]
+    α       α         α
+           α α       α α
+           α α     α  α  α
+                   α  α  α
+                   α  α  α
+
+**3.** Those that follow will arise by successively adding the terms advancing by an excess of :math:`3` after :math:`7`, namely :math:`10, 13, 16, 19, 22, 25`, to infinity; the resulting pentagons will be :math:`22, 35, 51, 70, 92, 117`, and this forever.

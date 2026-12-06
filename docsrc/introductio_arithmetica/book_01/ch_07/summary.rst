@@ -1,20 +1,19 @@
 :order: 7
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 7: Definition of Number, Even, and Odd (Summary)
 :title: Chapter 7: Definition of Number, Even, and Odd — Summary
 :canonical_id: Book I, Ch. 7
 :original_id: D'Ooge pp. 190–191 · Hoche pp. 13–14
 :folio: introductio_arithmetica:0206
+:folios: introductio_arithmetica:0206, introductio_arithmetica:0207
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Threefold definition of number as limited multitude, combination of monads, or flow of quantity, and four criteria distinguishing Even from Odd.
 
 .. _nicomachus-summary-1-7:
 
-========================================================
 Chapter 7: Definition of Number, Even, and Odd — Summary
 ========================================================
-
-.. folio:: introductio_arithmetica:0206
-   :page: p. 190
 
 Overview
 --------

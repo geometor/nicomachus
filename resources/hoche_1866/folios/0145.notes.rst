@@ -1,0 +1,8 @@
+:folio: 0145
+:page: 127
+:kind: body
+
+Folio 0145 (Hoche 1866, p. 127)
+===============================
+
+Critical Greek text of Nicomachus, *Ἀριθμητικὴ Εἰσαγωγή* (book_02/ch_24), Hoche (1866) p. 127 (offset ``PDF = Hoche + 18``). Transcribed from the First1KGreek TEI-XML witness of Hoche 1866 with orthographic normalization and scan boundary verification against ``0145.png``.

@@ -1,21 +1,19 @@
 :order: 4
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 4: Triple Diagram & Natural Priority (Summary)
 :title: Chapter 4: Triple Ratio Diagram and Natural Order of Multiples — Summary
 :canonical_id: Book II, Ch. 4
-:original_id: D'Ooge pp. 233–234 · Hoche pp. 78–80
+:original_id: D'Ooge pp. 233–234 · Hoche pp. 78–79
 :folio: introductio_arithmetica:0249
-:hero: /_static/figures/equality-unfolding-tree.svg
+:folios: introductio_arithmetica:0249, introductio_arithmetica:0250
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Diagram of Triples extending the double-ratio array to sesquitertian chains and establishing the general rank law of multiples and superparticulars.
 
 .. _nicomachus-summary-2-4:
 
-========================================================================
 Chapter 4: Triple Ratio Diagram and Natural Order of Multiples — Summary
 ========================================================================
-
-.. folio:: introductio_arithmetica:0249
-   :page: p. 233
 
 Overview
 --------

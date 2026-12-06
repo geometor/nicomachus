@@ -1,21 +1,19 @@
 :order: 24
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 24: The Geometric Proportion (Summary)
 :title: Chapter 24: The Geometric Proportion, Platonic Solid Bonding & Square Differences — Summary
 :canonical_id: Book II, Ch. 24
-:original_id: D'Ooge pp. 269–273 · Hoche pp. 126–131
-:folio: introductio_arithmetica:0285
-:hero: /_static/figures/three-classical-means-semicircle.svg
+:original_id: D'Ooge pp. 270–274 · Hoche pp. 126–131
+:folio: introductio_arithmetica:0286
+:folios: introductio_arithmetica:0286, introductio_arithmetica:0287, introductio_arithmetica:0288, introductio_arithmetica:0289, introductio_arithmetica:0290
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The Geometric Proportion: equal ratios across terms and differences, extreme-product law (ac = b^2), and Plato's Timaeus bonding of squares (1 mean) and cubes (2 means).
 
 .. _nicomachus-summary-2-24:
 
-===========================================================================================
 Chapter 24: The Geometric Proportion, Platonic Solid Bonding & Square Differences — Summary
 ===========================================================================================
-
-.. folio:: introductio_arithmetica:0285
-   :page: p. 269
 
 Overview
 --------

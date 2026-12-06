@@ -1,20 +1,19 @@
 :order: 13
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 13: Pyramidal Numbers (Summary)
 :title: Chapter 13: Solid Pyramidal Numbers on Polygonal Bases — Summary
 :canonical_id: Book II, Ch. 13
 :original_id: D'Ooge pp. 248–250 · Hoche pp. 99–102
 :folio: introductio_arithmetica:0264
+:folios: introductio_arithmetica:0264, introductio_arithmetica:0265, introductio_arithmetica:0266
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Three-dimensional solid pyramidal numbers constructed by stacking consecutive triangular and polygonal plane layers up to a monadic apex.
 
 .. _nicomachus-summary-2-13:
 
-================================================================
 Chapter 13: Solid Pyramidal Numbers on Polygonal Bases — Summary
 ================================================================
-
-.. folio:: introductio_arithmetica:0264
-   :page: p. 248
 
 Overview
 --------

@@ -1,21 +1,19 @@
 :order: 5
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 5: Composition of Multiples & Superparticulars (Summary)
 :title: Chapter 5: Composition and Resolution of Multiples from Superparticulars — Summary
 :canonical_id: Book II, Ch. 5
 :original_id: D'Ooge pp. 234–236 · Hoche pp. 80–82
 :folio: introductio_arithmetica:0250
-:hero: /_static/figures/equality-unfolding-tree.svg
+:folios: introductio_arithmetica:0250, introductio_arithmetica:0251, introductio_arithmetica:0252
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Multiplicative composition and resolution of multiple ratios from consecutive superparticulars (e.g., 3:2 × 4:3 = 2:1), illustrated by manuscript crescent diagrams.
 
 .. _nicomachus-summary-2-5:
 
-==================================================================================
 Chapter 5: Composition and Resolution of Multiples from Superparticulars — Summary
 ==================================================================================
-
-.. folio:: introductio_arithmetica:0250
-   :page: p. 234
 
 Overview
 --------

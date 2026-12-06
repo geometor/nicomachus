@@ -1,0 +1,17 @@
+:folio: 0203
+:page: 187
+:book: Book I
+:unit: book_01/ch_03
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 187 — book_01/ch_03, book_01/ch_04
+
+better that this be saved than thousands of bodily eyes, for by it alone is the truth of the universe beheld.”
+
+----
+
+.. rubric:: Book I, Chapter 4
+
+**1.** Which then of these four methods must we first learn? Evidently, the one which naturally exists before them all, is superior and takes the place of origin and root and, as it were, of mother to the others.
+
+**2.** And this is :g:`arithmetic <quadrivium-tetrad:ARITH>`, not solely because we said that it existed before all the others in the mind of the creating God like some universal and exemplary plan, relying upon which as a design and archetypal example the creator of the universe sets in order his material creations and makes them attain to their proper ends; but also because it is naturally prior in birth, inasmuch as :g:`it abolishes other sciences with itself, but is not abolished together with them <quadrivium-tetrad:PRIORITY>` (:term:`synanairei men, ou synanaireitai de <synanairein>`).

@@ -1,0 +1,8 @@
+:folio: 0218
+:page: [flyleaf]
+:kind: blank
+
+Folio 0218 (Hoche 1866, p. [flyleaf])
+=====================================
+
+Blank rear flyleaf following Hoche's indices.

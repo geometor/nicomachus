@@ -1,0 +1,21 @@
+:folio: 0231
+:page: 215
+:book: Book I
+:unit: book_01/ch_18
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 215 — book_01/ch_18, book_01/ch_19
+
+one finds it convenient to follow. It belongs to them all to be even; for one needs only to take the alternate terms out of the even numbers already selected. Thus necessarily it is true that the even numbers, with no further designation, are all doubles, the alternate ones quadruples, those two places apart sextuples, and those three places apart octuples, and this series will go on, on this same analogy, indefinitely.
+
+**7.** The quintuples will be seen to be those four places apart, placed fifth from one another, and themselves the quintuples of the successive numbers beginning with unity. Alternately they are odd and even, like the triples.
+
+----
+
+.. rubric:: Book I, Chapter 19
+
+**1.** The :g:`superparticular <five-species-ratios:SP2>` (:term:`epimorios <epimorios>`), the second species of the greater both naturally and in order, is a number that contains within itself the whole of the number compared with it, and some one factor of it besides.
+
+**2.** If this factor is a half, the greater of the terms compared is called specifically :term:`sesquialter <hemiolios>`, and the smaller subsesquialter; if it is a third, :term:`sesquitertian <epitritos>` and subsesquitertian; and as you go on throughout it will always thus agree, so that these species also will progress to infinity, even though they are species of an unlimited genus.
+
+**3.** For it comes about that the first species, the sesquialter ratio, has as its consequents the even numbers in succession from 2, and no other at all, and as antecedents the triples in succession from 3, and no other. These must be joined together regularly, first to first, second to second, third to third—:math:`3:2`, :math:`6:4`, :math:`9:6`, :math:`12:8`—and the analogous numbers to the ones corresponding to them in position.

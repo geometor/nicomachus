@@ -1,0 +1,8 @@
+:folio: 0244
+:page: 228
+:kind: body
+
+Folio 0244 (D'Ooge 1926, p. 228)
+================================
+
+English Book Codex witness for Nicomachus, *Introduction to Arithmetic* (book_01/ch_23), D'Ooge (1926) p. 228 (offset ``PDF = D'Ooge + 16``). Verified against 300 DPI scan ``0244.png``.

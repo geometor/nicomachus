@@ -1,0 +1,21 @@
+:folio: 0204
+:page: 188
+:book: Book I
+:unit: book_01/ch_04
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 188 — book_01/ch_04, book_01/ch_05
+
+For example, ‘animal’ is naturally antecedent to ‘man,’ for abolish ‘animal’ and ‘man’ is abolished; but if ‘man’ be abolished, it no longer follows that ‘animal’ is abolished at the same time. And again, ‘man’ is antecedent to ‘schoolteacher’; for if ‘man’ does not exist, neither does ‘schoolteacher,’ but if ‘schoolteacher’ is nonexistent, it is still possible for ‘man’ to be. Thus since it has the property of abolishing the other ideas with itself, it is likewise the older.
+
+**3.** Conversely, that is called younger and posterior which implies the other thing with itself, but is not implied by it, like ‘musician,’ for this always implies ‘man.’ Again, take ‘horse’; ‘animal’ is always implied along with ‘horse,’ but not the reverse; for if ‘animal’ exists, it is not necessary that ‘horse’ should exist, nor if ‘man’ exists, must ‘musician’ also be implied.
+
+**4.** So it is with the foregoing sciences; if :g:`geometry <quadrivium-tetrad:GEOM>` exists, arithmetic must also needs be implied, for it is with the help of this latter that we can speak of triangle, quadrilateral, octahedron, icosahedron, double, eightfold, or one and one-half times, or anything else of the sort which is used as a term by geometry, and such things cannot be conceived of without the numbers that are implied with each one. For how can ‘triple’ exist, or be spoken of, unless the number 3 exists beforehand, or ‘eightfold’ without 8? But on the contrary 3, 4, and the rest might be
+
+**5.** without the figures existing to which they give names. Hence arithmetic abolishes geometry along with itself, but is not abolished by it, and while it is implied by geometry, it does not itself imply geometry.
+
+----
+
+.. rubric:: Book I, Chapter 5
+
+**1.** And once more is this true in the case of :g:`music <quadrivium-tetrad:MUSIC>`; not only because the absolute is prior to the relative, as ‘great’ to ‘greater’ and ‘rich’

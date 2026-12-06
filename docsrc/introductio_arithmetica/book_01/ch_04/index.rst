@@ -5,24 +5,19 @@
 :canonical_id: Book I, Ch. 4
 :original_id: D'Ooge pp. 187–188 · Hoche pp. 9–10
 :folio: introductio_arithmetica:0203
+:folios: introductio_arithmetica:0203, introductio_arithmetica:0204
 :hero: /_static/figures/quadrivium-tetrad.svg
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Proof of the ontological priority of Arithmetic over Geometry by non-reciprocal co-removal (synanairein): numbers can exist without figures, not conversely.
 
 .. _nicomachus-en-1-4:
 
-============================================================
 Chapter 4: Ontological Priority of Arithmetic via Co-Removal
 ============================================================
-
-.. folio:: introductio_arithmetica:0203
-   :page: p. 187
 
 **1.** Which then of these four methods must we first learn? Evidently, the one which naturally exists before them all, is superior and takes the place of origin and root and, as it were, of mother to the others.
 
 **2.** And this is :g:`arithmetic <quadrivium-tetrad:ARITH>`, not solely because we said that it existed before all the others in the mind of the creating God like some universal and exemplary plan, relying upon which as a design and archetypal example the creator of the universe sets in order his material creations and makes them attain to their proper ends; but also because it is naturally prior in birth, inasmuch as :g:`it abolishes other sciences with itself, but is not abolished together with them <quadrivium-tetrad:PRIORITY>` (:term:`synanairei men, ou synanaireitai de <synanairein>`).
-
-.. folio:: introductio_arithmetica:0204
-   :page: p. 188
 
 For example, ‘animal’ is naturally antecedent to ‘man,’ for abolish ‘animal’ and ‘man’ is abolished; but if ‘man’ be abolished, it no longer follows that ‘animal’ is abolished at the same time. And again, ‘man’ is antecedent to ‘schoolteacher’; for if ‘man’ does not exist, neither does ‘schoolteacher,’ but if ‘schoolteacher’ is nonexistent, it is still possible for ‘man’ to be. Thus since it has the property of abolishing the other ideas with itself, it is likewise the older.
 

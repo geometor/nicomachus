@@ -1,21 +1,19 @@
 :order: 23
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 23: The Arithmetic Proportion (Summary)
 :title: Chapter 23: The Arithmetic Proportion & Its Difference Laws — Summary
 :canonical_id: Book II, Ch. 23
 :original_id: D'Ooge pp. 268–270 · Hoche pp. 124–126
 :folio: introductio_arithmetica:0284
-:hero: /_static/figures/three-classical-means-semicircle.svg
+:folios: introductio_arithmetica:0284, introductio_arithmetica:0285, introductio_arithmetica:0286
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The Arithmetic Proportion: equal quantitative differences, mean-as-half-extremes law, square-minus-product identity (b^2 - ac = d^2), and ratio monotonicity.
 
 .. _nicomachus-summary-2-23:
 
-=====================================================================
 Chapter 23: The Arithmetic Proportion & Its Difference Laws — Summary
 =====================================================================
-
-.. folio:: introductio_arithmetica:0284
-   :page: p. 268
 
 Overview
 --------

@@ -1,0 +1,10 @@
+:folio: 0241
+:page: 225
+:book: Book I
+:unit: book_01/ch_23
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 225 — book_01/ch_23
+
+and one most necessary for the entire natural philosophy of the universe,
+which sets before us most plainly and beyond dispute that, first, what is fair, bounded, and accessible to knowledge is by nature prior to the unbounded, incomprehensible, and ugly; and second, that even the parts and species of the infinite

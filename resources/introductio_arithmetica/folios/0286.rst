@@ -1,0 +1,21 @@
+:folio: 0286
+:page: 270
+:book: Book II
+:unit: book_02/ch_23
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 270 — book_02/ch_23, book_02/ch_24
+
+geometric is midway between them, as it were, between extremes, for this proportion has the ratios between the greater terms and those between the smaller equal, and we have seen that the equal is in the middle ground between the greater and the less. So much, then, about the arithmetic proportion.
+
+----
+
+.. rubric:: Book II, Chapter 24
+
+**1.** Next after the arithmetic stands the continuous geometric mean, which alone is strictly called :term:`proportion <analogia>` because the terms within it are seen to stand to one another in the very same ratio. It arises whenever, among three or more terms, as the greatest stands to the term next below it, so that term stands to the one beneath it—and if there be still more terms, that one likewise to the next beneath—so that they differ from one another not by the same quantity, but by the same quality of ratio, contrary to what we observed in the arithmetic proportion.
+
+For example, let us set out the numbers advancing from unity in double ratio, :math:`1, 2, 4, 8, 16, 32, 64` and so forth without end, or in triple ratio, :math:`1, 3, 9, 27, 81, 243` and onward, or in quadruple ratio, or in any series akin to those displayed. In each of these rows, three consecutive terms, or four, or as many as one chooses to take, will yield the geometric proportion toward one another: as the first is to the one below it, so is that one to the one below it, and that in turn to the one still further below, as far as one wishes, and even promiscuously.
+
+For instance, take :math:`2, 4, 8`: the ratio that :math:`8` has to :math:`4`, :math:`4` also has to :math:`2`, and conversely; yet they do not keep an equal quantity between them. Or again take :math:`2, 4, 8, 16`: not only does :math:`16` keep the same ratio to :math:`8` as before, even without equal difference, but even promiscuously it preserves a like relation: as :math:`16` is to :math:`4`, so is :math:`8` to :math:`2`, and conversely as :math:`2` is to :math:`8`, so is :math:`4` to :math:`16`; disjunctively, as :math:`2` is to :math:`4`, so is :math:`8` to :math:`16`; and inverted and disjunctively, as :math:`16` is to :math:`8`, so is :math:`4` to :math:`2`, for it keeps the double ratio.
+
+**2.** The geometric mean has a property of its own belonging to none of the others: the differences between the terms stand to one another in the same ratio in which

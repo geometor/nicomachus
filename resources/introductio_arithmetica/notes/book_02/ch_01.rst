@@ -1,0 +1,12 @@
+Archival Witnesses & Apparatus
+------------------------------
+
+* **English Witness**: D'Ooge (1926), pp. 230 (folios ``introductio_arithmetica:0246``).
+* **Greek Witness**: Hoche (1866), pp. 73–74 (folios ``hoche_1866:0091``–``0092``).
+* **Boethius Parallel**: :person:`Boethius <boethius>`, *De Institutione Arithmetica* II.1 (:cite:`boethius:friedlein:1867`, pp. 77–79 Friedlein).
+
+Mathematical & Textual Notes
+----------------------------
+
+* **Philosophical Context**: Nicomachus's definition of *stoicheion* echoes Aristotle (*Metaphysics* Δ.3, 1014a26) and Plato's *Timaeus* (48b), grounding arithmetic relations in the same bidirectional composition-and-resolution principle as cosmic elements.
+* **Algorithmic Preview**: See :doc:`Chapter 2 <../ch_02/index>` for the universal three-subtraction reduction algorithm that carries any geometric triple back to :math:`(1, 1, 1)`.

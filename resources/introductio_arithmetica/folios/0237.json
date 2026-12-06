@@ -1,0 +1,29 @@
+{
+  "folio": "0237",
+  "edition": "introductio_arithmetica",
+  "page": "221",
+  "kind": "body",
+  "book": "Book I",
+  "section": "book_01/ch_21",
+  "unit": "book_01/ch_21",
+  "language": "en",
+  "title": "D'Ooge (1926) p. 221 — book_01/ch_21",
+  "scan_file": "0237.png",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0237.g1.png",
+      "svg_file": "0237.g1.svg",
+      "type": "diagram",
+      "caption": "D'Ooge (1926, p. 221): Table of the Superpartients. (Interactive Vector)",
+      "bbox": [
+        128,
+        4416,
+        1400,
+        730
+      ],
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

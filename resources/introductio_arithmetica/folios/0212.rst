@@ -1,0 +1,17 @@
+:folio: 0212
+:page: 196
+:book: Book I
+:unit: book_01/ch_08
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 196 — book_01/ch_08, book_01/ch_09
+
+**13.** This observation will shortly be of service to us for the construction of :term:`perfect numbers <teleios>`. For example, all the terms below :math:`256` down to the monad, when summed together, equal :math:`256` minus one monad; all those below :math:`128`, the term right beneath it, likewise equal :math:`128` minus one monad; and in the same way for every successive term, just as the monad itself equals the term after it (namely :math:`2`) minus a monad, and both together equal the next term minus a monad, and all three together equal the one after that minus a monad; and advancing to infinity you will find this unfailing.
+
+**14.** This too is most necessary to remember: if the terms set out of the chosen even-times even number are even in count, the product of the extremes multiplied together will always equal the product of the means multiplied together; and if the count of terms is odd, the product of the extremes equals the square of the middle term multiplied by itself. Thus in an even count of terms, :math:`1 \times 128` equals :math:`8 \times 16`, and also :math:`2 \times 64`, and again :math:`4 \times 32`, throughout the entire series; while in an odd count, :math:`1 \times 64` equals :math:`2 \times 32`, and this equals :math:`4 \times 16`, and this again equals :math:`8 \times 8`, the single mean multiplied by itself.
+
+----
+
+.. rubric:: Book I, Chapter 9
+
+**1.** The **even-times odd** is a number that is itself even in genus, yet is specifically set over against the even-times even just described: it admits division into two equal

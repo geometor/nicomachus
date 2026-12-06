@@ -1,21 +1,19 @@
 :order: 22
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 22: The Multiple Superparticular Species (Summary)
 :title: Chapter 22: The Multiple Superparticular Species — Summary
 :canonical_id: Book I, Ch. 22
 :original_id: D'Ooge pp. 222–224 · Hoche pp. 59–63
 :folio: introductio_arithmetica:0238
-:hero: /_static/figures/five-species-ratios.svg
+:folios: introductio_arithmetica:0238, introductio_arithmetica:0239, introductio_arithmetica:0240
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Fourth species of inequality: the Multiple Superparticular ((mn+1):n), combining multiple containment with an additional aliquot part.
 
 .. _nicomachus-summary-1-22:
 
-==========================================================
 Chapter 22: The Multiple Superparticular Species — Summary
 ==========================================================
-
-.. folio:: introductio_arithmetica:0238
-   :page: p. 222
 
 Overview
 --------

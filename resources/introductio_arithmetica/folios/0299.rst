@@ -1,0 +1,14 @@
+:folio: 0299
+:page: 283
+:book: Book II
+:unit: book_02/ch_28
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 283 — book_02/ch_28
+
+**6.** These, then, are the six means celebrated among earlier writers: three archetypal ones enduring from :person:`Pythagoras <pythagoras>` down to :person:`Plato <plato>` and :person:`Aristotle <aristotle>`, and three others subcontrary to them that came into use among the commentators and followers after them.
+
+**7.** Certain thinkers, however, by shifting the terms and differences of these, devised four additional means that scarcely appear in the writings of the ancients, as being somewhat overly subtle refinements; yet so that I may not seem ignorant of them, I must run through them briefly as follows.
+**8.** The first of these—seventh in the complete arrangement—occurs when, as the greatest stands to the least, so stands their difference to the difference of the lesser terms, as :math:`6, 8, 9`; for the sesquialter ratio appears in both comparisons.
+
+**9.** The eighth mean, which is the second of this group, arises when, as the greatest stands to the least, so stands the difference of the extremes to the difference of the greater terms, as :math:`6, 7, 9`; for this too keeps both ratios sesquialter.

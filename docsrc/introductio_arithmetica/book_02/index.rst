@@ -1,23 +1,22 @@
 :layout: book
-:canonical_id: Book II
-:breadcrumb_title: Book II
 :order: 2
+:breadcrumb_title: Book II
 :title: Book II: Reverse Reduction, Polygonal Solids, Proportions & the Ten Musical Means
-:hero: /_static/figures/polygonal-alpha-gnomons.svg
+:tracks: English: index | Summary: summary
+:folios: introductio_arithmetica:0246
+:folio: introductio_arithmetica:0246
 :excerpt: Inverse reduction of ratios to equality, alpha-pebble polygonal numbers and arithmetic gnomons, solid numbers and pyramids, Plato's Same and Other, the sum of consecutive odd cubes, and the complete system of ten musical means culminating in the harmonic cube.
+:canonical_id: Book II
+:hero: /_static/figures/polygonal-alpha-gnomons.svg
 
 .. _book-02:
 .. _book-2:
 .. _introductio-book-2:
 
-=================================================================================
 Book II: Reverse Reduction, Polygonal Solids, Proportions & the Ten Musical Means
 =================================================================================
 
 .. rubric:: *Ἀριθμητικὴ Εἰσαγωγή βʹ* — Nicomachus of Gerasa (ed. R. Hoche 1866 & M. L. D'Ooge 1926)
-
-.. folio:: introductio_arithmetica:0246
-   :page: p. 230
 
 Book II begins by proving that just as all species of inequality unfold from primordial Equality, so conversely all inequalities are resolved and reduced back to Equality by three inverse subtractions—demonstrating that the monad and equality are the elementary root of all reality. Nicomachus then expounds the geometric and figurate dimension of numbers using alpha-graphia pebble notation (*psēphoi*), building plane polygons, solid pyramids, and cubes via arithmetic gnomons.
 
@@ -36,3 +35,8 @@ Chapters
 
 .. collection::
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

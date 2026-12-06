@@ -1,0 +1,17 @@
+:folio: 0273
+:page: 257
+:book: Book II
+:unit: book_02/ch_17
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 257 — book_02/ch_17, book_02/ch_18
+
+**6.** Whenever we have 8 × 8 × 2 or × 3, such solid figures are called *bricks* (*plinthides*)—"equally times equal a lesser number of times." When heights greater than the square side are added, such numbers are called *beams* (*dokides*), as in 3 × 3 × 7, or × 8, or × 9, or any exceeding factor; a beam is a number "equally times equal a greater number of times." Meanwhile, wedges were "unequally times unequal an unequal number of times," and cubes were "equally times equal an equal number of times."
+
+**7.** Among cubes themselves, those which—in addition to being equally times equal an equal number of times—also have the property of always ending, under every continued multiplication, in the very same digit from which they began are called *spherical*, and also *recurrent* (*apokatastatikoi*), as indeed are the cubes on side 5 and side 6. For by however many multiplications I extend either of these, it will invariably conclude in the selfsame termination: the series from 6 in 6 itself, and that from 5 in 5 itself. Thus 5 × 5 ends in 5, and that again × 5, and if you wish that again × 5, and to infinity no other final digit will ever appear except 5; and from 6 in like manner 6 and no other, so that unity too is potentially spherical and recurrent. They experience, naturally enough, the same property as spheres and circles: each of those, wherever it begins, returns there again as it wheels and revolves around. In just this way, these numbers alone among all equally-times-equal ones bend back to the same origin from which they began across every power. Advancing in plane form through two dimensions, they are called *circular* (*kyklikoi*), namely 1, 25, 36 from 1 × 1, 5 × 5, and 6 × 6; having three dimensions or multiplied still higher, they are called *solid sphericals*, such as 1, 125, 216, or further 1, 625, 1296.
+
+----
+
+.. rubric:: Book II, Chapter 18
+
+**1.** Concerning solid numbers let this much suffice for the present. Now both natural philosophers and those taking their start from mathematics declare the :term:`Same and the Other <tauton-thateron>` to be the principles of all things; and we have proved that the Same is unity together with the odd numbers shaped by it—and far more still the :g:`squares <heteromecic-same-other:SAME>` built from their cumulative sum, inasmuch as they share in equality along their sides—while the Other is the dyad and every even number shaped by it, and above all the :g:`heteromecic numbers <heteromecic-same-other:OTHER>` formed from their cumulative sum, because they share in primary inequality and otherness through the difference of their sides. We must therefore next demonstrate as an absolute necessity how in both of these, as in root principles and seeds, all the properties of number—its species, subdivisions, all its relations, polygonal figures, and the like—lie pre-contained in potentiality.

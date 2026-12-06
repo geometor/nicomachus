@@ -1,0 +1,13 @@
+:folio: 0197
+:page: 181
+:book: Book I
+:unit: book_01/ch_01
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 181 — book_01/ch_01
+
+.. rubric:: Book I, Chapter 1
+
+**1.** The ancients, who under the leadership of :person:`Pythagoras <pythagoras>` first made science systematic, defined :term:`philosophy <philosophia>` as the love of wisdom. Indeed the name itself means this, and before Pythagoras all who had knowledge were called “wise” indiscriminately—a carpenter, for example, a cobbler, a helmsman, and in a word anyone who was versed in any art or handicraft. Pythagoras, however, restricting the title so as to apply to the knowledge and comprehension of reality, and calling the knowledge of the truth in this the only wisdom, naturally designated the desire and pursuit of this knowledge philosophy, as being desire for wisdom.
+
+**2.** He is more worthy of credence than those who have given other definitions, since he makes plain the sense of the term and the thing defined. This wisdom he defined as the knowledge, or science, of the truth in real things, conceiving “science” to be a steadfast and firm apprehension of the underlying substance, and “real things” to be those which continue uniformly and the same in the universe and never depart even briefly from their existence; these real things would be things immaterial, by sharing in the substance of which everything else that exists under the same name and is so called is said to be “this particular thing,” and exists.

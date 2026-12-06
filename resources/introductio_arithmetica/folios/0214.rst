@@ -1,0 +1,19 @@
+:folio: 0214
+:page: 198
+:book: Book I
+:unit: book_01/ch_09
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 198 — book_01/ch_09, book_01/ch_10
+
+numbers.
+
+**6.** They are said to have properties opposite to those of the even-times even because of the latter only the greatest extreme is divisible, whereas of the former only the least term was indivisible; and furthermore because in the even-times even the reciprocal pairing of parts from the extremes toward a single mean or two means made the product of the extremes equal to the square of the mean or to the product of the two means; whereas in the even-times odd, under the same exchange and inspection, the single middle term is half the sum of the two extremes added together, or if there be two middle terms, both together equal the sum of the two extremes.
+
+----
+
+.. rubric:: Book I, Chapter 10
+
+**1.** The **odd-times even** is the number displaying the third species of the even, common to both of the aforementioned species as though it were itself a single mean between two extremes: for in one respect it resembles the even-times even, and in another the even-times odd; and wherein it is free of the one, therein it shares with the other, while wherein it holds something in common with the one, therein it differs from the other.
+
+**2.** This arises whenever an even number admits of being

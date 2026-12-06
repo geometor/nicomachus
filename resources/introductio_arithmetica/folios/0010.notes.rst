@@ -1,0 +1,8 @@
+:folio: 0010
+:page: [iv]
+:kind: archive_boilerplate
+
+Folio 0010 (D'Ooge 1926, p. [iv])
+=================================
+
+Publisher copyright and printing colophon verso (Public Domain in the United States, published 1926).

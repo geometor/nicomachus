@@ -1,21 +1,19 @@
 :order: 28
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 28: The Seven Additional Means (Summary)
 :title: Chapter 28: The Seven Additional Means Completing the Ten Proportions — Summary
 :canonical_id: Book II, Ch. 28
-:original_id: D'Ooge pp. 281–284 · Hoche pp. 139–144
+:original_id: D'Ooge pp. 281–284 · Hoche pp. 140–144
 :folio: introductio_arithmetica:0297
-:hero: /_static/figures/three-classical-means-semicircle.svg
+:folios: introductio_arithmetica:0297, introductio_arithmetica:0298, introductio_arithmetica:0299, introductio_arithmetica:0300
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Systematic exposition of the seven additional means (fourth through tenth, including the contraharmonic and Fibonacci-like tenth) completing the Decad.
 
 .. _nicomachus-summary-2-28:
 
-===============================================================================
 Chapter 28: The Seven Additional Means Completing the Ten Proportions — Summary
 ===============================================================================
-
-.. folio:: introductio_arithmetica:0297
-   :page: p. 281
 
 Overview
 --------

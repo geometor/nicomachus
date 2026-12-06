@@ -1,0 +1,10 @@
+:folio: 0115
+:page: 97
+:kind: body
+
+Folio 0115 (Hoche 1866, p. 97)
+==============================
+
+Critical Greek text of Nicomachus, *Ἀριθμητικὴ Εἰσαγωγή* (book_02/ch_12), Hoche (1866) p. 97 (offset ``PDF = Hoche + 18``). Transcribed from the First1KGreek TEI-XML witness of Hoche 1866 with orthographic normalization and scan boundary verification against ``0115.png``.
+
+Calibrated diagram(s) on this folio: ``0115.g1``.

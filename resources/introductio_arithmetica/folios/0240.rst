@@ -1,0 +1,22 @@
+:folio: 0240
+:page: 224
+:book: Book I
+:unit: book_01/ch_22
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 224 — book_01/ch_22, book_01/ch_23
+
+table already studied: compared against the first row, all the succeeding rows arranged in order, whole compared to whole, exhibit the orderly species of the multiple endlessly when all are set against the same first row; compared against all those above them in succession, each against its neighbor, beginning from the second row, all the species of the superparticular are generated in their proper regularity;
+and from the third row, all the odd-numbered rows starting from the fifth, tested against the third and its successors term by term, display all the orderly species of the superpartient; while the comparisons of the multiple superparticular will hold a natural and proper order if, starting from the second row, we compare the numbers from the fifth row onward, first to first, second to second, third to third, and so on—against the third row those from the seventh, against the fourth those from the ninth, in fitting regularity as far as one has strength to follow. Clearly the lesser terms are here too reciprocally named with the prefix *sub-* toward the greater according to the designations laid down for all.
+
+----
+
+.. rubric:: Book I, Chapter 23
+
+**1.** The :g:`multiple superpartient <five-species-ratios:SP5>` is the remaining relation of number;
+this relation, along with its counterpart named with the prefix *sub-*, occurs whenever a number contains the compared number as a whole more than once—twice, three times, or any number of times—and in addition several parts of it more than one, whether 2, 3, 4, 5, and so on. Because of what we explained earlier, these parts are not halves, but thirds, fourths, fifths, and according to the same sequence.
+
+**2.** From what has already been stated, it is easy to grasp the species of this relation as well, since it varies in exactly the same manner as the one before it: double superbipartient, then double supertripartient, then double superquadripartient, and analogously—for instance, 8 to 3 is double superbipartient, and 16 to 6 is double superbipartient, and in general the numbers from 8 onward differing by 8 compared to those from 3 differing by 3, rank for rank;
+and by following what has been said above, one could discover the orderly arrangement of the remaining species as well; here too, one must understand the reciprocal naming of the compared lesser term as advancing and shifting alongside with the prefix *sub-*.
+
+**3.** Thus the ten arithmetical relations reach the end of their treatment for us, as in a first introduction. Yet there is a subtler method,

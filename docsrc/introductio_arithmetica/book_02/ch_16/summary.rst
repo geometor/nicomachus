@@ -1,20 +1,19 @@
 :order: 16
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 16: Scalene & Parallelepiped Solids (Summary)
 :title: Chapter 16: Scalene Solids, Wedges, Altars & Parallelepipeds — Summary
 :canonical_id: Book II, Ch. 16
-:original_id: D'Ooge pp. 254–255 · Hoche pp. 106–109
+:original_id: D'Ooge pp. 254–255 · Hoche pp. 106–108
 :folio: introductio_arithmetica:0270
+:folios: introductio_arithmetica:0270, introductio_arithmetica:0271
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Scalene solids (spheniskoi / wedges, altars, parallelepipeds) with three unequal dimensions contrasted against equilateral cubes and mediating prisms.
 
 .. _nicomachus-summary-2-16:
 
-======================================================================
 Chapter 16: Scalene Solids, Wedges, Altars & Parallelepipeds — Summary
 ======================================================================
-
-.. folio:: introductio_arithmetica:0270
-   :page: p. 254
 
 Overview
 --------

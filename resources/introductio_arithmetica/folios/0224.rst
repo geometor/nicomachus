@@ -1,0 +1,19 @@
+:folio: 0224
+:page: 208
+:book: Book I
+:unit: book_01/ch_14
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 208 — book_01/ch_14, book_01/ch_15
+
+with ten tongues, as the poet says, and ten mouths, or with nine lips, or three rows of teeth, or a hundred hands, or too many fingers on one hand. Similarly if, when all the factors in a number are examined and added together in one sum, it proves upon investigation that the number's own factors exceed the number itself, this is called a superabundant number, for it oversteps the symmetry which exists between the perfect and its own parts. Such are 12, 24, and certain others, for 12 has a half, 6, a third, 4, a fourth, 3, a sixth, 2, and a twelfth, 1, which added together make 16, which is more than the original 12;
+
+**4.** its parts, therefore, are greater than the whole itself. And 24 has a half, a third, fourth, sixth, eighth, twelfth, and twenty-fourth, which are 12, 8, 6, 4, 3, 2, 1. Added together they make 36, which, compared to the original number, 24, is found to be greater than it, although made up solely of its factors. Hence in this case also the parts are in excess of the whole.
+
+----
+
+.. rubric:: Book I, Chapter 15
+
+**1.** The deficient number is one which has qualities the opposite of those pointed out, and whose factors added together are less in comparison than the number itself. It is as if some animal should fall short of the natural number of limbs or parts, or as if a man should have but one eye, as in the poem, “And one round orb was fixed in his brow”; or as though one should be one-handed, or have fewer than five fingers on one hand, or lack a tongue, or some such member. Such a one would be called deficient and so to speak maimed, after the peculiar fashion of the number whose factors are less than itself, such as 8 or 14. For 8 has the factors half, fourth, and eighth, which are 4, 2, and 1, and added together they make 7, and less than the original number. The parts, therefore, fall short of making up the whole.
+
+**2.** Again, 14 has a half, a seventh, a fourteenth, 7, 2, and 1, respectively; and all together they make 10, less than the original number. So this number also is deficient in its parts, with respect to making up the whole out of them.

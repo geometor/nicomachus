@@ -1,0 +1,13 @@
+:folio: 0280
+:page: 264
+:book: Book II
+:unit: book_02/ch_21
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 264 — book_02/ch_21
+
+.. rubric:: Book II, Chapter 21
+
+**1.** After this it would be the proper time to incorporate the nature of :term:`proportions <analogia>`, a thing most essential for speculation about the nature of the universe and for the propositions of music, astronomy, and geometry, and not least for the study of the works of the ancients, and thus to bring the *Introduction to Arithmetic* to the end that is at once suitable and fitting.
+
+**2.** A :term:`proportion <analogia>`, then, is in the proper sense, the combination of two or more *ratios*, but by the more general definition the combination of

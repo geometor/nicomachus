@@ -1,21 +1,19 @@
 :order: 26
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 26: Musical Consonances & Cube Harmony (Summary)
 :title: Chapter 26: Musical Consonances & Philolaus's Cube as Geometric Harmony — Summary
 :canonical_id: Book II, Ch. 26
-:original_id: D'Ooge pp. 277–279 · Hoche pp. 134–136
-:folio: introductio_arithmetica:0293
-:hero: /_static/figures/three-classical-means-semicircle.svg
+:original_id: D'Ooge pp. 276–279 · Hoche pp. 134–136
+:folio: introductio_arithmetica:0292
+:folios: introductio_arithmetica:0292, introductio_arithmetica:0293, introductio_arithmetica:0294, introductio_arithmetica:0295
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Musical consonances (fourth 4:3, fifth 3:2, octave 2:1, twelfth 3:1, double octave 4:1) and Philolaus's cube (6 faces, 8 vertices, 12 edges) as geometric harmony.
 
 .. _nicomachus-summary-2-26:
 
-=================================================================================
 Chapter 26: Musical Consonances & Philolaus's Cube as Geometric Harmony — Summary
 =================================================================================
-
-.. folio:: introductio_arithmetica:0293
-   :page: p. 277
 
 Overview
 --------

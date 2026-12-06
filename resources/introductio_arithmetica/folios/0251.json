@@ -1,0 +1,29 @@
+{
+  "folio": "0251",
+  "edition": "introductio_arithmetica",
+  "page": "235",
+  "kind": "body",
+  "book": "Book II",
+  "section": "book_02/ch_05",
+  "unit": "book_02/ch_05",
+  "language": "en",
+  "title": "D'Ooge (1926) p. 235 — book_02/ch_05",
+  "scan_file": "0251.png",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0251.g1.png",
+      "svg_file": "0251.g1.svg",
+      "type": "diagram",
+      "caption": "D'Ooge (1926, p. 235): Manuscript crescent diagrams of compound ratios. (Interactive Vector)",
+      "bbox": [
+        4064,
+        4224,
+        1400,
+        1214
+      ],
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

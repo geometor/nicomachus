@@ -1,0 +1,8 @@
+:folio: 0001
+:page: [cover]
+:kind: archive_boilerplate
+
+Folio 0001 (D'Ooge 1926, p. [cover])
+====================================
+
+University of Michigan Library binding cover or pastedown endpaper (Google Books scan).

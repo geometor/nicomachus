@@ -1,0 +1,21 @@
+:folio: 0210
+:page: 194
+:book: Book I
+:unit: book_01/ch_08
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 194 — book_01/ch_08
+
+.. picture:: 0210.g1.svg
+   :alt: Calibrated vector diagram for 0210.g1
+   :caption: D'Ooge (1926, p. 194): Factor correspondence arcs for even-times even numbers. (Interactive Vector)
+
+**8–9.** The generation of the even-times even—so that none may escape, but all fall under a single rule—takes place thus: as one advances from the monad as from a root in the double ratio without end, all the numbers that arise are even-times even, and it is impossible to find any others besides these; for example:
+
+.. math::
+
+   1,\ 2,\ 4,\ 8,\ 16,\ 32,\ 64,\ 128,\ 256,\ 512,\ \dots
+
+and so on as far as one wishes.
+
+**10.** Each of the terms set forth has come into being through the continuous double ratio from the monad, and each is altogether even-times even; moreover, every part that it is found to have is always named after

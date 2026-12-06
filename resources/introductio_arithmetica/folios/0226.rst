@@ -1,0 +1,17 @@
+:folio: 0226
+:page: 210
+:book: Book I
+:unit: book_01/ch_16
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 210 — book_01/ch_16
+
+accompanying characteristic to end alternately in 6 or 8, and always to be even.
+
+**4.** There is a method of producing them, neat and unfailing, which neither passes by any of the perfect numbers nor fails to differentiate any of those that are not such, which is carried out in the following way.
+
+You must set forth the even-times even numbers from unity, advancing in order in one line, as far as you please: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024, 2,048, 4,096. . . . Then you must add them together, one at a time, and each time you make a summation observe the result to see what it is. If you find that it is a :term:`prime, incomposite <protos-asynthetos>` number, :g:`multiply it by the quantity of the last number added <sieve-perfect-numbers:MERSENNE>`, and the result will always be a perfect number. If, however, the result is secondary and composite, do not multiply, but add the next and observe again what the resulting number is; if it is secondary and composite, again pass it by and do not multiply; but add the next; but if it is prime and incomposite, multiply it by the last term added, and the result will be a perfect number; and so on to infinity. In similar fashion you will produce all the perfect numbers in succession, overlooking none.
+
+For example, to 1 I add 2, and observe the sum, and find that it is 3, a prime and incomposite number in accordance with our previous demonstrations; for it has no factor with denominator different from the number itself, but only that with denominator agreeing. Therefore I multiply it by the last number to be taken into the sum, that is, 2; I get :g:`6 <sieve-perfect-numbers:PERF6>`, and this I declare to be the first perfect number in actuality, and to have those parts which are beheld in the numbers of which it is composed. For it will have unity as the factor with denominator the same as itself, that is, its sixth part; and 3 as the half, which is seen in 2, and conversely 2 as its third part.
+
+**5.** Twenty-eight likewise is produced by the same method when another number, 4, is added to the previous ones. For the sum of the three, 1,

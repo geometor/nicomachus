@@ -1,0 +1,8 @@
+:folio: 0003
+:page: [endpaper]
+:kind: archive_boilerplate
+
+Folio 0003 (Hoche 1866, p. [endpaper])
+======================================
+
+Decorative marbled front endpaper; no treatise text.

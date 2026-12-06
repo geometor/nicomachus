@@ -1,0 +1,13 @@
+:folio: 0048
+:page: 30
+:book: Book I
+:unit: book_01/ch_13
+:language: grc
+:kind: body
+:title: Hoche (1866) p. 30 — book_01/ch_13
+
+τους, χωρὶς δὲ τοὺς μικτοὺς εὑρίσκομεν. ἔστι δὲ ὁ τρόπος τοῦ κοσκίνου τοιοῦτος· ἐκθέμενος τοὺς ἀπὸ
+
+.. picture:: 0048.g1.svg
+   :alt: Calibrated vector diagram for 0048.g1
+   :caption: Hoche (1866, p. 30): Sieve of Eratosthenes linear arrays (Codex G). (Interactive Vector)

@@ -1,0 +1,13 @@
+:folio: 0049
+:page: 31
+:book: Book I
+:unit: book_01/ch_13
+:language: grc
+:kind: body
+:title: Hoche (1866) p. 31 — book_01/ch_13
+
+πάντας ἐφεξῆς περισσοὺς ὡς δυνατὸν μάλιστα ἐπὶ μήκιστον στίχον, ἀρξάμενος ἀπὸ τοῦ πρώτου ἐπισκοπῶ, τίνας οἷός τέ ἐστι μετρεῖν, καὶ εὑρίσκω δυνατὸν ὄντα τοὺς δύο μέσους παραλείποντας μετρεῖν, μέχρις οὗ ἂν προχωρεῖν ἐθέλωμεν, οὐχ
+
+.. picture:: 0049.g1.svg
+   :alt: Calibrated vector diagram for 0049.g1
+   :caption: Hoche (1866, p. 31): Sieve of Eratosthenes (τὸ Ἐρατοσθένειον κόσκινον). (Interactive Vector)

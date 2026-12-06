@@ -1,0 +1,13 @@
+:folio: 0211
+:page: 195
+:book: Book I
+:unit: book_01/ch_08
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 195 — book_01/ch_08
+
+one of the terms before it, and the assembly of monads contained in that part is equal to one of the terms before it, yet by reciprocal inversion and exchange. If the terms set forth by doubling from the monad are even in count, no single middle term can be found, but invariably two, from which the reciprocal exchange of parts with values and values with parts proceeds in order—first to the two adjacent on either side, then to those lying beyond on either side, until it reaches the outermost extremes, so that the whole is named after the monad and the monad after the whole. For instance, if we take :math:`128` as the greatest term, the terms set out will be even in count—eight in all up to it—and they will not have one middle term (which is impossible in an even count), but necessarily two, :math:`8` and :math:`16`, which answer to one another alternately. For of the whole :math:`128`, the eighth part is :math:`16`, and conversely the sixteenth part is :math:`8`. Proceeding outward on either side, the fourth part is :math:`32` and the thirty-second part is :math:`4`; again, the half is :math:`64` and the sixty-fourth part is :math:`2`; and finally at the extremes, the hundred-and-twenty-eighth part is :math:`1`, while conversely the whole, corresponding to the monad, is :math:`128`.
+
+**11.** If the array is set forth in an odd count of terms—say seven, when we choose :math:`64`—there will necessarily be a single middle term in accordance with the nature of odd numbers, and this term answers to itself because it has no partner, while those flanking it on either side always answer to one another until the correspondence ends at the extremes: thus the sixty-fourth part will be :math:`1` and the whole corresponding to :math:`1` will be :math:`64`; the half will be :math:`32` and the thirty-second part :math:`2`; the fourth part :math:`16` and the sixteenth part :math:`4`; and the eighth part, without reciprocal exchange, is :math:`8` itself.
+
+**12.** It is a property of all these terms when added together in a heap that they equal the term immediately after them minus a monad, so that in every case the sum will necessarily be an odd number; for whatever falls short of an even number by a monad is always odd.

@@ -1,0 +1,18 @@
+:folio: 0272
+:page: 256
+:book: Book II
+:unit: book_02/ch_17
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 256 — book_02/ch_17
+
+**3.** For the ancients—the school of Pythagoras and his successors—beheld "the Other" and "otherness" primordially in the dyad, and "the Same" and "sameness" in the monad, as in the two root principles of all things; and these two are discovered to differ from each other by unity alone, so that "other" is fundamentally other by one and by no other number. Hence in proper usage among accurate thinkers, "the other" (*heteron*) is spoken of two things, never of more.
+
+**4.** Moreover, every odd number was demonstrated to receive its form from the monad, and every even number from the dyad. Reasonably, therefore, we shall say that the odd partakes of the nature of the Same, while the even partakes of the nature of the Other; for by cumulative addition of each—by nature itself rather than by our convention—from the odd numbers beginning at unity to infinity arises the family of squares, while from the even numbers beginning at the dyad to infinity arises that of the heteromecics.
+
+**5.** It follows necessarily, then, that the square partakes in turn of the nature of the Same—for its sides display toward one another an identical, uniform, invariable ratio resting in equality—while the heteromecic partakes of the nature of the Other; for in the exact manner that the monad differs from the dyad, separated by unity alone, so too the sides of every heteromecic number diverge from each other, one differing from the other by unity alone. For instance, setting out the continuous sequence of numbers from unity onward, I separate out and arrange the odd numbers by themselves in one line and the even numbers by themselves in another, yielding two rows:
+
+* Odd: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27
+* Even: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28
+
+The starting-point of the odd row is the monad, akin to it and possessing the nature of the Same; therefore, whether it multiplies itself in plane or solid dimension, it undergoes no change, nor does it shift any other number away from what it was at first, but keeps it in the same state—a power impossible to find in any other number. Leading the other row is the dyad, akin to it and initiating otherness; for whether it multiplies itself or another number, it brings about a departure from the original, as in twice 2 or twice 3.

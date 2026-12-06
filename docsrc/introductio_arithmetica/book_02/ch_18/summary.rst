@@ -1,21 +1,19 @@
 :order: 18
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 18: Same and Other in Numbers (Summary)
 :title: Chapter 18: Pythagorean Dualities of Same (Odd/Square) & Other (Even/Oblong) — Summary
 :canonical_id: Book II, Ch. 18
-:original_id: D'Ooge pp. 257–259 · Hoche pp. 112–115
+:original_id: D'Ooge pp. 257–259 · Hoche pp. 112–114
 :folio: introductio_arithmetica:0273
-:hero: /_static/figures/heteromecic-same-other.svg
+:folios: introductio_arithmetica:0273, introductio_arithmetica:0274, introductio_arithmetica:0275
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Pythagorean and Platonic dualism mapping Sameness onto odd numbers and squares and Otherness onto even numbers and heteromecic oblongs.
 
 .. _nicomachus-summary-2-18:
 
-======================================================================================
 Chapter 18: Pythagorean Dualities of Same (Odd/Square) & Other (Even/Oblong) — Summary
 ======================================================================================
-
-.. folio:: introductio_arithmetica:0273
-   :page: p. 257
 
 Overview
 --------

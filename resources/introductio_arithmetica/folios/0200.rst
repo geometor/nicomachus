@@ -1,0 +1,19 @@
+:folio: 0200
+:page: 184
+:book: Book I
+:unit: book_01/ch_02
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 184 — book_01/ch_02, book_01/ch_03
+
+magnitude, *per se*, or with multitude, *per se*, could never be formulated, for each of them is limitless in itself, multitude in the direction of the more, and magnitude in the direction of the less. A science, however, would arise to deal with something separated from each of them, with :term:`quantity <poson>`, set off from multitude, and :term:`size <pelikon>`, set off from magnitude.
+
+----
+
+.. rubric:: Book I, Chapter 3
+
+**1.** Again, to start afresh, since of :g:`quantity <quadrivium-tetrad:MULT>` one kind is viewed by itself, having no relation to anything else, as ‘even,’ ‘odd,’ ‘perfect,’ and the like, and the other is relative to something else and is conceived of together with its relationship to another thing, like ‘double,’ ‘greater,’ ‘smaller,’ ‘half,’ ‘one and one-half times,’ ‘one and one-third times,’ and so forth, it is clear that two scientific methods will lay hold of and deal with the whole investigation of quantity: :g:`arithmetic <quadrivium-tetrad:ARITH>`, absolute quantity, and :g:`music <quadrivium-tetrad:MUSIC>`, relative quantity.
+
+**2.** And once more, inasmuch as part of :g:`‘size’ <quadrivium-tetrad:MAGN>` is in a state of rest and stability, and another part in motion and revolution, two other sciences in the same way will accurately treat of ‘size,’ :g:`geometry <quadrivium-tetrad:GEOM>` the part that abides and is at rest, :g:`astronomy <quadrivium-tetrad:ASTRON>` that which moves and revolves.
+
+**3.** Without the aid of these, then, it is not possible to deal accurately with the forms of being nor to discover the truth in things, knowledge of which is wisdom, and evidently not even to philosophize properly, for “just as painting contributes to the menial arts toward correctness of theory, so in truth lines, numbers, harmonic intervals, and the revolutions of circles bear aid to the learning of the doctrines of wis-

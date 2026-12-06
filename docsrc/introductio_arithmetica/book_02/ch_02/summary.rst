@@ -1,21 +1,19 @@
 :order: 2
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 2: Inverse Reduction to Equality (Summary)
 :title: Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Summary
 :canonical_id: Book II, Ch. 2
-:original_id: D'Ooge pp. 230–232 · Hoche pp. 74–76
+:original_id: D'Ooge pp. 230–232 · Hoche pp. 74–75
 :folio: introductio_arithmetica:0246
-:hero: /_static/figures/equality-unfolding-tree.svg
+:folios: introductio_arithmetica:0246, introductio_arithmetica:0247, introductio_arithmetica:0248
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Universal inverse three-subtraction algorithm reducing any three terms in geometric proportion back to primordial Equality (1, 1, 1).
 
 .. _nicomachus-summary-2-2:
 
-==============================================================================
 Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Summary
 ==============================================================================
-
-.. folio:: introductio_arithmetica:0246
-   :page: p. 230
 
 Overview
 --------

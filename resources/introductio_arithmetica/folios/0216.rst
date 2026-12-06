@@ -1,0 +1,94 @@
+:folio: 0216
+:page: 200
+:book: Book I
+:unit: book_01/ch_10
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 200 — book_01/ch_10
+
+.. picture:: 0216.g1.svg
+   :alt: Calibrated vector diagram for 0216.g1
+   :caption: D'Ooge (1926, p. 200): Table of odd-times even numbers (Breadth × Length). (Interactive Vector)
+
+taking the second number of the same row, multiply those same terms from the top as far as you have them and record the results; then again with the third number multiply the same terms from the top—and as far as you advance, no others will be generated for you except the odd-times even numbers.
+
+**9.** By way of example, let us take the first number of the row of odds and multiply by it all the terms of the other row in order:
+
+.. math::
+
+   3 \times 4,\quad 3 \times 8,\quad 3 \times 16,\quad 3 \times 32,\ \dots
+
+and so to infinity; for these will be:
+
+.. math::
+
+   12,\quad 24,\quad 48,\quad 96,
+
+which must be set down in a single row. Then starting afresh with the second number, do the same—:math:`5 \times 4`, :math:`5 \times 8`, :math:`5 \times 16`, :math:`5 \times 32`—for these will be produced:
+
+.. math::
+
+   20,\quad 40,\quad 80,\quad 160.
+
+Next do the same with the third number, :math:`7`—:math:`7 \times 4`, :math:`7 \times 8`, :math:`7 \times 16`, :math:`7 \times 32`—for the resulting numbers are:
+
+.. math::
+
+   28,\quad 56,\quad 112,\quad 224,
+
+and continuing in the same way as far as you please, the rule will hold true for you:
+
+.. list-table:: Generators and Table of Odd-Times Even Numbers (Breadth × Length)
+   :header-rows: 2
+
+   * - 3
+     - 5
+     - 7
+     - 9
+     - 11
+     - 13
+     - 15
+   * - 4
+     - 8
+     - 16
+     - 32
+     - 64
+     - 128
+     - 256
+   * - 12
+     - 24
+     - 48
+     - 96
+     - 192
+     - 384
+     - 768
+   * - 20
+     - 40
+     - 80
+     - 160
+     - 320
+     - 640
+     - 1280
+   * - 28
+     - 56
+     - 112
+     - 224
+     - 448
+     - 896
+     - 1792
+   * - 36
+     - 72
+     - 144
+     - 288
+     - 576
+     - 1152
+     - 2304
+   * - 44
+     - 88
+     - 176
+     - 352
+     - 704
+     - 1408
+     - 2816
+
+**10.** When you have arranged the products of each multiplication in its own row, making the rows parallel to one another, there

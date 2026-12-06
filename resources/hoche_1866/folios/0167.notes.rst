@@ -1,0 +1,8 @@
+:folio: 0167
+:page: 149
+:kind: body
+
+Folio 0167 (Hoche 1866, p. 149)
+===============================
+
+Greek appendix *Codicis Cizensis Problemata Arithmetica* edited by Richard Hoche (1866), p. 149. Transcribed from First1KGreek TEI-XML witness and verified against ``0167.png``.

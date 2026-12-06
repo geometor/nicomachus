@@ -5,17 +5,15 @@
 :canonical_id: Book I, Ch. 20
 :original_id: D'Ooge p. 220 · Hoche pp. 55–56
 :folio: introductio_arithmetica:0236
+:folios: introductio_arithmetica:0236
 :hero: /_static/figures/five-species-ratios.svg
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Third species of relative inequality: the Superpartient ((n+k):n for k >= 2, gcd(k,n)=1 — superbipartient, supertripartient, ...) and its subsuperpartient inverse.
 
 .. _nicomachus-en-1-20:
 
-==========================================================
 Chapter 20: Third Species of Inequality: The Superpartient
 ==========================================================
-
-.. folio:: introductio_arithmetica:0236
-   :page: p. 220
 
 **1.** It is the :g:`superpartient <five-species-ratios:SP3>` (:term:`epimeres <epimeres>`) relation when a number contains within itself the whole of the number compared and in addition more than one part of it; and ‘more than one’ starts with 2 and goes on to all the numbers in succession. Thus the root-form of the superpartient is naturally the one which has in addition to the whole two parts of the number compared, and as a species will be called superbipartient; after this the one with three parts besides the whole will be called supertripartient as a species; then comes the superquadripartient, the superquintipartient, and so forth.
 

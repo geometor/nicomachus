@@ -1,0 +1,8 @@
+:folio: 0001
+:page: [cover]
+:kind: archive_boilerplate
+
+Folio 0001 (Hoche 1866, p. [cover])
+===================================
+
+Front cloth/marbled binding cover of the University of Toronto copy of Hoche (1866).

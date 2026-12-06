@@ -1,0 +1,19 @@
+:folio: 0271
+:page: 255
+:book: Book II
+:unit: book_02/ch_16
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 255 — book_02/ch_16, book_02/ch_17
+
+Others call these same numbers *wasp-bodies* (*sphēkiskoi*), since the body of wasps in particular is pinched inward at the middle and displays the likeness just mentioned; from this, likely enough, the term *sphēkōma* (cinching) also took its name, for wherever a thing is drawn tight, it mimics the wasp's waist. Still others name them *altars* (*bōmiskoi*) from an apt comparison; for archaic altars, and especially Ionic ones, neither have breadth equal to depth, nor these two equal to length, nor base equal to summit, but vary in all their dimensions.
+
+**3.** Accordingly, midway between two extremes—the cube and the scalene, the one extended in complete equality and the other in complete inequality—stand the solid numbers called *parallelepipeds*, whose plane faces are heteromecic numbers, just as the faces of cubes themselves were square numbers, as has already been shown.
+
+----
+
+.. rubric:: Book II, Chapter 17
+
+**1.** Beginning afresh, a number is called :term:`heteromecic <heteromekes>` when, laid out as a plane diagram, its drawing is four-sided and right-angled, yet its sides are not equal to one another nor is its length equal to its breadth, but they differ by unity—such as 2, 6, 12, 20, 30, 42, and those following. For whoever sketches them in a plane will invariably construct them thus: once 2 is 2, twice 3 is 6, thrice 4 is 12, and the rest proportionally—four times 5, five times 6, six times 7, seven times 8, and onward without end—requiring only that one side exceed the remaining side by unity and by no other number.
+
+**2.** Should the sides differ from one another by anything other than unity—such as by two, three, four, or the rest, as in twice 4, thrice 6, four times 8, or any other difference whatever—such a number will no longer strictly be termed *heteromecic*, but *promecic* (oblong).

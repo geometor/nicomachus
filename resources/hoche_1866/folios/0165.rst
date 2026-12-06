@@ -1,0 +1,9 @@
+:folio: 0165
+:page: 147
+:book: Book II
+:unit: book_02/ch_29
+:language: grc
+:kind: body
+:title: Hoche (1866) p. 147 — book_02/ch_29
+
+καὶ συμβεβηκότων τοσαῦτα ὡς ἐν πρώτῃ εἰσαγωγῇ ἀρκείτω.

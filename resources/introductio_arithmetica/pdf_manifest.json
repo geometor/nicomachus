@@ -1,12 +1,12 @@
 {
   "edition": "introductio_arithmetica",
-  "source_pdf": "resources/introductio_arithmetica/pdfs/hoche_1866_teubner.pdf",
-  "total_pages": 224,
+  "source_pdf": "resources/introductio_arithmetica/pdfs/dooge_1926_michigan.pdf",
+  "archive_id": "NicomachusIntroToArithmetic",
+  "total_pages": 348,
   "dpi": 300,
   "preserve_color": false,
   "folio_png_count": 348,
-  "rendered_new_count": 0,
-  "extracted_text_pages": 215,
-  "extracted_graphics_count": 0,
-  "extracted_graphics": []
+  "content_folio_count": 108,
+  "body_folio_count": 106,
+  "extracted_graphics_count": 17
 }

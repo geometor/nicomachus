@@ -1,0 +1,8 @@
+:folio: 0123
+:page: 107
+:kind: bound_with
+
+Folio 0123 (D'Ooge 1926, p. 107)
+================================
+
+Secondary scholarly monograph bound ahead of Nicomachus: Robbins & Karpinski, *Part I, Ch. VII: The Philosophy of Nicomachus* (D'Ooge 1926, p. 107).

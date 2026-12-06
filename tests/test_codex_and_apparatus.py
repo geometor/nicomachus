@@ -61,7 +61,11 @@ def test_apparatus_jsons_and_rst_anchors() -> None:
     assert len(glossary) >= 25
     assert len(concordance["loci"]) >= 20
 
-    bib_rst = (BOOK_DIR / "bibliography.rst").read_text(encoding="utf-8")
+    bib_rst = "\n".join(
+        p.read_text(encoding="utf-8")
+        for subdir in ("bibliography", "sources", "concordance")
+        for p in sorted((ROOT / "docsrc" / subdir).glob("*.rst"))
+    )
     per_rst = "\n".join(p.read_text(encoding="utf-8") for p in sorted((BOOK_DIR / "people").glob("*.rst")))
     glo_rst = (BOOK_DIR / "glossary.rst").read_text(encoding="utf-8")
 

@@ -1,20 +1,19 @@
 :order: 6
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 6: Number as Cosmic Exemplar (Summary)
 :title: Chapter 6: Number as Cosmic Exemplar in the Mind of the Creator — Summary
 :canonical_id: Book I, Ch. 6
 :original_id: D'Ooge pp. 189–190 · Hoche pp. 12–13
 :folio: introductio_arithmetica:0205
+:folios: introductio_arithmetica:0205, introductio_arithmetica:0206
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Scientific number as the pre-existent cosmic exemplar in the mind of the Creator, ordering all material things by harmonious ratio.
 
 .. _nicomachus-summary-1-6:
 
-=========================================================================
 Chapter 6: Number as Cosmic Exemplar in the Mind of the Creator — Summary
 =========================================================================
-
-.. folio:: introductio_arithmetica:0205
-   :page: p. 189
 
 Overview
 --------

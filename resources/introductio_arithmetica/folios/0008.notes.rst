@@ -1,0 +1,8 @@
+:folio: 0008
+:page: [verso]
+:kind: blank
+
+Folio 0008 (D'Ooge 1926, p. [verso])
+====================================
+
+Blank verso preceding the 1926 Macmillan title page.

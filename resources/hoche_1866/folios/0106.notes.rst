@@ -1,0 +1,8 @@
+:folio: 0106
+:page: 88
+:kind: body
+
+Folio 0106 (Hoche 1866, p. 88)
+==============================
+
+Critical Greek text of Nicomachus, *Ἀριθμητικὴ Εἰσαγωγή* (book_02/ch_08), Hoche (1866) p. 88 (offset ``PDF = Hoche + 18``). Transcribed from the First1KGreek TEI-XML witness of Hoche 1866 with orthographic normalization and scan boundary verification against ``0106.png``.

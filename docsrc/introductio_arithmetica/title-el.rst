@@ -8,7 +8,9 @@
 :persons_label: Πρόσωπα
 :bibliography_label: Βιβλιογραφία
 :glossary_label: Γλωσσάριον
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
+:folio: hoche_1866:0007
+:folios: hoche_1866:0007, hoche_1866:0019
 
 .. _introductio-arithmetica-title-el:
 

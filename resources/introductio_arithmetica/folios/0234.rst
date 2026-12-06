@@ -1,0 +1,15 @@
+:folio: 0234
+:page: 218
+:book: Book I
+:unit: book_01/ch_19
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 218 — book_01/ch_19
+
+**12.** term 3 in either direction, are to be taken into consideration. The difference, for these numbers, will progress after the series of the even numbers, being 2 for the first, 4 for the next, 6 for the third; and this difference nature has of her own accord interpolated for us between these rows that are being examined, as is evident in the diagram.
+
+**13.** The fourth row, whose common origin in both directions is 16, and whose cross-lines end with the terms 4, exhibits the third species of multiple, the quadruple, when it is compared with that same first row according to corresponding positions, first term with first, second with second, third with third, and so on. Again, the differences of these numbers are 3, 6, then 9, then 12, and the quantities that progress by steps of 3. These are detected in the structure of the diagram in places just above the quadruples, and in the subsequent forms of the multiple the analogy will hold throughout.
+
+**14.** In comparison with the second line reading either way, which begins with the common origin 4 and runs over in cross-lines to the term 2 in each row, the lines which are next in order beneath display the first species of the superparticular, that is, the sesquialter, between terms occupying corresponding places. Thus by divine nature, not by our convention or agreement, the superparticulars are of later origin than the multiples. For illustration, 3 is the sesquialter of 2, 6 of 4, 9 of 6, 12 of 8, 15 of 10, and throughout thus. They have as a difference the successive numbers from unity, like those before them.
+
+**15.** The sesquitertians, the second species of superparticular, proceed with a regular, even advance from :math:`4:3`, :math:`8:6`, :math:`12:9`, :math:`16:12`, and so on; having also a regular increase of their differences. And in the other multiple and superparticular relations you will see that the results are in harmony and not by any means inconsistent as you go on to infinity.

@@ -1,0 +1,17 @@
+:folio: 0232
+:page: 216
+:book: Book I
+:unit: book_01/ch_19
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 216 — book_01/ch_19
+
+**4.** If we care to investigate the second species of the superparticular, the sesquitertian (for the fraction naturally following after the half is the third), we shall have this definition of it—a number which contains the whole of the number compared, and a third of it in addition to the whole. We may have examples of it, in the proper order, in the successive quadruples beginning with 4 joined to the triples from 3, each term with the one in the corresponding position in the series, for example, :math:`4:3`, :math:`8:6`, :math:`12:9`, and so on to infinity.
+
+**5.** It is plain that that which corresponds to the sesquitertian but is called, with the prefix sub-, subsesquitertian, is the number, the whole of which is contained and a third part in addition, for example, :math:`3:4`, :math:`6:8`, :math:`9:12`, and the similar pairs of numbers in the same position in the series.
+
+**6.** And we must observe the never-failing corollary of all this, that the first forms in each series, the so-called root numbers, are next to one another in the natural series; the next after the root-forms show an interval of only one number; the third two; the fourth three; the fifth four; and so on, as far as you like.
+
+**7.** Furthermore, that the fraction after which each of the superparticulars is named is seen in the lesser of the root numbers, never in the greater.
+
+**8.** That by nature and by no disposition of ours the multiple is a more elementary and an older form than the superparticular we shall shortly learn, through a somewhat intricate process. And here, for a simple

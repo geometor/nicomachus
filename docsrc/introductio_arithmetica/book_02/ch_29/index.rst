@@ -5,17 +5,15 @@
 :canonical_id: Book II, Ch. 29
 :original_id: D'Ooge pp. 284–286 · Hoche pp. 144–147
 :folio: introductio_arithmetica:0300
+:folios: introductio_arithmetica:0300, introductio_arithmetica:0301, introductio_arithmetica:0302
 :hero: /_static/figures/cube-most-perfect-proportion.svg
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The Most Perfect Three-Dimensional Proportion (6 : 8 :: 9 : 12), uniting arithmetic, geometric, and harmonic proportions with all fundamental musical concords.
 
 .. _nicomachus-en-2-29:
 
-=========================================================
 Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12)
 =========================================================
-
-.. folio:: introductio_arithmetica:0300
-   :page: p. 284
 
 .. picture:: /_static/figures/cube-most-perfect-proportion.svg
    :alt: Most Perfect Three-Dimensional Proportion 6 : 8 :: 9 : 12
@@ -27,9 +25,6 @@ For this alone among the rest could properly and truly be called harmony, since 
 **2.** Whenever, then, between two extreme terms—both three-dimensional, whether formed equally by equal by equal so as to be cubes, or equally by equal by unequal so as to be beams or plinths, or unequally by unequal by unequal so as to be scalene—two other middle terms are found preserving alternately and promiscuously the same ratios toward the extremes, so that while one maintains the harmonic proportion, the other completes the arithmetic:
 it follows of necessity, when the four terms are so disposed, that the geometric proportion also shines forth interwoven and tested alongside both means: as the greatest is to the third from it, so is the second below it to the fourth—for such an arrangement makes the product of the means equal to the product of the extremes.
 
-.. folio:: introductio_arithmetica:0301
-   :page: p. 285
-
 Again, if the greatest term stands to the one below it in the same difference as this latter stands to the least, such an examination reveals the arithmetic proportion, and the sum of the extremes is double that mean.
 And if the third term from the greatest exceeds and is exceeded by the same fractional part of the extremes themselves, that is harmonic, and the product of the mean with the sum of the extremes is twice the product of the extremes.
 
@@ -38,9 +33,6 @@ By the geometric, as :math:`12` is to :math:`8`, so is :math:`9` to :math:`6`; b
 
 Moreover, :math:`8 : 6` or :math:`12 : 9` gives the fourth in sesquitertian ratio; :math:`9 : 6` or :math:`12 : 8` gives the fifth in sesquialter ratio; and :math:`12 : 6` gives the octave in double ratio.
 And what remains, :math:`9 : 8`, is the interval of a whole tone (*toniaion*) in superoctave ratio—which serves as the common measure of all ratios in music, being indeed better known because it is in fact the difference between the first and most elementary concords toward one another.
-
-.. folio:: introductio_arithmetica:0302
-   :page: p. 286
 
 **4.** Concerning the phenomena and properties inherent in numbers, let thus much suffice as a first introduction.
 

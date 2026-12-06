@@ -1,0 +1,15 @@
+:folio: 0263
+:page: 247
+:book: Book II
+:unit: book_02/ch_12
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 247 — book_02/ch_12
+
+Every square figure diagonally divided is resolved into two triangles and every square number is resolved into two consecutive triangular numbers, and hence is made up of two successive triangular numbers. For example, 1, 3, 6, 10, 15, 21, 28, 36, 45, 55, and so on, are triangular numbers and 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, squares.
+
+**2.** If you add any two consecutive triangles that you please, you will always make a square, and hence, whatever square you resolve, you will be able to make two triangles of it.
+
+Again, any triangle joined to any square figure makes a pentagon, for example, the triangle 1 joined with the square 4 makes the pentagon 5; the next triangle, 3 of course, with 9, the next square, makes the pentagon 12; the next, 6, with the next square, 16, gives the next pentagon, 22; 10 and 25 give 35; and so on.
+
+**3.** Similarly, if the triangles are added to the pentagons, following

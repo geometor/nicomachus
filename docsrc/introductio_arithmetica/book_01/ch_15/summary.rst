@@ -1,20 +1,19 @@
 :order: 15
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 15: Deficient Numbers (Summary)
 :title: Chapter 15: Deficient Numbers — Summary
 :canonical_id: Book I, Ch. 15
 :original_id: D'Ooge p. 208 · Hoche pp. 38–39
 :folio: introductio_arithmetica:0224
+:folios: introductio_arithmetica:0224
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Deficient even numbers (such as 8 and 14), whose proper aliquot parts fall short of the whole number itself.
 
 .. _nicomachus-summary-1-15:
 
-=======================================
 Chapter 15: Deficient Numbers — Summary
 =======================================
-
-.. folio:: introductio_arithmetica:0224
-   :page: p. 208
 
 Overview
 --------

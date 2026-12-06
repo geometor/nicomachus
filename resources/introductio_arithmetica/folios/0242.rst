@@ -1,0 +1,16 @@
+:folio: 0242
+:page: 226
+:book: Book I
+:unit: book_01/ch_23
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 226 — book_01/ch_23
+
+and unbounded are shaped and bounded by the former, attaining their fitting order and symmetry, and as though beneath a seal or measure all things falling under it partake of likeness and common name.
+
+**4.** For thus with good reason will the rational part of the soul bring order to the irrational, and spirit and appetite—arrayed within the two species of inequality—be harmonized by the reasoning faculty as by a kind of :term:`equality <isotes>` and sameness; and from this equalization will rightly issue for us the so-called ethical virtues: temperance, courage, gentleness, self-mastery, endurance, and the like.
+
+**5.** Come then, let us examine what kind of theorem this is that leads into these natural truths. It demonstrates that out of sole and primal equality, as from a mother and root, all the manifold species and varieties of inequality are born. Let there be set before us in three terms any equal numbers: first :g:`units <equality-unfolding-tree:ROOT111>`, then twos in another set of three, then threes, then fours, then fives, and so on as far as you wish.
+
+**6.** When these are set forth in this manner, not by human contrivance but by a divine reason and by nature herself, first will be generated the multiples—and of these, the double will lead, after it the triple, upon that the quadruple, then the quintuple, and according to the order we learned earlier to infinity; second, the superparticular—and of this again the foremost species, the sesquialter, will lead, upon it the next, the sesquitertian,
+upon these the next in rank, the sesquiquartan, sesquiquintan, sesquisextan, and analogously to infinity; third, the superpartient—and again of this itself the superbipartient will lead, directly following it the supertripartient, then the

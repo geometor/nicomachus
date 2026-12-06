@@ -1,0 +1,9 @@
+:folio: 0294
+:page: 278
+:book: Book II
+:unit: book_02/ch_26
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 278 — book_02/ch_26
+
+mean to the difference of the mean and the least; again, the mean is greater than the less by one fraction of itself and less than the greater by another fraction of itself, yet it is greater and less by one and the same fraction of the extremes themselves; and besides, the extremes added together and multiplied by the mean produce twice the product of the extremes with one another. Moreover, the fourth is :math:`8 : 6`, which is sesquitertian; the fifth is :math:`12 : 8`, which is sesquialter; the octave, being the compound of both, is :math:`12 : 6`, which is double;

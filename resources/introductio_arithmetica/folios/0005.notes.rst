@@ -1,0 +1,8 @@
+:folio: 0005
+:page: [flyleaf]
+:kind: blank
+
+Folio 0005 (D'Ooge 1926, p. [flyleaf])
+======================================
+
+Blank front flyleaf.

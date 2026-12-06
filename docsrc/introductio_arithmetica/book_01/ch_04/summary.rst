@@ -1,20 +1,19 @@
 :order: 4
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 4: Priority of Arithmetic (Summary)
 :title: Chapter 4: Ontological Priority of Arithmetic via Co-Removal — Summary
 :canonical_id: Book I, Ch. 4
 :original_id: D'Ooge pp. 187–188 · Hoche pp. 9–10
 :folio: introductio_arithmetica:0203
+:folios: introductio_arithmetica:0203, introductio_arithmetica:0204
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Proof of the ontological priority of Arithmetic over Geometry by non-reciprocal co-removal (synanairein): numbers can exist without figures, not conversely.
 
 .. _nicomachus-summary-1-4:
 
-======================================================================
 Chapter 4: Ontological Priority of Arithmetic via Co-Removal — Summary
 ======================================================================
-
-.. folio:: introductio_arithmetica:0203
-   :page: p. 187
 
 Overview
 --------

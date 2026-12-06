@@ -1,0 +1,15 @@
+:folio: 0235
+:page: 219
+:book: Book I
+:unit: book_01/ch_19
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 219 — book_01/ch_19
+
+**16–17.** The following feature of the diagram, moreover, is of no less exactness. The terms at the corners are units; the one at the beginning a simple unit, that at the end the unit of the third course, and the other two units of the second course appearing twice; so that the product (of the first two) is equal to the square (of the last).
+
+**18.** Furthermore, in reading either way there is an even progress from unity to the tens, and again on the opposite sides two other progressions from 10 to 100.
+
+**19.** The terms on the diagonal from 1 to 100 are all square numbers, the products of equals by equals, and those flanking them on either side are all heteromecic, unequal, and the products of sides of which one is greater than the other by unity; and so the sum of two successive squares and twice the heteromecic numbers between them is always a square, and conversely a square is always produced from the two heteromecic numbers on the sides and twice the square between them.
+
+**20.** An ambitious person might find many other pleasing things displayed in this diagram, upon which it is not now the time to dwell,

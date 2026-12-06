@@ -1,0 +1,8 @@
+:folio: 0009
+:page: [iii]
+:kind: frontmatter
+
+Folio 0009 (D'Ooge 1926, p. [iii])
+==================================
+
+Title page of Martin Luther D'Ooge's 1926 English edition (*New York: The Macmillan Company, 1926*), verified by multimodal scan vision.

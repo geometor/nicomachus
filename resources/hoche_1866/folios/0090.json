@@ -1,0 +1,29 @@
+{
+  "folio": "0090",
+  "edition": "hoche_1866",
+  "page": "72",
+  "kind": "body",
+  "book": "Book I",
+  "section": "book_01/ch_23",
+  "unit": "book_01/ch_23",
+  "language": "grc",
+  "title": "Hoche (1866) p. 72 — book_01/ch_23",
+  "scan_file": "0090.png",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0090.g1.png",
+      "svg_file": "0090.g1.svg",
+      "type": "diagram",
+      "caption": "Hoche (1866, p. 72): Codex G scholia on superparticular and superpartient species. (Interactive Vector)",
+      "bbox": [
+        0,
+        1184,
+        998,
+        765
+      ],
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

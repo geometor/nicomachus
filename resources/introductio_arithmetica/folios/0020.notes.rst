@@ -1,0 +1,8 @@
+:folio: 0020
+:page: 4
+:kind: bound_with
+
+Folio 0020 (D'Ooge 1926, p. 4)
+==============================
+
+Secondary scholarly monograph bound ahead of Nicomachus: Robbins & Karpinski, *Part I, Ch. I: The Sources of Greek Mathematics* (D'Ooge 1926, p. 4).

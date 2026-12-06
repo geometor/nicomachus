@@ -1,21 +1,19 @@
 :order: 20
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 20: Cubes from Odd Blocks (Summary)
 :title: Chapter 20: Generation of Cubes from Consecutive Odd Blocks — Summary
 :canonical_id: Book II, Ch. 20
 :original_id: D'Ooge pp. 261–263 · Hoche pp. 117–119
 :folio: introductio_arithmetica:0277
-:hero: /_static/figures/nicomachus-sum-of-cubes.svg
+:folios: introductio_arithmetica:0277, introductio_arithmetica:0278, introductio_arithmetica:0279
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Square-oblong identities culminating in Nicomachus's Sum-of-Cubes Theorem: consecutive blocks of odd numbers sum directly to successive cubes k^3.
 
 .. _nicomachus-summary-2-20:
 
-=====================================================================
 Chapter 20: Generation of Cubes from Consecutive Odd Blocks — Summary
 =====================================================================
-
-.. folio:: introductio_arithmetica:0277
-   :page: p. 261
 
 Overview
 --------

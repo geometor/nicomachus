@@ -1,0 +1,15 @@
+:folio: 0201
+:page: 185
+:book: Book I
+:unit: book_01/ch_03
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 185 — book_01/ch_03
+
+dom,” says the Pythagorean :person:`Androcydes <androcydes>`.
+
+**4.** Likewise :person:`Archytas of Tarentum <archytas>`, at the beginning of his treatise *On Harmony* (:cite:`archytas:dk47b1`), says the same thing, in about these words: “It seems to me that they do well to study mathematics, and it is not at all strange that they have correct knowledge about each thing, what it is.
+
+For if they knew rightly the nature of the whole, they were also likely to see well what is the nature of the parts. About geometry, indeed, and arithmetic and astronomy, they have handed down to us a clear understanding, and not least also about music. For these seem to be sister sciences; for they deal with sister subjects, the first two forms of being.”
+
+**5.** :person:`Plato <plato>`, too, at the end of the thirteenth book of the *Laws*, to which

@@ -1,0 +1,25 @@
+:folio: 0228
+:page: 212
+:book: Book I
+:unit: book_01/ch_16
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 212 — book_01/ch_16, book_01/ch_17
+
+**9.** number of all, and alone incomposite. I multiply it, therefore, by the last term taken into the summation, that is, by itself, and my result
+
+**10.** is 1; for 1 times 1 equals 1. Thus unity is perfect potentially; for it is potentially equal to its own parts, the others actually.
+
+----
+
+.. rubric:: Book I, Chapter 17
+
+**1.** Now that we have given a preliminary systematic account of absolute quantity we come in turn to relative quantity.
+
+**2.** Of relative quantity, then, the highest generic divisions are two, :term:`equality <isotes>` and inequality; for everything viewed in comparison with another thing is either equal or unequal, and there is no third thing besides these.
+
+**3.** Now the :g:`equal <five-species-ratios:EQ11>` is seen, when of the things compared one neither exceeds nor falls short in comparison with the other, for example, 100 compared with 100, 10 with 10, 2 with 2, a mina with a mina, a talent with a talent, a cubit with a cubit, and the like, either in bulk, length, weight, or any kind of quantity.
+
+**4.** And as a peculiar characteristic, also, this relation is of itself not to be divided or separated, as being most elementary, for it admits of no difference. For there is no such thing as this kind of equality and that kind, but the equal exists in one and the same manner.
+
+**5.** And that which corresponds to an equal thing, to be sure, does not have a different name from it, but the same;

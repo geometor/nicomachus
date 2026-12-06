@@ -1,0 +1,13 @@
+:folio: 0207
+:page: 191
+:book: Book I
+:unit: book_01/ch_07
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 191 — book_01/ch_07
+
+by the natural reciprocal opposition of these two kinds; whereas an **odd** number is that which cannot undergo this, being cut instead into two unequal parts.
+
+**4.** In another ancient formulation, an **even** number is that which can be cut both into two equal parts and into two unequal parts—except for the primal **dyad** within it, which admits only the one bisection into equals—and which in any cut displays only one of the two species of number at a time, however it be divided, unmixed with the other; while an **odd** number is that which in every cut—which is always into unequal parts—displays at once both species of number, never unblended with each other, but always together.
+
+**5.** And by the mutual definition of each through the other, an **odd** number is that which differs by a monad on either side from an even number—that is, toward the greater and toward the less—while an **even** number is that which differs by a monad on either side from an odd number, being greater by a monad and less by a monad.

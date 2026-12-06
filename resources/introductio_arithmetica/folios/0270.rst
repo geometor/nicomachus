@@ -1,0 +1,17 @@
+:folio: 0270
+:page: 254
+:book: Book II
+:unit: book_02/ch_15
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 254 — book_02/ch_15, book_02/ch_16
+
+**3.** Universally, every square is a single plane surface and possesses four angles and four sides; whereas every cube, having grown from each square multiplied by its own side, will have six plane faces in all, each equal to its parent square, twelve edges, each equal and containing the same count of units as the side of its parent square, and eight solid angles, each enclosed by three edges of the same measure as each edge of its parent square.
+
+----
+
+.. rubric:: Book II, Chapter 16
+
+**1.** Since the cube is a solid figure equal-sided throughout—in length, depth, and breadth—and equally dimensioned across the so-called six orientations, it follows directly that opposed to it stands the solid whose dimensions are nowhere equal to one another, having depth unequal to breadth, and length unequal to both of them, such as twice three times four, or twice four times eight, or thrice five times twelve, or arranged by some other inequality of this sort.
+
+**2.** Solid figures of this kind, all of whose dimensions differ from one another, are termed simply *scalenes*. Some designate them by various names and call them *wedges* (*sphēniskoi*), for wedges fashioned by carpenters, builders, metalworkers, and practitioners of other crafts are unequal-sided in every direction, entering from a sharper edge and broadening unequally along every dimension.
