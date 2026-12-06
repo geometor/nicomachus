@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
-:breadcrumb_title: Ch. 9: Square Numbers
-:title: Chapter 9: Square Numbers and Odd-Number Gnomons
+:breadcrumb_title: Chapter IX
+:title: Book II, Chapter IX
 :canonical_id: Book II, Ch. 9
 :original_id: D'Ooge pp. 242–243 · Hoche pp. 90–91
 :folio: introductio_arithmetica:0258
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-9:
 
-Chapter 9: Square Numbers and Odd-Number Gnomons
-================================================
+Chapter IX
+==========
 
 .. picture:: /_static/figures/polygonal-alpha-gnomons.svg
    :alt: Polygonal Numbers Built by Alpha-Pebble Gnomons and Decomposed into Triangles

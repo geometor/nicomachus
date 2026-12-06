@@ -1,8 +1,8 @@
 :order: 10
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 10: Pentagonal Numbers (Greek)
-:title: Chapter 10: Pentagonal Numbers and Gnomons Differing by Three — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιʹ
 :canonical_id: Book II, Ch. 10
 :original_id: Hoche pp. 92–93
 :folio: hoche_1866:0110
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-10:
 
-Chapter 10: Pentagonal Numbers and Gnomons Differing by Three — Greek (Hoche 1866)
-==================================================================================
+Κεφάλαιον ιʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 10 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

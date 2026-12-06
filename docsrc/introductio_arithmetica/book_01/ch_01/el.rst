@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 1: Philosophy as Love of Wisdom (Greek)
-:title: Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον αʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον αʹ
 :canonical_id: Book I, Ch. 1
 :original_id: Hoche pp. 1–3
 :folio: hoche_1866:0019
@@ -14,10 +14,10 @@
 .. _sec_01_philosophy_quadrivium_primes-el:
 .. _nicomachus-el-1-1:
 
-Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality — Greek (Hoche 1866)
-=================================================================================
+Κεφάλαιον αʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 1 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον αʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

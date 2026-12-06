@@ -1,7 +1,7 @@
 :order: 12
 :layout: book
-:breadcrumb_title: Ch. 12: Triangular Decomposition of Polygons
-:title: Chapter 12: Decomposition of Squares and Polygons into Triangles
+:breadcrumb_title: Chapter XII
+:title: Book II, Chapter XII
 :canonical_id: Book II, Ch. 12
 :original_id: D'Ooge pp. 246–248 · Hoche pp. 95–99
 :folio: introductio_arithmetica:0262
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-12:
 
-Chapter 12: Decomposition of Squares and Polygons into Triangles
-================================================================
+Chapter XII
+===========
 
 .. picture:: /_static/figures/polygonal-alpha-gnomons.svg
    :alt: Polygonal Numbers Built by Alpha-Pebble Gnomons and Decomposed into Triangles

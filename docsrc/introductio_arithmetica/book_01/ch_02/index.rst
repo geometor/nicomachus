@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
-:breadcrumb_title: Ch. 2: Eternal Being, Magnitude & Multitude
-:title: Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude
+:breadcrumb_title: Chapter II
+:title: Book I, Chapter II
 :canonical_id: Book I, Ch. 2
 :original_id: D'Ooge pp. 182–184 · Hoche pp. 3–5
 :folio: introductio_arithmetica:0198
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-1-2:
 
-Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude
-===============================================================
+Chapter II
+==========
 
 **1.** Those things, however, are immaterial, eternal, without end, and it is in their nature to persist ever the same and unchanging, abiding by their own essential being, and each one of them is called real in the proper sense. But what are involved in birth and destruction, growth and diminution, all kinds of change and participation, are seen to vary continually, and while they are called real things, by the same term as the former, so far as they partake of them, they are not actually real by their own nature; for they do not abide for even the shortest moment in the same condition, but are always passing over in all sorts of changes.
 

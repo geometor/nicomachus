@@ -1,7 +1,7 @@
 :order: 19
 :layout: book
-:breadcrumb_title: Ch. 19: The Superparticular
-:title: Chapter 19: Second Species of Inequality: The Superparticular
+:breadcrumb_title: Chapter XIX
+:title: Book I, Chapter XIX
 :canonical_id: Book I, Ch. 19
 :original_id: D'Ooge pp. 215–220 · Hoche pp. 49–55
 :folio: introductio_arithmetica:0231
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-19:
 
-Chapter 19: Second Species of Inequality: The Superparticular
-=============================================================
+Chapter XIX
+===========
 
 **1.** The :g:`superparticular <five-species-ratios:SP2>` (:term:`epimorios <epimorios>`), the second species of the greater both naturally and in order, is a number that contains within itself the whole of the number compared with it, and some one factor of it besides.
 

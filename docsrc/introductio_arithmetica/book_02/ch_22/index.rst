@@ -1,7 +1,7 @@
 :order: 22
 :layout: book
-:breadcrumb_title: Ch. 22: The Ten Means & Priority of Arithmetic
-:title: Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean
+:breadcrumb_title: Chapter XXII
+:title: Book II, Chapter XXII
 :canonical_id: Book II, Ch. 22
 :original_id: D'Ooge pp. 266–268 · Hoche pp. 122–123
 :folio: introductio_arithmetica:0282
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-22:
 
-Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean
-=========================================================================
+Chapter XXII
+============
 
 **1.** The first three :term:`proportions <analogia>`, then, which are acknowledged by all the ancients, :person:`Pythagoras <pythagoras>`, :person:`Plato <plato>`, and :person:`Aristotle <aristotle>`, are the arithmetic, geometric, and :term:`harmonic <harmonike>`; and there are three others :term:`subcontrary <hypenantia>` to them, which do not have names of their own, but are called in more general terms the fourth, fifth, and sixth forms of mean; after which the moderns discover four others as well, making up the number ten, which, according to the Pythagorean view, is the most perfect possible. It was in accordance with this number indeed that not long ago the ten relations were observed to take their proper number, the so-called ten categories, the divisions and forms of the extremities of our hands and feet, and countless other things which we shall notice in the proper place.
 

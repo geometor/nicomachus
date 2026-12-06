@@ -1,8 +1,8 @@
 :order: 9
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 9: Even-Times Odd Numbers (Greek)
-:title: Chapter 9: The Even-Times Odd Number — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον θʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον θʹ
 :canonical_id: Book I, Ch. 9
 :original_id: Hoche pp. 19–21
 :folio: hoche_1866:0037
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-9:
 
-Chapter 9: The Even-Times Odd Number — Greek (Hoche 1866)
-=========================================================
+Κεφάλαιον θʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 9 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον θʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

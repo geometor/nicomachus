@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
-:breadcrumb_title: Ch. 7: Definition of Number, Even, and Odd
-:title: Chapter 7: Definition of Number, Even, and Odd
+:breadcrumb_title: Chapter VII
+:title: Book I, Chapter VII
 :canonical_id: Book I, Ch. 7
 :original_id: D'Ooge pp. 190–191 · Hoche pp. 13–14
 :folio: introductio_arithmetica:0206
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-1-7:
 
-Chapter 7: Definition of Number, Even, and Odd
-==============================================
+Chapter VII
+===========
 
 **1.** :term:`Number <arithmos>` is a bounded multitude, or an ordered assembly of :term:`monads <monas>`, or a flowing stream of quantity composed of monads. The first division of number is into the **even** and the **odd**.
 

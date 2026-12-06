@@ -1,8 +1,8 @@
 :order: 27
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 27: Inserting the Three Means (Summary)
-:title: Chapter 27: Insertion of the Three Classical Means Between Two Extremes — Summary
+:breadcrumb_title: Chapter XXVII (Summary)
+:title: Book II, Chapter XXVII — Summary
 :canonical_id: Book II, Ch. 27
 :original_id: D'Ooge pp. 279–281 · Hoche pp. 136–140
 :folio: introductio_arithmetica:0295
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-27:
 
-Chapter 27: Insertion of the Three Classical Means Between Two Extremes — Summary
-=================================================================================
+Book II, Chapter XXVII — Summary
+================================
+
+.. rubric:: Insertion of the Three Classical Means Between Two Extremes
 
 Overview
 --------

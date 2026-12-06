@@ -1,8 +1,8 @@
 :order: 19
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 19: Squares & Oblongs Interwoven (Summary)
-:title: Chapter 19: Alternating Weave & Harmonic Identities of Squares and Oblongs — Summary
+:breadcrumb_title: Chapter XIX (Summary)
+:title: Book II, Chapter XIX — Summary
 :canonical_id: Book II, Ch. 19
 :original_id: D'Ooge pp. 259–261 · Hoche pp. 114–117
 :folio: introductio_arithmetica:0275
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-19:
 
-Chapter 19: Alternating Weave & Harmonic Identities of Squares and Oblongs — Summary
-====================================================================================
+Book II, Chapter XIX — Summary
+==============================
+
+.. rubric:: Alternating Weave & Harmonic Identities of Squares and Oblongs
 
 Overview
 --------

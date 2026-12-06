@@ -1,8 +1,8 @@
 :order: 28
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 28: The Seven Additional Means (Greek)
-:title: Chapter 28: The Seven Additional Means Completing the Ten Proportions — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κηʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κηʹ
 :canonical_id: Book II, Ch. 28
 :original_id: Hoche pp. 140–144
 :folio: hoche_1866:0158
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-28:
 
-Chapter 28: The Seven Additional Means Completing the Ten Proportions — Greek (Hoche 1866)
-==========================================================================================
+Κεφάλαιον κηʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 28 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κηʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

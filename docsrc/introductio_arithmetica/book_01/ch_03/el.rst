@@ -1,22 +1,22 @@
 :order: 3
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 3: The Four Mathematical Sciences (Greek)
-:title: Chapter 3: The Four Sister Sciences (Mathemata / Quadrivium) — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον γʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον γʹ
 :canonical_id: Book I, Ch. 3
 :original_id: Hoche pp. 5–9
 :folio: hoche_1866:0023
 :folios: hoche_1866:0023, hoche_1866:0024, hoche_1866:0025, hoche_1866:0026, hoche_1866:0027
 :hero: /_static/figures/quadrivium-tetrad.svg
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
-:excerpt: Ontological bifurcation of quantity into the four sister sciences (Arithmetic, Music, Geometry, Astronomy), attested by Androcydes, Archytas, and Plato.
+:excerpt: The Four Sister Sciences (Mathemata / Quadrivium): ontological bifurcation of quantity into Arithmetic, Music, Geometry, and Astronomy, attested by Androcydes, Archytas, and Plato.
 
 .. _nicomachus-el-1-3:
 
-Chapter 3: The Four Sister Sciences (Mathemata / Quadrivium) — Greek (Hoche 1866)
-=================================================================================
+Κεφάλαιον γʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 3 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον γʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

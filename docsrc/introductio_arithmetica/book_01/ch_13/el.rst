@@ -1,8 +1,8 @@
 :order: 13
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 13: Relatively Prime Numbers & Eratosthenes's Sieve (Greek)
-:title: Chapter 13: Relatively Prime Numbers & the Sieve of Eratosthenes — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιγʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιγʹ
 :canonical_id: Book I, Ch. 13
 :original_id: Hoche pp. 28–36
 :folio: hoche_1866:0046
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-1-13:
 
-Chapter 13: Relatively Prime Numbers & the Sieve of Eratosthenes — Greek (Hoche 1866)
-=====================================================================================
+Κεφάλαιον ιγʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 13 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιγʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

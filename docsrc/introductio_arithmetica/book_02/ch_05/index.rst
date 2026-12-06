@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
-:breadcrumb_title: Ch. 5: Composition of Multiples & Superparticulars
-:title: Chapter 5: Composition and Resolution of Multiples from Superparticulars
+:breadcrumb_title: Chapter V
+:title: Book II, Chapter V
 :canonical_id: Book II, Ch. 5
 :original_id: D'Ooge pp. 234–236 · Hoche pp. 80–82
 :folio: introductio_arithmetica:0250
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-5:
 
-Chapter 5: Composition and Resolution of Multiples from Superparticulars
-========================================================================
+Chapter V
+=========
 
 **1.** It remains for us, having made clear what other ratios the compositions of ratios yield, to move on to the succeeding parts of this introduction. Now the first two ratios of the :term:`superparticular <epimorios>`, taken together into one, generate the first ratio of the :term:`multiple <pollaplasios>`, namely the double; for every double will be a combination of a :term:`sesquialter <hemiolios>` and a :term:`sesquitertian <epitritos>`, and every sesquialter and sesquitertian combined will always yield a single double.
 For example, since :math:`3` is sesquialter of :math:`2` and :math:`4` is sesquitertian of :math:`3`, :math:`4` will be double of :math:`2`, compounded of a sesquialter and a sesquitertian. Conversely, since :math:`6` is double of :math:`3`, we shall find placed between them some number that necessarily preserves the sesquitertian ratio toward one of them and the sesquialter toward the other; thus :math:`4`, lying between :math:`6` and :math:`3`, gives the sesquitertian ratio to :math:`3` and the sesquialter to :math:`6`. Rightly, then, was it said that a double, when resolved, resolves into a sesquialter and a sesquitertian, and that when only a sesquialter and a sesquitertian are combined, a double is always formed.

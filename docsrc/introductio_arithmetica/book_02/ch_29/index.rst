@@ -1,7 +1,7 @@
 :order: 29
 :layout: book
-:breadcrumb_title: Ch. 29: The Most Perfect Proportion
-:title: Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12)
+:breadcrumb_title: Chapter XXIX
+:title: Book II, Chapter XXIX
 :canonical_id: Book II, Ch. 29
 :original_id: D'Ooge pp. 284–286 · Hoche pp. 144–147
 :folio: introductio_arithmetica:0300
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-29:
 
-Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12)
-=========================================================
+Chapter XXIX
+============
 
 .. picture:: /_static/figures/cube-most-perfect-proportion.svg
    :alt: Most Perfect Three-Dimensional Proportion 6 : 8 :: 9 : 12

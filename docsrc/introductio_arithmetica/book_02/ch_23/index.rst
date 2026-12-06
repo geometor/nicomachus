@@ -1,7 +1,7 @@
 :order: 23
 :layout: book
-:breadcrumb_title: Ch. 23: The Arithmetic Proportion
-:title: Chapter 23: The Arithmetic Proportion & Its Difference Laws
+:breadcrumb_title: Chapter XXIII
+:title: Book II, Chapter XXIII
 :canonical_id: Book II, Ch. 23
 :original_id: D'Ooge pp. 268–270 · Hoche pp. 124–126
 :folio: introductio_arithmetica:0284
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-23:
 
-Chapter 23: The Arithmetic Proportion & Its Difference Laws
-===========================================================
+Chapter XXIII
+=============
 
 **1.** It is an arithmetic :term:`proportion <analogia>`, then, whenever three or more terms are set forth in succession, or are so conceived, and the same quantitative difference is found to exist between the successive numbers, but not the same ratio among the terms, one to another. For example, :math:`1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13`; for in this natural series of numbers, examined consecutively and without any omissions, every term whatsoever is discovered to be placed between two and to preserve the arithmetic proportion to them. For its differences as compared with those ranged on either side of it are equal; the same ratio, however, is not preserved among them.
 

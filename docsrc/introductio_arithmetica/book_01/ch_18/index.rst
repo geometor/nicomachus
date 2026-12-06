@@ -1,7 +1,7 @@
 :order: 18
 :layout: book
-:breadcrumb_title: Ch. 18: The Multiple
-:title: Chapter 18: First Species of Inequality: The Multiple
+:breadcrumb_title: Chapter XVIII
+:title: Book I, Chapter XVIII
 :canonical_id: Book I, Ch. 18
 :original_id: D'Ooge pp. 214–215 · Hoche pp. 46–48
 :folio: introductio_arithmetica:0230
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-18:
 
-Chapter 18: First Species of Inequality: The Multiple
-=====================================================
+Chapter XVIII
+=============
 
 **1.** Once more, then; the :g:`multiple <five-species-ratios:SP1>` (:term:`pollaplasios <pollaplasios>`) is the species of the greater first and most original by nature, as straightway we shall see, and it is a number which, when it is observed in comparison with another, contains the whole of that number more than once. For example, compared with unity, all the successive numbers beginning with 2 generate in their proper order the regular forms of the multiple; for 2, in the first place, is and is called the double, 3 triple, 4 quadruple, and so on; for ‘more than once’ means twice, or three times, and so on in succession as far as you like.
 

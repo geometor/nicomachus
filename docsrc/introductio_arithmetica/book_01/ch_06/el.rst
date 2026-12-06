@@ -1,8 +1,8 @@
 :order: 6
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 6: Number as Cosmic Exemplar (Greek)
-:title: Chapter 6: Number as Cosmic Exemplar in the Mind of the Creator — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ϛʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ϛʹ
 :canonical_id: Book I, Ch. 6
 :original_id: Hoche pp. 12–13
 :folio: hoche_1866:0030
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-6:
 
-Chapter 6: Number as Cosmic Exemplar in the Mind of the Creator — Greek (Hoche 1866)
-====================================================================================
+Κεφάλαιον ϛʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 6 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ϛʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

@@ -1,8 +1,8 @@
 :order: 23
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 23: The Arithmetic Proportion (Greek)
-:title: Chapter 23: The Arithmetic Proportion & Its Difference Laws — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κγʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κγʹ
 :canonical_id: Book II, Ch. 23
 :original_id: Hoche pp. 124–126
 :folio: hoche_1866:0142
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-23:
 
-Chapter 23: The Arithmetic Proportion & Its Difference Laws — Greek (Hoche 1866)
-================================================================================
+Κεφάλαιον κγʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 23 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κγʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

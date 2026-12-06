@@ -1,8 +1,8 @@
 :order: 6
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 6: Number as Cosmic Exemplar (Summary)
-:title: Chapter 6: Number as Cosmic Exemplar in the Mind of the Creator — Summary
+:breadcrumb_title: Chapter VI (Summary)
+:title: Book I, Chapter VI — Summary
 :canonical_id: Book I, Ch. 6
 :original_id: D'Ooge pp. 189–190 · Hoche pp. 12–13
 :folio: introductio_arithmetica:0205
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-6:
 
-Chapter 6: Number as Cosmic Exemplar in the Mind of the Creator — Summary
-=========================================================================
+Book I, Chapter VI — Summary
+============================
+
+.. rubric:: Number as Cosmic Exemplar in the Mind of the Creator
 
 Overview
 --------

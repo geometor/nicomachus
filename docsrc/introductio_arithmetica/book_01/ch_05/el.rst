@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 5: Arithmetic Prior to Music & Astronomy (Greek)
-:title: Chapter 5: Arithmetic Prior to Music & Astronomy — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον εʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον εʹ
 :canonical_id: Book I, Ch. 5
 :original_id: Hoche pp. 10–11
 :folio: hoche_1866:0028
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-5:
 
-Chapter 5: Arithmetic Prior to Music & Astronomy — Greek (Hoche 1866)
-=====================================================================
+Κεφάλαιον εʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 5 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον εʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

@@ -1,8 +1,8 @@
 :order: 22
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 22: The Multiple Superparticular Species (Greek)
-:title: Chapter 22: The Multiple Superparticular Species — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κβʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον κβʹ
 :canonical_id: Book I, Ch. 22
 :original_id: Hoche pp. 59–63
 :folio: hoche_1866:0077
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-1-22:
 
-Chapter 22: The Multiple Superparticular Species — Greek (Hoche 1866)
-=====================================================================
+Κεφάλαιον κβʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 22 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον κβʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

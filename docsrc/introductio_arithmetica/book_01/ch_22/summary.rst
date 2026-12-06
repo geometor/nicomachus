@@ -1,8 +1,8 @@
 :order: 22
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 22: The Multiple Superparticular Species (Summary)
-:title: Chapter 22: The Multiple Superparticular Species — Summary
+:breadcrumb_title: Chapter XXII (Summary)
+:title: Book I, Chapter XXII — Summary
 :canonical_id: Book I, Ch. 22
 :original_id: D'Ooge pp. 222–224 · Hoche pp. 59–63
 :folio: introductio_arithmetica:0238
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-22:
 
-Chapter 22: The Multiple Superparticular Species — Summary
-==========================================================
+Book I, Chapter XXII — Summary
+==============================
+
+.. rubric:: The Multiple Superparticular Species
 
 Overview
 --------

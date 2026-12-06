@@ -1,8 +1,8 @@
 :order: 7
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 7: Definition of Number, Even, and Odd (Summary)
-:title: Chapter 7: Definition of Number, Even, and Odd — Summary
+:breadcrumb_title: Chapter VII (Summary)
+:title: Book I, Chapter VII — Summary
 :canonical_id: Book I, Ch. 7
 :original_id: D'Ooge pp. 190–191 · Hoche pp. 13–14
 :folio: introductio_arithmetica:0206
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-7:
 
-Chapter 7: Definition of Number, Even, and Odd — Summary
-========================================================
+Book I, Chapter VII — Summary
+=============================
+
+.. rubric:: Definition of Number, Even, and Odd
 
 Overview
 --------

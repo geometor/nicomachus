@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 4: Priority of Arithmetic (Greek)
-:title: Chapter 4: Ontological Priority of Arithmetic via Co-Removal — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον δʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον δʹ
 :canonical_id: Book I, Ch. 4
 :original_id: Hoche pp. 9–10
 :folio: hoche_1866:0027
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-4:
 
-Chapter 4: Ontological Priority of Arithmetic via Co-Removal — Greek (Hoche 1866)
-=================================================================================
+Κεφάλαιον δʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 4 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον δʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

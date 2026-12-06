@@ -1,8 +1,8 @@
 :order: 19
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 19: Squares & Oblongs Interwoven (Greek)
-:title: Chapter 19: Alternating Weave & Harmonic Identities of Squares and Oblongs — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιθʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιθʹ
 :canonical_id: Book II, Ch. 19
 :original_id: Hoche pp. 114–117
 :folio: hoche_1866:0132
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-19:
 
-Chapter 19: Alternating Weave & Harmonic Identities of Squares and Oblongs — Greek (Hoche 1866)
-===============================================================================================
+Κεφάλαιον ιθʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 19 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιθʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

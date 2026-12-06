@@ -1,7 +1,7 @@
 :order: 11
 :layout: book
-:breadcrumb_title: Ch. 11: Prime & Incomposite Numbers
-:title: Chapter 11: Prime and Incomposite Numbers
+:breadcrumb_title: Chapter XI
+:title: Book I, Chapter XI
 :canonical_id: Book I, Ch. 11
 :original_id: D'Ooge pp. 201–202 · Hoche pp. 25–27
 :folio: introductio_arithmetica:0217
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-1-11:
 
-Chapter 11: Prime and Incomposite Numbers
-=========================================
+Chapter XI
+==========
 
 **1.** Moreover, while the odd is set apart by subdivision from the even and shares nothing with it—since the even is divisible into two equal halves whereas the odd cannot be split into two equal parts—three species likewise appear within it, differing one from another. The first is called :term:`prime and incomposite <protos-asynthetos>`, the opposite of it secondary and composite, and the third is viewed in the middle ground between them as a mean between extremes—namely, that which in itself is secondary and composite, yet relative to another is prime and incomposite.
 

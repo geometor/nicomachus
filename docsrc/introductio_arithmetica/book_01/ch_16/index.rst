@@ -1,7 +1,7 @@
 :order: 16
 :layout: book
-:breadcrumb_title: Ch. 16: Perfect Numbers
-:title: Chapter 16: Perfect Numbers & Their Method of Generation
+:breadcrumb_title: Chapter XVI
+:title: Book I, Chapter XVI
 :canonical_id: Book I, Ch. 16
 :original_id: D'Ooge pp. 209–212 · Hoche pp. 39–44
 :folio: introductio_arithmetica:0225
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-16:
 
-Chapter 16: Perfect Numbers & Their Method of Generation
-========================================================
+Chapter XVI
+===========
 
 .. picture:: /_static/figures/sieve-perfect-numbers.svg
    :alt: Nicomachus's Odd Sieve of Eratosthenes and Euclid-Nicomachus Perfect Numbers

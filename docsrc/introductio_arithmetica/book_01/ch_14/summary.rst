@@ -1,8 +1,8 @@
 :order: 14
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 14: Superabundant Numbers (Summary)
-:title: Chapter 14: Superabundant Numbers — Summary
+:breadcrumb_title: Chapter XIV (Summary)
+:title: Book I, Chapter XIV — Summary
 :canonical_id: Book I, Ch. 14
 :original_id: D'Ooge pp. 207–208 · Hoche pp. 36–38
 :folio: introductio_arithmetica:0223
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-14:
 
-Chapter 14: Superabundant Numbers — Summary
-===========================================
+Book I, Chapter XIV — Summary
+=============================
+
+.. rubric:: Superabundant Numbers
 
 Overview
 --------

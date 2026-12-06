@@ -1,8 +1,8 @@
 :order: 19
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 19: The Superparticular (Greek)
-:title: Chapter 19: Second Species of Inequality: The Superparticular — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιθʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιθʹ
 :canonical_id: Book I, Ch. 19
 :original_id: Hoche pp. 49–55
 :folio: hoche_1866:0067
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-19:
 
-Chapter 19: Second Species of Inequality: The Superparticular — Greek (Hoche 1866)
-==================================================================================
+Κεφάλαιον ιθʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 19 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιθʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

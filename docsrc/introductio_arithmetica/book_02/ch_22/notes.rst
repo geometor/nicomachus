@@ -1,8 +1,8 @@
 :order: 22
 :layout: book
 :type: notes
-:breadcrumb_title: Ch. 22: The Ten Means & Priority (Notes)
-:title: Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean — Notes
+:breadcrumb_title: Chapter XXII (Notes)
+:title: Book II, Chapter XXII — Notes
 :canonical_id: Book II, Ch. 22
 :original_id: D'Ooge pp. 266–268 · Hoche pp. 122–123
 :folio: introductio_arithmetica:0282
@@ -12,8 +12,10 @@
 
 .. _nicomachus-notes-2-22:
 
-Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean — Notes
-=================================================================================
+Book II, Chapter XXII — Notes
+=============================
+
+.. rubric:: The Ten Proportions & Natural Priority of the Arithmetic Mean
 
 Archival Witnesses & Apparatus
 ------------------------------
@@ -29,42 +31,8 @@ Historical & Philosophical Notes
 * **The *Theologumena Arithmeticae* Reference (II.22.1)**: When Nicomachus promises to discuss countless other manifestations of the Decad "in the proper place" (*en heterois*), he refers to his lost *Theologumena Arithmeticae* (preserved partly via Photius, *Bibl.* cod. 187, and the pseudo-Iamblichean compilation; cf. :cite:`dooge:1926`, p. 267 n. 4).
 * **Co-Removal Cross-Reference**: See :doc:`Book I, Chapter 4 <../../book_01/ch_04/index>` for Nicomachus's full proof that arithmetic co-removes the remaining mathematical sciences without being co-removed by them.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary witnesses: Richard Hoche (ed.), *Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II* (Leipzig: B. G. Teubner, 1866; Internet Archive `introductionisar00nicouoft <https://archive.org/details/introductionisar00nicouoft>`__) and Martin Luther D'Ooge (trans.), *Nicomachus of Gerasa: Introduction to Arithmetic* (New York: Macmillan / University of Michigan Studies, Vol. XVI, 1926; Internet Archive `NicomachusIntroToArithmetic <https://archive.org/details/NicomachusIntroToArithmetic>`__).
+   **Archival Provenance (D'Ooge 1926):** Folios ``0282``–``0284`` (pp. 266–268) · `D'Ooge 1926 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/introductio_arithmetica/folios>`__ · `Edit this unit <https://github.com/geometor/nicomachus/tree/main/docsrc/introductio_arithmetica/book_02/ch_22>`__ · `Internet Archive (D'Ooge 1926) <https://archive.org/details/NicomachusIntroToArithmetic/page/n281/mode/1up>`__.
 
-.. list-table::
-   :header-rows: 1
-   :widths: 16 10 10 20 44
-
-   * - Witness
-     - Folio
-     - Page
-     - Internet Archive
-     - GitHub Witness Assets
-   * - D'Ooge 1926
-     - ``0282``
-     - 266
-     - `leaf n281 <https://archive.org/details/NicomachusIntroToArithmetic/page/n281/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0282.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0282.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0282.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0282.json>`__
-   * - D'Ooge 1926
-     - ``0283``
-     - 267
-     - `leaf n282 <https://archive.org/details/NicomachusIntroToArithmetic/page/n282/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0283.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0283.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0283.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0283.json>`__
-   * - D'Ooge 1926
-     - ``0284``
-     - 268
-     - `leaf n283 <https://archive.org/details/NicomachusIntroToArithmetic/page/n283/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0284.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0284.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0284.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0284.json>`__
-   * - Hoche 1866
-     - ``0140``
-     - 122
-     - `leaf n139 <https://archive.org/details/introductionisar00nicouoft/page/n139/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0140.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0140.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0140.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0140.json>`__
-   * - Hoche 1866
-     - ``0141``
-     - 123
-     - `leaf n140 <https://archive.org/details/introductionisar00nicouoft/page/n140/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0141.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0141.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0141.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0141.json>`__
+   **Archival Provenance (Hoche 1866):** Folios ``0140``–``0141`` (pp. 122–123) · `Hoche 1866 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/hoche_1866/folios>`__ · `Internet Archive (Hoche 1866) <https://archive.org/details/introductionisar00nicouoft/page/n139/mode/1up>`__.

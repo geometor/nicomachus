@@ -1,7 +1,7 @@
 :order: 26
 :layout: book
-:breadcrumb_title: Ch. 26: Musical Consonances & Cube Harmony
-:title: Chapter 26: Musical Consonances & Philolaus's Cube as Geometric Harmony
+:breadcrumb_title: Chapter XXVI
+:title: Book II, Chapter XXVI
 :canonical_id: Book II, Ch. 26
 :original_id: D'Ooge pp. 276–279 · Hoche pp. 134–136
 :folio: introductio_arithmetica:0292
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-26:
 
-Chapter 26: Musical Consonances & Philolaus's Cube as Geometric Harmony
-=======================================================================
+Chapter XXVI
+============
 
 **1.** We already recognized, in our earlier division of what exists, that relation belongs peculiarly to harmonic theory; yet the musical ratios of the concords in harmony are likewise discovered preeminently in this very mean. Most elementary among these is the fourth (*diatessaron*), in the superparticular ratio of :math:`4 : 3`, appearing as term to term in the double-extreme example, or as difference to difference in the triple-extreme example—these being the differences of :math:`6` with :math:`2` and again of :math:`6` with :math:`3`. Immediately after this comes the fifth (*diapente*), which is sesquialter, as :math:`3 : 2` or again :math:`6 : 4`, the ratio of term to term. Next, the compound of both of these—the sesquialter together with the sesquitertian—is the octave (*diapason*) placed directly after them, subsisting in the double ratio, as :math:`6 : 3` in both examples, term to term. Next is the octave together with a fifth (*diapason kai diapente*), preserving at once the triple ratio of both combined, since it is a compound of the double and sesquialter together, as :math:`6 : 2`, term to term, in the triple-extreme example, and likewise difference to difference in the same; while in the double-extreme example it appears as the greatest term to the difference between itself and the mean, or as the difference of the extremes to the difference of the lesser terms. Last and greatest concord is what is called the double octave (*dis diapason*), as it were twice double, subsisting in the quadruple ratio—as the middle term in the double series to the difference of the lesser terms, or the difference of the extremes in the triple series to the difference of the lesser terms.
 

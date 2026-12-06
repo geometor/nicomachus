@@ -1,8 +1,8 @@
 :order: 23
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 23: The Arithmetic Proportion (Summary)
-:title: Chapter 23: The Arithmetic Proportion & Its Difference Laws — Summary
+:breadcrumb_title: Chapter XXIII (Summary)
+:title: Book II, Chapter XXIII — Summary
 :canonical_id: Book II, Ch. 23
 :original_id: D'Ooge pp. 268–270 · Hoche pp. 124–126
 :folio: introductio_arithmetica:0284
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-23:
 
-Chapter 23: The Arithmetic Proportion & Its Difference Laws — Summary
-=====================================================================
+Book II, Chapter XXIII — Summary
+================================
+
+.. rubric:: The Arithmetic Proportion & Its Difference Laws
 
 Overview
 --------

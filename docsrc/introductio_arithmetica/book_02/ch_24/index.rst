@@ -1,7 +1,7 @@
 :order: 24
 :layout: book
-:breadcrumb_title: Ch. 24: The Geometric Proportion
-:title: Chapter 24: The Geometric Proportion, Platonic Solid Bonding & Square Differences
+:breadcrumb_title: Chapter XXIV
+:title: Book II, Chapter XXIV
 :canonical_id: Book II, Ch. 24
 :original_id: D'Ooge pp. 270–274 · Hoche pp. 126–131
 :folio: introductio_arithmetica:0286
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-24:
 
-Chapter 24: The Geometric Proportion, Platonic Solid Bonding & Square Differences
-=================================================================================
+Chapter XXIV
+============
 
 **1.** Next after the arithmetic stands the continuous geometric mean, which alone is strictly called :term:`proportion <analogia>` because the terms within it are seen to stand to one another in the very same ratio. It arises whenever, among three or more terms, as the greatest stands to the term next below it, so that term stands to the one beneath it—and if there be still more terms, that one likewise to the next beneath—so that they differ from one another not by the same quantity, but by the same quality of ratio, contrary to what we observed in the arithmetic proportion.
 

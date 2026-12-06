@@ -1,8 +1,8 @@
 :order: 16
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 16: Scalene & Parallelepiped Solids (Greek)
-:title: Chapter 16: Scalene Solids, Wedges, Altars & Parallelepipeds — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιϛʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιϛʹ
 :canonical_id: Book II, Ch. 16
 :original_id: Hoche pp. 106–108
 :folio: hoche_1866:0124
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-16:
 
-Chapter 16: Scalene Solids, Wedges, Altars & Parallelepipeds — Greek (Hoche 1866)
-=================================================================================
+Κεφάλαιον ιϛʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 16 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιϛʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

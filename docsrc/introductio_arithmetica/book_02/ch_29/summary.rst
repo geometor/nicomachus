@@ -1,8 +1,8 @@
 :order: 29
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 29: The Most Perfect Proportion (Summary)
-:title: Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12) — Summary
+:breadcrumb_title: Chapter XXIX (Summary)
+:title: Book II, Chapter XXIX — Summary
 :canonical_id: Book II, Ch. 29
 :original_id: D'Ooge pp. 284–286 · Hoche pp. 144–147
 :folio: introductio_arithmetica:0300
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-29:
 
-Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12) — Summary
-===================================================================
+Book II, Chapter XXIX — Summary
+===============================
+
+.. rubric:: The Most Perfect Proportion (6 : 8 :: 9 : 12)
 
 Overview
 --------

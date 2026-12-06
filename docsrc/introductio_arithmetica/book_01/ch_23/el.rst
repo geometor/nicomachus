@@ -1,8 +1,8 @@
 :order: 23
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 23: Multiple Superpartient & Unfolding from Equality (Greek)
-:title: Chapter 23: The Multiple Superpartient & Unfolding All Inequalities from Equality — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κγʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον κγʹ
 :canonical_id: Book I, Ch. 23
 :original_id: Hoche pp. 63–72
 :folio: hoche_1866:0081
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-1-23:
 
-Chapter 23: The Multiple Superpartient & Unfolding All Inequalities from Equality — Greek (Hoche 1866)
-======================================================================================================
+Κεφάλαιον κγʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 23 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον κγʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

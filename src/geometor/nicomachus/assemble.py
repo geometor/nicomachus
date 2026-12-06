@@ -18,8 +18,9 @@ dual archival witness folio layers under ``resources/introductio_arithmetica/`` 
     and cross-folio Greek hyphen/paragraph healing
   - ``summary.rst``: analytical summary compiled from ``summaries/book_XX/ch_YY.rst``
   - ``notes.rst``: scholarly commentary compiled from ``notes/book_XX/ch_YY.rst`` plus a
-    deterministic **Archival Folio Provenance** table linking both D'Ooge 1926 and Hoche 1866
-    witness scans and transcriptions on Internet Archive and GitHub
+    compact zero-table ``.. container:: provenance-colophon`` (generated via
+    ``photon_platform.publish.folio_assemble.render_provenance_colophon``) linking both
+    D'Ooge 1926 and Hoche 1866 witness assets on GitHub and Internet Archive
 - Calibrated ``.euclid-graphic`` ``<NNNN>.g<k>.svg`` diagrams synced from both folio layers
   (pruning superseded routine diagram ``.g<k>.png`` bitmaps from ``docsrc/`` while keeping
   archival scan crops intact under ``resources/``)
@@ -41,7 +42,9 @@ from typing import Any
 
 try:
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -49,7 +52,9 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
     if _publish_src.is_dir() and str(_publish_src) not in sys.path:
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
@@ -57,14 +62,76 @@ EDITION_SLUG = "introductio_arithmetica"
 HOCHE_EDITION_SLUG = "hoche_1866"
 BOOK_DOCSRC = "introductio_arithmetica"
 UNIT_TRACKS = "English: index | Greek: el | Summary: summary | Notes: notes"
-DOOGE_GITHUB_BASE = (
-    "https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios"
-)
-HOCHE_GITHUB_BASE = (
-    "https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios"
-)
+GH_ORG = "geometor"
+GH_REPO = "nicomachus"
+GH_BRANCH = "main"
 DOOGE_IA_BASE = "https://archive.org/details/NicomachusIntroToArithmetic"
 HOCHE_IA_BASE = "https://archive.org/details/introductionisar00nicouoft"
+
+ROMAN_NUMERALS: tuple[str, ...] = (
+    "",
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+    "X",
+    "XI",
+    "XII",
+    "XIII",
+    "XIV",
+    "XV",
+    "XVI",
+    "XVII",
+    "XVIII",
+    "XIX",
+    "XX",
+    "XXI",
+    "XXII",
+    "XXIII",
+    "XXIV",
+    "XXV",
+    "XXVI",
+    "XXVII",
+    "XXVIII",
+    "XXIX",
+)
+GREEK_NUMERALS: tuple[str, ...] = (
+    "",
+    "αʹ",
+    "βʹ",
+    "γʹ",
+    "δʹ",
+    "εʹ",
+    "ϛʹ",
+    "ζʹ",
+    "ηʹ",
+    "θʹ",
+    "ιʹ",
+    "ιαʹ",
+    "ιβʹ",
+    "ιγʹ",
+    "ιδʹ",
+    "ιεʹ",
+    "ιϛʹ",
+    "ιζʹ",
+    "ιηʹ",
+    "ιθʹ",
+    "κʹ",
+    "καʹ",
+    "κβʹ",
+    "κγʹ",
+    "κδʹ",
+    "κεʹ",
+    "κϛʹ",
+    "κζʹ",
+    "κηʹ",
+    "κθʹ",
+)
 
 _FOLIO_META_LINE_RE = re.compile(
     r"^:(?:folio|page|section|language|book|title|unit|kind|status|signature):(?:\s|$)"
@@ -85,7 +152,9 @@ _PICTURE_PNG_RE = re.compile(r"^\.\.\s+picture::\s*(\d{4}\.g\d+\.png)\s*$")
 __all__ = [
     "BOOK_DOCSRC",
     "EDITION_SLUG",
+    "GREEK_NUMERALS",
     "HOCHE_EDITION_SLUG",
+    "ROMAN_NUMERALS",
     "UNIT_TRACKS",
     "assemble_all",
     "assemble_book",
@@ -387,61 +456,77 @@ def compile_unit_el_body(unit: dict[str, Any], hoche_folios_dir: Path) -> str:
     )
 
 
-def _render_provenance_table(
+def _build_folio_records(
+    fids: list[str],
+    folios_dir: Path,
+    fmap: dict[str, Any],
+) -> list[FolioRecord]:
+    """Construct symlink-safe :class:`FolioRecord` instances for provenance colophon rendering."""
+    return [
+        FolioRecord(
+            folio_id=fid,
+            rst_path=folios_dir / f"{fid}.rst",
+            png_path=None,
+            notes_path=folios_dir / f"{fid}.notes.rst",
+            json_path=folios_dir / f"{fid}.json",
+            page=str((fmap.get(fid) or {}).get("page") or ""),
+        )
+        for fid in fids
+    ]
+
+
+def _render_provenance_colophon(
     dooge_folios: list[str],
+    dooge_folios_dir: Path,
     dooge_fmap: dict[str, Any],
     hoche_folios: list[str],
+    hoche_folios_dir: Path,
     hoche_fmap: dict[str, Any],
+    *,
+    repo_root: Path,
+    unit_rel_docsrc: str,
 ) -> str:
-    """Render deterministic Archival Folio Provenance table covering both D'Ooge 1926 and Hoche 1866."""
-    lines = [
-        "Archival Folio Provenance",
-        "-------------------------",
-        "",
-        (
-            "Primary witnesses: Richard Hoche (ed.), *Nicomachi Geraseni Pythagorei "
-            "Introductionis Arithmeticae Libri II* (Leipzig: B. G. Teubner, 1866; Internet Archive "
-            f"`introductionisar00nicouoft <{HOCHE_IA_BASE}>`__) and Martin Luther D'Ooge (trans.), "
-            "*Nicomachus of Gerasa: Introduction to Arithmetic* (New York: Macmillan / University of "
-            f"Michigan Studies, Vol. XVI, 1926; Internet Archive `NicomachusIntroToArithmetic <{DOOGE_IA_BASE}>`__)."
-        ),
-        "",
-        ".. list-table::",
-        "   :header-rows: 1",
-        "   :widths: 16 10 10 20 44",
-        "",
-        "   * - Witness",
-        "     - Folio",
-        "     - Page",
-        "     - Internet Archive",
-        "     - GitHub Witness Assets",
-    ]
-    for witness_label, fids, fmap, ia_base, gh_base in (
-        ("D'Ooge 1926", dooge_folios, dooge_fmap, DOOGE_IA_BASE, DOOGE_GITHUB_BASE),
-        ("Hoche 1866", hoche_folios, hoche_fmap, HOCHE_IA_BASE, HOCHE_GITHUB_BASE),
+    """Render compact zero-table dual-witness provenance colophon via ``render_provenance_colophon``."""
+    dooge_col = render_provenance_colophon(
+        _build_folio_records(dooge_folios, dooge_folios_dir, dooge_fmap),
+        repo_root=repo_root,
+        gh_org=GH_ORG,
+        gh_repo=GH_REPO,
+        gh_branch=GH_BRANCH,
+        unit_rel_docsrc=unit_rel_docsrc,
+    )
+    hoche_col = render_provenance_colophon(
+        _build_folio_records(hoche_folios, hoche_folios_dir, hoche_fmap),
+        repo_root=repo_root,
+        gh_org=GH_ORG,
+        gh_repo=GH_REPO,
+        gh_branch=GH_BRANCH,
+    )
+    paragraphs: list[str] = []
+    for label, col, ia_base, fids, fmap in (
+        ("D'Ooge 1926", dooge_col, DOOGE_IA_BASE, dooge_folios, dooge_fmap),
+        ("Hoche 1866", hoche_col, HOCHE_IA_BASE, hoche_folios, hoche_fmap),
     ):
-        for fid in fids:
-            entry = fmap.get(fid) or {}
-            page = str(entry.get("page") or "—")
-            leaf = entry.get("leaf")
-            ia_url = str(entry.get("url") or f"{ia_base}/page/n{int(fid) - 1}/mode/1up")
-            leaf_label = f"leaf n{leaf}" if leaf is not None else f"scan {fid}"
-            lines.extend(
-                [
-                    f"   * - {witness_label}",
-                    f"     - ``{fid}``",
-                    f"     - {page}",
-                    f"     - `{leaf_label} <{ia_url}>`__",
-                    (
-                        f"     - `Scan (.png) <{gh_base}/{fid}.png>`__ · "
-                        f"`Transcription (.rst) <{gh_base}/{fid}.rst>`__ · "
-                        f"`Notes (.notes.rst) <{gh_base}/{fid}.notes.rst>`__ · "
-                        f"`Manifest (.json) <{gh_base}/{fid}.json>`__"
-                    ),
-                ]
+        body_lines = [ln.strip() for ln in col.splitlines()[2:] if ln.strip()]
+        if not body_lines:
+            continue
+        line = (
+            body_lines[0]
+            .replace("**Archival Provenance:**", f"**Archival Provenance ({label}):**")
+            .replace(
+                "`Inspect witness scans & transcriptions on GitHub <",
+                f"`{label} witness on GitHub <",
             )
-    lines.append("")
-    return "\n".join(lines)
+            .replace(">`_", ">`__")
+        )
+        if fids:
+            first_entry = fmap.get(fids[0]) or {}
+            ia_url = str(first_entry.get("url") or f"{ia_base}/page/n{int(fids[0]) - 1}/mode/1up")
+            line = line.rstrip(".") + f" · `Internet Archive ({label}) <{ia_url}>`__."
+        paragraphs.append(f"   {line}")
+    if not paragraphs:
+        return ""
+    return ".. container:: provenance-colophon\n\n" + "\n\n".join(paragraphs) + "\n"
 
 
 def _render_thematic_picture(pic: dict[str, str] | None) -> str:
@@ -581,6 +666,20 @@ def assemble_edition(
         hoche_first = hoche_refs[0] if hoche_refs else ""
         hoche_csv = ", ".join(hoche_refs)
 
+        b_rom = "I" if bnum == 1 else "II"
+        b_el = "Αʹ" if bnum == 1 else "Βʹ"
+        c_rom = ROMAN_NUMERALS[cnum]
+        c_el = GREEK_NUMERALS[cnum]
+        topic = str(umeta.get("topic") or "").strip()
+
+        en_heading = str(umeta.get("heading") or f"Chapter {c_rom}")
+        en_title = str(umeta.get("title") or f"Book {b_rom}, Chapter {c_rom}")
+        en_bc = str(umeta.get("breadcrumb_title") or en_heading)
+
+        el_heading = str(umeta.get("heading_el") or f"Κεφάλαιον {c_el}")
+        el_title = str(umeta.get("title_el") or f"Βιβλίον {b_el}, Κεφάλαιον {c_el}")
+        el_bc = str(umeta.get("breadcrumb_title_el") or el_heading)
+
         changed_files: list[str] = []
 
         # Track 1: English (index.rst) compiled directly from resources/introductio_arithmetica/folios/
@@ -588,8 +687,8 @@ def assemble_edition(
         en_fm_rows: list[tuple[str, str]] = [
             ("order", str(order_val)),
             ("layout", "book"),
-            ("breadcrumb_title", str(umeta["breadcrumb_title"])),
-            ("title", str(umeta["title"])),
+            ("breadcrumb_title", en_bc),
+            ("title", en_title),
             ("canonical_id", canon_id),
             ("original_id", str(umeta["original_id"])),
             ("folio", dooge_first),
@@ -607,7 +706,7 @@ def assemble_edition(
         en_parts: list[str] = [_format_frontmatter(en_fm_rows)]
         if en_anchors:
             en_parts.append("\n".join(f".. _{a}:" for a in en_anchors))
-        en_parts.append(_rst_heading(str(umeta["title"]), "="))
+        en_parts.append(_rst_heading(en_heading, "="))
         thematic_block = _render_thematic_picture(umeta.get("thematic_picture"))
         if thematic_block:
             en_parts.append(thematic_block)
@@ -623,8 +722,8 @@ def assemble_edition(
             ("order", str(order_val)),
             ("layout", "book"),
             ("language", "el"),
-            ("breadcrumb_title", str(umeta["breadcrumb_title_el"])),
-            ("title", str(umeta["title_el"])),
+            ("breadcrumb_title", el_bc),
+            ("title", el_title),
             ("canonical_id", canon_id),
             ("original_id", str(umeta["original_id_el"])),
             ("folio", hoche_first),
@@ -639,13 +738,12 @@ def assemble_edition(
             ]
         )
         el_anchors = _dedupe_anchors(list(umeta.get("anchors_el") or []))
-        b_rom = "I" if bnum == 1 else "II"
         el_parts: list[str] = [_format_frontmatter(el_fm_rows)]
         if el_anchors:
             el_parts.append("\n".join(f".. _{a}:" for a in el_anchors))
-        el_parts.append(_rst_heading(str(umeta["title_el"]), "="))
+        el_parts.append(_rst_heading(el_heading, "="))
         el_parts.append(
-            f".. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book {b_rom}, Ch. {cnum} (ed. R. Hoche, Teubner, 1866)"
+            f".. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον {b_el}, {el_heading} (ἔκδ. R. Hoche, Teubner, 1866)"
         )
         el_parts.append(".. rst-class:: greek-source")
         el_parts.append(el_body)
@@ -674,15 +772,20 @@ def assemble_edition(
         if sum_anchors:
             sum_parts.append("\n".join(f".. _{a}:" for a in sum_anchors))
         sum_parts.append(_rst_heading(str(umeta["title_summary"]), "="))
+        if topic:
+            sum_parts.append(f".. rubric:: {topic}")
         sum_parts.append(sum_body)
         rendered_sum = "\n\n".join(p for p in sum_parts if p).rstrip() + "\n"
         if _write_if_changed(unit_dir / "summary.rst", rendered_sum, write=do_write):
             changed_files.append("summary.rst")
 
-        # Track 4: Scholarly Notes + Dual-Witness Archival Folio Provenance (notes.rst)
+        # Track 4: Scholarly Notes + Compact Dual-Witness Provenance Colophon (notes.rst)
         not_src = dooge_dir / "notes" / bname / f"ch_{cnum:02d}.rst"
         not_body = _strip_inline_folio_directives(not_src.read_text(encoding="utf-8")) if not_src.is_file() else ""
-        not_body = re.split(r"\n+Archival Folio Provenance\n-+", not_body)[0].strip()
+        not_body = re.split(
+            r"\n+(?:Archival Folio Provenance\n-+|\.\.\s+container::\s+provenance-colophon\b)",
+            not_body,
+        )[0].strip()
         not_fm_rows: list[tuple[str, str]] = [
             ("order", str(order_val)),
             ("layout", "book"),
@@ -697,13 +800,25 @@ def assemble_edition(
             ("excerpt", excerpt),
         ]
         not_anchors = _dedupe_anchors(list(umeta.get("anchors_notes") or []))
-        prov_table = _render_provenance_table(dooge_fids, dooge_fmap, hoche_fids, hoche_fmap)
+        prov_colophon = _render_provenance_colophon(
+            dooge_fids,
+            dooge_folios_dir,
+            dooge_fmap,
+            hoche_fids,
+            hoche_folios_dir,
+            hoche_fmap,
+            repo_root=root,
+            unit_rel_docsrc=f"{BOOK_DOCSRC}/{slug}",
+        )
         not_parts: list[str] = [_format_frontmatter(not_fm_rows)]
         if not_anchors:
             not_parts.append("\n".join(f".. _{a}:" for a in not_anchors))
         not_parts.append(_rst_heading(str(umeta["title_notes"]), "="))
+        if topic:
+            not_parts.append(f".. rubric:: {topic}")
         not_parts.append(not_body)
-        not_parts.append(prov_table.strip())
+        if prov_colophon:
+            not_parts.append(prov_colophon.strip())
         rendered_not = "\n\n".join(p for p in not_parts if p).rstrip() + "\n"
         if _write_if_changed(unit_dir / "notes.rst", rendered_not, write=do_write):
             changed_files.append("notes.rst")

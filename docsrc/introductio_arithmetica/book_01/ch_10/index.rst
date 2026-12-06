@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
-:breadcrumb_title: Ch. 10: Odd-Times Even Numbers
-:title: Chapter 10: The Odd-Times Even Number
+:breadcrumb_title: Chapter X
+:title: Book I, Chapter X
 :canonical_id: Book I, Ch. 10
 :original_id: D'Ooge pp. 198–201 · Hoche pp. 21–25
 :folio: introductio_arithmetica:0214
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-1-10:
 
-Chapter 10: The Odd-Times Even Number
-=====================================
+Chapter X
+=========
 
 **1.** The **odd-times even** is the number displaying the third species of the even, common to both of the aforementioned species as though it were itself a single mean between two extremes: for in one respect it resembles the even-times even, and in another the even-times odd; and wherein it is free of the one, therein it shares with the other, while wherein it holds something in common with the one, therein it differs from the other.
 

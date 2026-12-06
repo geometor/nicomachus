@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 1: Philosophy as Love of Wisdom (Summary)
-:title: Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality — Summary
+:breadcrumb_title: Chapter I (Summary)
+:title: Book I, Chapter I — Summary
 :canonical_id: Book I, Ch. 1
 :original_id: D'Ooge pp. 181–182 · Hoche pp. 1–3
 :folio: introductio_arithmetica:0197
@@ -14,8 +14,10 @@
 .. _sec_01_philosophy_quadrivium_primes-summary:
 .. _nicomachus-summary-1-1:
 
-Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality — Summary
-======================================================================
+Book I, Chapter I — Summary
+===========================
+
+.. rubric:: Philosophy as Love of Wisdom & Immaterial Reality
 
 Overview
 --------

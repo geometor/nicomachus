@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
-:breadcrumb_title: Ch. 2: Inverse Reduction to Equality
-:title: Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1)
+:breadcrumb_title: Chapter II
+:title: Book II, Chapter II
 :canonical_id: Book II, Ch. 2
 :original_id: D'Ooge pp. 230–232 · Hoche pp. 74–75
 :folio: introductio_arithmetica:0246
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-2:
 
-Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1)
-====================================================================
+Chapter II
+==========
 
 .. picture:: /_static/figures/equality-unfolding-tree.svg
    :alt: Forward Unfolding from (1,1,1) and Inverse Reduction Back to Equality

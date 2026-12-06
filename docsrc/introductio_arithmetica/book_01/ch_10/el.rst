@@ -1,8 +1,8 @@
 :order: 10
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 10: Odd-Times Even Numbers (Greek)
-:title: Chapter 10: The Odd-Times Even Number — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιʹ
 :canonical_id: Book I, Ch. 10
 :original_id: Hoche pp. 21–25
 :folio: hoche_1866:0039
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-10:
 
-Chapter 10: The Odd-Times Even Number — Greek (Hoche 1866)
-==========================================================
+Κεφάλαιον ιʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 10 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

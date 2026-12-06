@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
 :type: notes
-:breadcrumb_title: Ch. 4: Triple Diagram & Natural Priority (Notes)
-:title: Chapter 4: Triple Ratio Diagram and Natural Order of Multiples — Notes
+:breadcrumb_title: Chapter IV (Notes)
+:title: Book II, Chapter IV — Notes
 :canonical_id: Book II, Ch. 4
 :original_id: D'Ooge pp. 233–234 · Hoche pp. 78–79
 :folio: introductio_arithmetica:0249
@@ -12,8 +12,10 @@
 
 .. _nicomachus-notes-2-4:
 
-Chapter 4: Triple Ratio Diagram and Natural Order of Multiples — Notes
-======================================================================
+Book II, Chapter IV — Notes
+===========================
+
+.. rubric:: Triple Ratio Diagram and Natural Order of Multiples
 
 Archival Witnesses & Apparatus
 ------------------------------
@@ -28,37 +30,8 @@ Mathematical & Textual Notes
 * **Algebraic Identity**: Moving one step right multiplies by :math:`m` and one step down multiplies by :math:`(m+1)/m`, so moving diagonally down-right multiplies by :math:`m \cdot \frac{m+1}{m} = m + 1`.
 * **Textual Correction (Hoche p. 78)**: On folio ``hoche_1866:0096``, the bottom-right corner of the triple diagram is :math:`4^6 = 4096` (``͵δϟϛ``); earlier digital transcriptions occasionally misread this cell, which is verified directly on the Teubner scan.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary witnesses: Richard Hoche (ed.), *Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II* (Leipzig: B. G. Teubner, 1866; Internet Archive `introductionisar00nicouoft <https://archive.org/details/introductionisar00nicouoft>`__) and Martin Luther D'Ooge (trans.), *Nicomachus of Gerasa: Introduction to Arithmetic* (New York: Macmillan / University of Michigan Studies, Vol. XVI, 1926; Internet Archive `NicomachusIntroToArithmetic <https://archive.org/details/NicomachusIntroToArithmetic>`__).
+   **Archival Provenance (D'Ooge 1926):** Folios ``0249``–``0250`` (pp. 233–234) · `D'Ooge 1926 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/introductio_arithmetica/folios>`__ · `Edit this unit <https://github.com/geometor/nicomachus/tree/main/docsrc/introductio_arithmetica/book_02/ch_04>`__ · `Internet Archive (D'Ooge 1926) <https://archive.org/details/NicomachusIntroToArithmetic/page/n248/mode/1up>`__.
 
-.. list-table::
-   :header-rows: 1
-   :widths: 16 10 10 20 44
-
-   * - Witness
-     - Folio
-     - Page
-     - Internet Archive
-     - GitHub Witness Assets
-   * - D'Ooge 1926
-     - ``0249``
-     - 233
-     - `leaf n248 <https://archive.org/details/NicomachusIntroToArithmetic/page/n248/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0249.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0249.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0249.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0249.json>`__
-   * - D'Ooge 1926
-     - ``0250``
-     - 234
-     - `leaf n249 <https://archive.org/details/NicomachusIntroToArithmetic/page/n249/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0250.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0250.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0250.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0250.json>`__
-   * - Hoche 1866
-     - ``0096``
-     - 78
-     - `leaf n95 <https://archive.org/details/introductionisar00nicouoft/page/n95/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0096.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0096.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0096.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0096.json>`__
-   * - Hoche 1866
-     - ``0097``
-     - 79
-     - `leaf n96 <https://archive.org/details/introductionisar00nicouoft/page/n96/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0097.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0097.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0097.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0097.json>`__
+   **Archival Provenance (Hoche 1866):** Folios ``0096``–``0097`` (pp. 78–79) · `Hoche 1866 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/hoche_1866/folios>`__ · `Internet Archive (Hoche 1866) <https://archive.org/details/introductionisar00nicouoft/page/n95/mode/1up>`__.

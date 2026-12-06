@@ -1,8 +1,8 @@
 :order: 6
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 6: Alpha-Pebble Notation & Dimensions (Greek)
-:title: Chapter 6: Alpha-Pebble Notation, the Monad, and the Three Dimensions — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ϛʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ϛʹ
 :canonical_id: Book II, Ch. 6
 :original_id: Hoche pp. 82–86
 :folio: hoche_1866:0100
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-6:
 
-Chapter 6: Alpha-Pebble Notation, the Monad, and the Three Dimensions — Greek (Hoche 1866)
-==========================================================================================
+Κεφάλαιον ϛʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 6 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ϛʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

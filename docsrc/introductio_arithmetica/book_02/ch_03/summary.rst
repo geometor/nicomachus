@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 3: Multiples Generating Superparticulars (Summary)
-:title: Chapter 3: Multiples Generating Corresponding Superparticular Ratios — Summary
+:breadcrumb_title: Chapter III (Summary)
+:title: Book II, Chapter III — Summary
 :canonical_id: Book II, Ch. 3
 :original_id: D'Ooge pp. 232–233 · Hoche pp. 76–77
 :folio: introductio_arithmetica:0248
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-3:
 
-Chapter 3: Multiples Generating Corresponding Superparticular Ratios — Summary
-==============================================================================
+Book II, Chapter III — Summary
+==============================
+
+.. rubric:: Multiples Generating Corresponding Superparticular Ratios
 
 Overview
 --------

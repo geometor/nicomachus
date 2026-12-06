@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
-:breadcrumb_title: Ch. 6: Alpha-Pebble Notation & Dimensions
-:title: Chapter 6: Alpha-Pebble Notation, the Monad, and the Three Dimensions
+:breadcrumb_title: Chapter VI
+:title: Book II, Chapter VI
 :canonical_id: Book II, Ch. 6
 :original_id: D'Ooge pp. 236–239 · Hoche pp. 82–86
 :folio: introductio_arithmetica:0252
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-6:
 
-Chapter 6: Alpha-Pebble Notation, the Monad, and the Three Dimensions
-=====================================================================
+Chapter VI
+==========
 
 **1.** Thus far we have spoken sufficiently concerning relative quantity, selecting what is fitting and readily grasped by beginners. What remains on that subject will be filled in once we have paused to set forth earlier matters that belong to absolute quantity and have prior claim—for mathematical theorems ever illuminate one another.
 What we must first examine concerns linear, plane, and solid numbers—cubic and spherical, equilateral and scalene, bricks, beams, wedges, and the like—which properly belong to geometry as concerning magnitude, yet are taken up seminally into arithmetic as their mother and elder; for we remember how arithmetic recently proved to abolish the other sciences with itself while not being abolished with them, and to be implied necessarily by them while not implying them.

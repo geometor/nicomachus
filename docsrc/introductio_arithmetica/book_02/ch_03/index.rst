@@ -1,7 +1,7 @@
 :order: 3
 :layout: book
-:breadcrumb_title: Ch. 3: Multiples Generating Superparticulars
-:title: Chapter 3: Multiples Generating Corresponding Superparticular Ratios
+:breadcrumb_title: Chapter III
+:title: Book II, Chapter III
 :canonical_id: Book II, Ch. 3
 :original_id: D'Ooge pp. 232–233 · Hoche pp. 76–77
 :folio: introductio_arithmetica:0248
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-3:
 
-Chapter 3: Multiples Generating Corresponding Superparticular Ratios
-====================================================================
+Chapter III
+===========
 
 **1.** Every :term:`multiple <pollaplasios>` stands at the head of as many :term:`superparticular <epimorios>` ratios named opposite to it as is its own rank from unity, and by no device either more or fewer. Doubles, then, will bring forth :term:`sesquialters <hemiolios>`: the first one, the second two, the third three, the fourth four, the fifth five, the sixth six, and neither more nor fewer;
 rather, by complete necessity, whenever the superparticulars generated attain the commensurate number equal in multitude to the multiples that generated them, then by some marvelous necessity the number terminating them all is found by nature incapable of admitting that fractional part by which the superparticulars were advancing. From the triples all the :term:`sesquitertians <epitritos>` will advance in the same way, equal in multitude to their generators and ending, once their progression is complete, at numbers admitting no third part; and likewise the sesquiquartans from the quadruples find their summit in a number admitting no fourth part after their due progression.

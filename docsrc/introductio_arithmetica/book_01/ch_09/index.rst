@@ -1,7 +1,7 @@
 :order: 9
 :layout: book
-:breadcrumb_title: Ch. 9: Even-Times Odd Numbers
-:title: Chapter 9: The Even-Times Odd Number
+:breadcrumb_title: Chapter IX
+:title: Book I, Chapter IX
 :canonical_id: Book I, Ch. 9
 :original_id: D'Ooge pp. 196–198 · Hoche pp. 19–21
 :folio: introductio_arithmetica:0212
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-1-9:
 
-Chapter 9: The Even-Times Odd Number
-====================================
+Chapter IX
+==========
 
 **1.** The **even-times odd** is a number that is itself even in genus, yet is specifically set over against the even-times even just described: it admits division into two equal parts in accordance with their common genus, yet immediately has each of its halves indivisible into two equal parts—such as :math:`6, 10, 14, 18, 22, 26`, and the like; for immediately after each of these is bisected, its parts are found to be incapable of further bisection.
 

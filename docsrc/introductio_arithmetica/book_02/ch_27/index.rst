@@ -1,7 +1,7 @@
 :order: 27
 :layout: book
-:breadcrumb_title: Ch. 27: Inserting the Three Means
-:title: Chapter 27: Insertion of the Three Classical Means Between Two Extremes
+:breadcrumb_title: Chapter XXVII
+:title: Book II, Chapter XXVII
 :canonical_id: Book II, Ch. 27
 :original_id: D'Ooge pp. 279–281 · Hoche pp. 136–140
 :folio: introductio_arithmetica:0295
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-27:
 
-Chapter 27: Insertion of the Three Classical Means Between Two Extremes
-=======================================================================
+Chapter XXVII
+=============
 
 **1.** Just as on the divided musical canon—when a single stretched string or a flute of fixed length is laid out with immovable ends, while the intermediate position is shifted on the flute by finger-holes or on the string by a movable bridge—each of the three means just described, arithmetic, geometric, and harmonic, can be produced one after another, so that they are fittingly and most truly named from this shifting and transfer of the middle term:
 so too between any two numerical terms, whether both be odd or both be even, it is both reasonable and possible, while those extremes remain fixed and unshifted, to insert a mean conforming to each of the three proportions—exceeding and exceeded by an equal amount in the arithmetic, set apart by a like ratio in the geometric, and greater and less by the very same fractional part of the extremes themselves in the harmonic.

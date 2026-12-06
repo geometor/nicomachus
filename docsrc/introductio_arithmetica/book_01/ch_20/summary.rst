@@ -1,8 +1,8 @@
 :order: 20
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 20: The Superpartient (Summary)
-:title: Chapter 20: Third Species of Inequality: The Superpartient — Summary
+:breadcrumb_title: Chapter XX (Summary)
+:title: Book I, Chapter XX — Summary
 :canonical_id: Book I, Ch. 20
 :original_id: D'Ooge p. 220 · Hoche pp. 55–56
 :folio: introductio_arithmetica:0236
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-20:
 
-Chapter 20: Third Species of Inequality: The Superpartient — Summary
-====================================================================
+Book I, Chapter XX — Summary
+============================
+
+.. rubric:: Third Species of Inequality: The Superpartient
 
 Overview
 --------

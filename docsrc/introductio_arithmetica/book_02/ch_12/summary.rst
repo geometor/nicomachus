@@ -1,8 +1,8 @@
 :order: 12
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 12: Triangular Decomposition of Polygons (Summary)
-:title: Chapter 12: Decomposition of Squares and Polygons into Triangles — Summary
+:breadcrumb_title: Chapter XII (Summary)
+:title: Book II, Chapter XII — Summary
 :canonical_id: Book II, Ch. 12
 :original_id: D'Ooge pp. 246–248 · Hoche pp. 95–99
 :folio: introductio_arithmetica:0262
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-12:
 
-Chapter 12: Decomposition of Squares and Polygons into Triangles — Summary
-==========================================================================
+Book II, Chapter XII — Summary
+==============================
+
+.. rubric:: Decomposition of Squares and Polygons into Triangles
 
 Overview
 --------

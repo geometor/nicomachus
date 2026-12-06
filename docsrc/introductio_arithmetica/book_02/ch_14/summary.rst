@@ -1,8 +1,8 @@
 :order: 14
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 14: Truncated Pyramids (Summary)
-:title: Chapter 14: Truncated, Bi-Truncated & Tri-Truncated Pyramids — Summary
+:breadcrumb_title: Chapter XIV (Summary)
+:title: Book II, Chapter XIV — Summary
 :canonical_id: Book II, Ch. 14
 :original_id: D'Ooge pp. 250–252 · Hoche pp. 102–104
 :folio: introductio_arithmetica:0266
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-14:
 
-Chapter 14: Truncated, Bi-Truncated & Tri-Truncated Pyramids — Summary
-======================================================================
+Book II, Chapter XIV — Summary
+==============================
+
+.. rubric:: Truncated, Bi-Truncated & Tri-Truncated Pyramids
 
 Overview
 --------

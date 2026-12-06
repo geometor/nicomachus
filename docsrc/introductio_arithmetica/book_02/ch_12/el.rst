@@ -1,8 +1,8 @@
 :order: 12
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 12: Triangular Decomposition of Polygons (Greek)
-:title: Chapter 12: Decomposition of Squares and Polygons into Triangles — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιβʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιβʹ
 :canonical_id: Book II, Ch. 12
 :original_id: Hoche pp. 95–99
 :folio: hoche_1866:0113
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-12:
 
-Chapter 12: Decomposition of Squares and Polygons into Triangles — Greek (Hoche 1866)
-=====================================================================================
+Κεφάλαιον ιβʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 12 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιβʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

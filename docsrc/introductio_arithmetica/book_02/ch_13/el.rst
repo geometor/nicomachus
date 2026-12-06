@@ -1,8 +1,8 @@
 :order: 13
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 13: Pyramidal Numbers (Greek)
-:title: Chapter 13: Solid Pyramidal Numbers on Polygonal Bases — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιγʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιγʹ
 :canonical_id: Book II, Ch. 13
 :original_id: Hoche pp. 99–102
 :folio: hoche_1866:0117
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-13:
 
-Chapter 13: Solid Pyramidal Numbers on Polygonal Bases — Greek (Hoche 1866)
-===========================================================================
+Κεφάλαιον ιγʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 13 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιγʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

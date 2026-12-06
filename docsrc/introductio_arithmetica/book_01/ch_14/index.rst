@@ -1,7 +1,7 @@
 :order: 14
 :layout: book
-:breadcrumb_title: Ch. 14: Superabundant Numbers
-:title: Chapter 14: Superabundant Numbers
+:breadcrumb_title: Chapter XIV
+:title: Book I, Chapter XIV
 :canonical_id: Book I, Ch. 14
 :original_id: D'Ooge pp. 207–208 · Hoche pp. 36–38
 :folio: introductio_arithmetica:0223
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-1-14:
 
-Chapter 14: Superabundant Numbers
-=================================
+Chapter XIV
+===========
 
 **1.** To make again a fresh start, of the simple even numbers, some are superabundant, some deficient, like extremes set over against each other, and some are intermediary between them and are called perfect.
 

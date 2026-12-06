@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 4: Triple Diagram & Natural Priority (Greek)
-:title: Chapter 4: Triple Ratio Diagram and Natural Order of Multiples — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον δʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον δʹ
 :canonical_id: Book II, Ch. 4
 :original_id: Hoche pp. 78–79
 :folio: hoche_1866:0096
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-4:
 
-Chapter 4: Triple Ratio Diagram and Natural Order of Multiples — Greek (Hoche 1866)
-===================================================================================
+Κεφάλαιον δʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 4 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον δʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

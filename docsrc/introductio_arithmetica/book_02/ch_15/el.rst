@@ -1,8 +1,8 @@
 :order: 15
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 15: Cubes & Solid Numbers (Greek)
-:title: Chapter 15: Cubes, Beams, Bricks, Wedges & Scalene Solids — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιεʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιεʹ
 :canonical_id: Book II, Ch. 15
 :original_id: Hoche pp. 105–106
 :folio: hoche_1866:0123
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-15:
 
-Chapter 15: Cubes, Beams, Bricks, Wedges & Scalene Solids — Greek (Hoche 1866)
-==============================================================================
+Κεφάλαιον ιεʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 15 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιεʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

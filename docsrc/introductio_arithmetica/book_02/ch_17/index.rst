@@ -1,7 +1,7 @@
 :order: 17
 :layout: book
-:breadcrumb_title: Ch. 17: Heteromecic, Circular & Spherical Numbers
-:title: Chapter 17: Heteromecic, Promecic, Circular & Spherical Numbers
+:breadcrumb_title: Chapter XVII
+:title: Book II, Chapter XVII
 :canonical_id: Book II, Ch. 17
 :original_id: D'Ooge pp. 255–257 · Hoche pp. 108–112
 :folio: introductio_arithmetica:0271
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-2-17:
 
-Chapter 17: Heteromecic, Promecic, Circular & Spherical Numbers
-===============================================================
+Chapter XVII
+============
 
 **1.** Beginning afresh, a number is called :term:`heteromecic <heteromekes>` when, laid out as a plane diagram, its drawing is four-sided and right-angled, yet its sides are not equal to one another nor is its length equal to its breadth, but they differ by unity—such as 2, 6, 12, 20, 30, 42, and those following. For whoever sketches them in a plane will invariably construct them thus: once 2 is 2, twice 3 is 6, thrice 4 is 12, and the rest proportionally—four times 5, five times 6, six times 7, seven times 8, and onward without end—requiring only that one side exceed the remaining side by unity and by no other number.
 

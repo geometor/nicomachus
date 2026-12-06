@@ -119,6 +119,16 @@ def test_four_track_units_and_zero_py_file_in_codex() -> None:
     for rst_path in BOOK_DIR.rglob("*.rst"):
         content = rst_path.read_text(encoding="utf-8")
         assert ".. py_file::" not in content, f"Forbidden py_file directive in {rst_path}"
+        if rst_path.name == "el.rst":
+            assert "— Greek" not in content, f"English suffix leaked into Greek track {rst_path}"
+            assert "(Greek)" not in content, f"English tag leaked into Greek track {rst_path}"
+        if rst_path.name == "notes.rst":
+            assert ".. container:: provenance-colophon" in content, (
+                f"Missing compact provenance-colophon in {rst_path}"
+            )
+            assert "Archival Folio Provenance" not in content, (
+                f"Legacy provenance table present in {rst_path}"
+            )
 
 
 def test_sphinx_ext_greek_track_and_cli(capsys: object) -> None:

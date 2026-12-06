@@ -1,8 +1,8 @@
 :order: 13
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 13: Relatively Prime Numbers & Eratosthenes's Sieve (Summary)
-:title: Chapter 13: Relatively Prime Numbers & the Sieve of Eratosthenes — Summary
+:breadcrumb_title: Chapter XIII (Summary)
+:title: Book I, Chapter XIII — Summary
 :canonical_id: Book I, Ch. 13
 :original_id: D'Ooge pp. 203–206 · Hoche pp. 28–36
 :folio: introductio_arithmetica:0219
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-13:
 
-Chapter 13: Relatively Prime Numbers & the Sieve of Eratosthenes — Summary
-==========================================================================
+Book I, Chapter XIII — Summary
+==============================
+
+.. rubric:: Relatively Prime Numbers & the Sieve of Eratosthenes
 
 Overview
 --------

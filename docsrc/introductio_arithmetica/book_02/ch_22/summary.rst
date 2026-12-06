@@ -1,8 +1,8 @@
 :order: 22
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 22: The Ten Means & Priority (Summary)
-:title: Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean — Summary
+:breadcrumb_title: Chapter XXII (Summary)
+:title: Book II, Chapter XXII — Summary
 :canonical_id: Book II, Ch. 22
 :original_id: D'Ooge pp. 266–268 · Hoche pp. 122–123
 :folio: introductio_arithmetica:0282
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-22:
 
-Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean — Summary
-===================================================================================
+Book II, Chapter XXII — Summary
+===============================
+
+.. rubric:: The Ten Proportions & Natural Priority of the Arithmetic Mean
 
 Overview
 --------

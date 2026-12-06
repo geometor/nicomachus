@@ -1,8 +1,8 @@
 :order: 24
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 24: Geometric Proportion (Greek)
-:title: Chapter 24: The Geometric Proportion, Platonic Solid Bonding & Square Differences — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κδʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κδʹ
 :canonical_id: Book II, Ch. 24
 :original_id: Hoche pp. 126–131
 :folio: hoche_1866:0144
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-24:
 
-Chapter 24: The Geometric Proportion, Platonic Solid Bonding & Square Differences — Greek (Hoche 1866)
-======================================================================================================
+Κεφάλαιον κδʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 24 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κδʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 
