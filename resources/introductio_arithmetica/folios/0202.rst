@@ -1,0 +1,13 @@
+:folio: 0202
+:page: 186
+:book: Book I
+:unit: book_01/ch_03
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 186 — book_01/ch_03
+
+some give the title *The Philosopher*, because he investigates and defines in it what sort of man the real philosopher should be, in the course of his summary of what had previously been fully set forth and established, adds (:cite:`plato:epinomis:991d-992a`): “Every diagram, system of numbers, every scheme of harmony, and every law of the movement of the stars, ought to appear one to him who studies rightly; and what we say will properly appear if one studies all things looking to one principle, for there will be seen to be one bond for all these things, and if any one attempts philosophy in any other way he must call on Fortune to assist him. For there is never a path without these; this is the way, these the studies, be they hard or easy; by this course must one go, and not neglect it. The one who has attained all these things in the way I describe, him I for my part call wisest, and this I maintain through thick and thin.”
+
+**6.** For it is clear that these studies are like ladders and bridges that carry our minds from things apprehended by sense and opinion to those comprehended by the mind and understanding, and from those material, physical things, our foster-brethren known to us from childhood, to the things with which we are unacquainted, foreign to our senses, but in their immateriality and eternity more akin to our souls, and above all to the reason which is in our souls.
+
+**7.** And likewise in :person:`Plato's <plato>` *Republic* (:cite:`plato:rep:vii-525a-534e`), when the interlocutor of :person:`Socrates <socrates>` appears to bring certain plausible reasons to bear upon the mathematical sciences, to show that they are useful to human life, arithmetic for reckoning, distributions, contributions, exchanges, and partnerships, geometry for sieges, the founding of cities and sanctuaries, and the partition of land, music for festivals, entertainment, and the worship of the gods, and the doctrine of the spheres, or astronomy, for farming, navigation and other undertakings, revealing beforehand the proper procedure and suitable season, Socrates, reproaching him, says: “You amuse me, because you seem to fear that these are useless studies that I recommend; but that is very difficult, nay, impossible. For the eye of the soul, blinded and buried by other pursuits, is rekindled and aroused again by these and these alone, and it is

@@ -1,20 +1,19 @@
 :order: 9
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 9: Even-Times Odd Numbers (Summary)
 :title: Chapter 9: The Even-Times Odd Number — Summary
 :canonical_id: Book I, Ch. 9
 :original_id: D'Ooge pp. 196–198 · Hoche pp. 19–21
 :folio: introductio_arithmetica:0212
+:folios: introductio_arithmetica:0212, introductio_arithmetica:0213, introductio_arithmetica:0214
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The even-times odd numbers (2(2k+1) = 6, 10, 14, 18, ...), admitting a single halving and opposing even/odd part names against their numerical values.
 
 .. _nicomachus-summary-1-9:
 
-==============================================
 Chapter 9: The Even-Times Odd Number — Summary
 ==============================================
-
-.. folio:: introductio_arithmetica:0212
-   :page: p. 196
 
 Overview
 --------

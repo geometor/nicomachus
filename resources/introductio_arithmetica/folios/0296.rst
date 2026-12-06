@@ -1,0 +1,11 @@
+:folio: 0296
+:page: 280
+:book: Book II
+:unit: book_02/ch_27
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 280 — book_02/ch_27
+
+**3.** Now if I insert :math:`20` as the mean between these same even terms, the properties of the geometric proportion emerge, while those of the arithmetic vanish: as the greater is to the mean, so is the mean to the small term; the product of the extremes equals the square of the mean; the differences stand to one another in the same ratio as the terms; the identity of fraction in excess and defect lies neither in the pure extremes nor in the pure mean, but alternately in the mean and one of the extremes; and the ratio is equal both among greater terms and among lesser.
+**4.** If, on the other hand, I substitute :math:`16` as the middle term, the properties of the two former means withdraw, and those of the harmonic come to light while the same two even extremes remain fixed: as the greatest is to the least, so is the difference of the greater terms to that of the lesser; by whatever fractional parts of the greatest itself the mean is less than the greatest, by so many fractional parts of the least itself is that same mean greater than the least; the ratio among the greater terms is greater and that among the lesser is smaller, which happens in no other mean; and the extremes summed and multiplied by the mean yield twice the product of the extremes.
+**5.** And if the two extreme terms set down are not even, but odd—for example, :math:`5` and :math:`45`—the same term :math:`25` will form the arithmetic mean, because the extremes rise above and fall below it by an equal number, preserving the same quantity of difference toward it. Substituting :math:`15` yields the geometric, since it is both triple the one and one-third of the other. And :math:`9`, taking the middle place, yields the harmonic: for by the very fractional parts by which it exceeds the lesser—four-fifths of that lesser term itself—by those same fractional parts is it less than the greater when measured in the greater itself, namely four-fifths; and if you test all the properties stated earlier, you will find them in agreement.

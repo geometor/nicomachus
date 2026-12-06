@@ -1,0 +1,17 @@
+:folio: 0290
+:page: 274
+:book: Book II
+:unit: book_02/ch_24
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 274 — book_02/ch_24, book_02/ch_25
+
+into the same ratio—the very ratio in which their differences also stand to one another; and the reason for this is that the two means are a mixed combination of the cubic sides: :math:`2 \times 2 \times 3` and :math:`3 \times 3 \times 2`.
+
+In general, then, whenever a square multiplies a square, it invariably produces a square; if a square multiplies an oblong, it never produces a square; if a cube multiplies a cube, a cube will always result; and if an oblong multiplies a cube, never a cube—just as, of course, if an even number multiplies an even number, an even number is always generated, and if an odd multiplies an odd, always an odd, whereas if an odd multiplies an even or an even an odd, the product will always be even and never odd. Yet these matters will receive their proper elucidation when we read Plato together, in the passage on the so-called Nuptial Number in the *Republic* introduced in the person of the Muses. Let us now pass on to the third proportion, called the harmonic, and distinguish its nature.
+
+----
+
+.. rubric:: Book II, Chapter 25
+
+**1.** The mean ranked third in order is called the :term:`harmonic <harmonike>`. It occurs among three terms when the middle term stands toward the extremes neither in the same ratio—being consequent to the one and antecedent to the other, as in the geometric—nor with equal intervals and differing ratios, as in the

@@ -1,0 +1,8 @@
+:folio: 0007
+:page: [i]
+:kind: frontmatter
+
+Folio 0007 (Hoche 1866, p. [i])
+===============================
+
+Title page of Ricardus Hoche's 1866 Teubner critical edition (*Lipsiae in aedibus B. G. Teubneri, MDCCCLXVI*), verified by multimodal scan vision.

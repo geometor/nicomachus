@@ -1,0 +1,27 @@
+:folio: 0108
+:page: 90
+:book: Book II
+:unit: book_02/ch_09
+:language: grc
+:kind: body
+:title: Hoche (1866) p. 90 — book_02/ch_09
+
+.. rubric:: Book II, Chapter 9
+
+θ. Τετράγωνος δέ ἐστιν ἀριθμὸς ὁ συνεχὴς τούτῳ καὶ μηκέτι τρεῖς, ὡς ὁ πρόσθεν, ἀλλὰ τέσσαρας ἐν τῇ καταγραφῇ γωνίας ἀποδιδούς, ἐν ἰσοπλεύρῳ μέντοι καὶ αὐτὸς σχηματισμῷ, οἷον α, δ, θ, ιϚ, κε, λϚ, μθ, ξδ, πα, ρ· τούτων γὰρ αἱ καταγραφαὶ ἰσόπλευροι τετραγωνισμοὶ οὕτω πως γίνονται·
+
+.. picture:: 0108.g1.svg
+   :alt: Calibrated vector diagram for 0108.g1
+   :caption: Hoche (1866, p. 90): Square alpha-pebble arrays (1, 4, 9, 16, 25). (Interactive Vector)
+
+.. picture:: 0108.g2.svg
+   :alt: Calibrated vector diagram for 0108.g2
+   :caption: Hoche (1866, p. 90): Codex G circle-chain diagram of triangular generation. (Interactive Vector)
+
+.. code-block:: text
+
+   α    α α    α α α    α α α α    α α α α α
+        α α    α α α    α α α α    α α α α α
+               α α α    α α α α    α α α α α
+                        α α α α    α α α α α
+                                   α α α α α

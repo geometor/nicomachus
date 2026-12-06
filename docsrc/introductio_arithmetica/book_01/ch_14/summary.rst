@@ -1,20 +1,19 @@
 :order: 14
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 14: Superabundant Numbers (Summary)
 :title: Chapter 14: Superabundant Numbers — Summary
 :canonical_id: Book I, Ch. 14
 :original_id: D'Ooge pp. 207–208 · Hoche pp. 36–38
 :folio: introductio_arithmetica:0223
+:folios: introductio_arithmetica:0223, introductio_arithmetica:0224
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Superabundant even numbers (such as 12 and 24), whose proper aliquot parts sum to more than the whole number itself.
 
 .. _nicomachus-summary-1-14:
 
-===========================================
 Chapter 14: Superabundant Numbers — Summary
 ===========================================
-
-.. folio:: introductio_arithmetica:0223
-   :page: p. 207
 
 Overview
 --------

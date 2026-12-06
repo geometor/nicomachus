@@ -1,0 +1,10 @@
+:folio: 0216
+:page: 200
+:kind: body
+
+Folio 0216 (D'Ooge 1926, p. 200)
+================================
+
+English Book Codex witness for Nicomachus, *Introduction to Arithmetic* (book_01/ch_10), D'Ooge (1926) p. 200 (offset ``PDF = D'Ooge + 16``). Verified against 300 DPI scan ``0216.png``.
+
+Calibrated diagram(s) on this folio: ``0216.g1``.

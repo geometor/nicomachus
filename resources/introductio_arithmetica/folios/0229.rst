@@ -1,0 +1,15 @@
+:folio: 0229
+:page: 213
+:book: Book I
+:unit: book_01/ch_17
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 213 — book_01/ch_17
+
+like ‘friend,’ ‘neighbor,’ ‘comrade,’ so also ‘equal’; for it is equal to an equal.
+
+**6.** The unequal, on the other hand, is split up by subdivisions, and one part of it is the greater, the other the less, which have opposite names and are antithetical to one another in their quantity and relation. For the greater is greater than some other thing, and the less again is less than another thing in comparison, and their names are not the same, but they each have different ones, for example, ‘father’ and ‘son,’ ‘striker’ and ‘struck,’ ‘teacher’ and ‘pupil,’ and the like.
+
+**7.** Moreover, of the greater, separated by a second subdivision into five species, one kind is the :g:`multiple <five-species-ratios:SP1>`, another the :g:`superparticular <five-species-ratios:SP2>`, another the :g:`superpartient <five-species-ratios:SP3>`, another the :g:`multiple superparticular <five-species-ratios:SP4>`, and another the :g:`multiple superpartient <five-species-ratios:SP5>`.
+
+**8.** And of its opposite, the less, there arise similarly by subdivision five species, opposed to the foregoing five varieties of the greater, the submultiple, subsuperparticular, subsuperpartient, submultiple-superparticular, and submultiple-superpartient; for as whole answers to whole, smaller to greater, so also the varieties correspond, each to each, in the aforesaid order, with the prefix sub-.

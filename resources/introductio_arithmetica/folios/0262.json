@@ -1,0 +1,29 @@
+{
+  "folio": "0262",
+  "edition": "introductio_arithmetica",
+  "page": "246",
+  "kind": "body",
+  "book": "Book II",
+  "section": "book_02/ch_11",
+  "unit": "book_02/ch_11",
+  "language": "en",
+  "title": "D'Ooge (1926) p. 246 — book_02/ch_11, book_02/ch_12",
+  "scan_file": "0262.png",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0262.g1.png",
+      "svg_file": "0262.g1.svg",
+      "type": "diagram",
+      "caption": "D'Ooge (1926, p. 246): Derivation of heptagonals and octagonal figure (Codex G). (Interactive Vector)",
+      "bbox": [
+        480,
+        4416,
+        1400,
+        982
+      ],
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

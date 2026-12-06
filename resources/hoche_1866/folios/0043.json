@@ -1,0 +1,29 @@
+{
+  "folio": "0043",
+  "edition": "hoche_1866",
+  "page": "25",
+  "kind": "body",
+  "book": "Book I",
+  "section": "book_01/ch_10",
+  "unit": "book_01/ch_10",
+  "language": "grc",
+  "title": "Hoche (1866) p. 25 — book_01/ch_10, book_01/ch_11",
+  "scan_file": "0043.png",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0043.g1.png",
+      "svg_file": "0043.g1.svg",
+      "type": "diagram",
+      "caption": "Hoche (1866, p. 25): Table of odd-times even numbers (οἱ περισσάρτιοι). (Interactive Vector)",
+      "bbox": [
+        188,
+        992,
+        987,
+        471
+      ],
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

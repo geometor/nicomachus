@@ -1,0 +1,10 @@
+:folio: 0256
+:page: 240
+:book: Book II
+:unit: book_02/ch_07
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 240 — book_02/ch_07
+
+dimension; plane numbers are those starting from :math:`3` as primary root and proceeding through the successive integers, taking their names in that order—first triangles, then squares, then pentagons, then hexagons, heptagons, and so onward, named from the consecutive numbers from :math:`3`.
+**3.** Thus the triangle is discovered to be the most primary and elementary figure of planes. For in rectilinear plane figures, if straight lines are drawn from the angles to the middle, every polygon resolves necessarily into as many triangles as it has sides; whereas the triangle itself, undergoing the same treatment, changes into nothing else, but into itself.

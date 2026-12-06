@@ -1,0 +1,19 @@
+:folio: 0238
+:page: 222
+:book: Book I
+:unit: book_01/ch_21
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 222 — book_01/ch_21, book_01/ch_22
+
+with five, ‘sixth,’ and so on, so that the order of nomenclature is something like this: superbipartient, supertripartient, superquadripartient, then superquintipartient, and similarly with the rest.
+
+**3.** Now the simple, uncompounded relations of relative quantity are these which have been enumerated. Those which are compounded of them and as it were woven out of two into one are the following, of which the antecedents are the :g:`multiple superparticular <five-species-ratios:SP4>` and :g:`multiple superpartient <five-species-ratios:SP5>`, and the consequents the ones that immediately arise in connection with each of the former, named with the prefix sub-; together with the multiple superparticular the submultiple superparticular, and with the multiple superpartient the submultiple superpartient. In the subdivision of the genera the species of the one will correspond to those of the other, these also having names with the prefix sub-.
+
+----
+
+.. rubric:: Book I, Chapter 22
+
+**1.** The :g:`multiple superparticular <five-species-ratios:SP4>` is a relation in which the greater of the terms compared holds the lesser within itself more than once, and in addition some single part of it, whatever that part may be.
+As a compound, this species varies in two respects according to the proper character of each of the combined names. Because the multiple superparticular is compounded generally out of the multiple and the superparticular, in its specific subdivisions it will display variety and alternation—separately in the first part of the name, and specifically in the second: in the first, from the multiple, double, triple, quadruple, quintuple, and so on; in the second, from the superparticular generally, its orderly specific forms—sesquialter, sesquitertian, sesquiquartan, sesquiquintan, and so on—so that their compounding advances in such an order as this:
+double sesquialter, double sesquitertian, double sesquiquartan, double sesquiquintan, double sesquisextan, and analogously; starting anew, triple sesquialter, triple sesquitertian, triple sesquiquartan, triple sesquiquintan;

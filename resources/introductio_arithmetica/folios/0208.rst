@@ -1,0 +1,17 @@
+:folio: 0208
+:page: 192
+:book: Book I
+:unit: book_01/ch_08
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 192 — book_01/ch_08
+
+.. rubric:: Book I, Chapter 8
+
+**1.** Every number is half of the sum of the two lying adjacent to it on either side, and likewise half of the sum of those standing one beyond on either side, and again of those beyond them, and so on as far as it is possible to go.
+
+**2.** Alone among all, the :term:`monad <monas>`—because it does not have two numbers flanking it on either side—is half of the single number lying beside it; therefore the monad is by nature the starting-point of all.
+
+**3.** Under subdivision of the **even**, one species is the **even-times even**, another the **odd-times even**, and a third the **even-times odd**. The even-times even and the even-times odd stand opposed to one another like extremes, while the odd-times even is common to both, like a mean between them.
+
+**4.** Now an **even-times even** number is one that is itself capable of being split into two equal parts in accordance with the nature of its genus, and has either of its halves likewise divisible into two, and again in the same manner either of those parts divisible into two equal halves, until the division of successive subdivisions arrives at the

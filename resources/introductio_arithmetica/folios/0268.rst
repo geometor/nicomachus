@@ -1,0 +1,15 @@
+:folio: 0268
+:page: 252
+:book: Book II
+:unit: book_02/ch_14
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 252 — book_02/ch_14, book_02/ch_15
+
+for it does not terminate in the polygon in potentiality, unity, as in a single point, but in another polygon in actuality, so that its top is no longer a unit, but a plane surface equiangular with its base serves as its boundary. And if, besides not ending in unity, it also fails to end in the first actual polygon after unity, such a solid is called *bi-truncated*; if furthermore it lacks the second actual polygon at its finish, stopping at the one below it, it shall be called *tri-truncated*, and *tetra-truncated* if it lacks the next as well, and *penta-truncated* in turn, extending the name as far as you please.
+
+----
+
+.. rubric:: Book II, Chapter 15
+
+**1.** Such is the generation, progression, growth, and nature of the equilateral pyramidal solids, having for their seed and root the polygonal numbers themselves and their orderly stacking. Yet there exists another orderly family of solids of a different kind—those named *cubes*, *beams*, *bricks*, *wedges*, *spherical* numbers, and *parallelepipeds*—whose order of progression runs as follows.

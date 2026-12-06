@@ -1,23 +1,21 @@
 :order: 21
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 21: Proportion & Ratio (Summary)
 :title: Chapter 21: Nature of Proportion, Ratio, Continuous & Disjunct Forms — Summary
 :canonical_id: Book II, Ch. 21
 :original_id: D'Ooge pp. 264–266 · Hoche pp. 119–122
 :folio: introductio_arithmetica:0280
-:hero: /_static/figures/three-classical-means-semicircle.svg
+:folios: introductio_arithmetica:0280, introductio_arithmetica:0281, introductio_arithmetica:0282
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Definition of proportion (analogia) strictly and broadly, ratio (logos) as relation of two terms, and distinction between continuous and disjunct forms.
 
 .. _unit-4-ten-means-cube-harmony-summary:
 .. _sec_02_ten_means_cube_harmony-summary:
 .. _nicomachus-summary-2-21:
 
-==============================================================================
 Chapter 21: Nature of Proportion, Ratio, Continuous & Disjunct Forms — Summary
 ==============================================================================
-
-.. folio:: introductio_arithmetica:0280
-   :page: p. 264
 
 Overview
 --------

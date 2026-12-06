@@ -1,20 +1,19 @@
 :order: 11
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 11: Prime & Incomposite Numbers (Summary)
 :title: Chapter 11: Prime and Incomposite Numbers — Summary
 :canonical_id: Book I, Ch. 11
 :original_id: D'Ooge pp. 201–202 · Hoche pp. 25–27
 :folio: introductio_arithmetica:0217
+:folios: introductio_arithmetica:0217, introductio_arithmetica:0218
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Prime and incomposite odd numbers (3, 5, 7, 11, ...), possessing no divisor other than unity and no fractional part except that sharing their own name.
 
 .. _nicomachus-summary-1-11:
 
-===================================================
 Chapter 11: Prime and Incomposite Numbers — Summary
 ===================================================
-
-.. folio:: introductio_arithmetica:0217
-   :page: p. 201
 
 Overview
 --------

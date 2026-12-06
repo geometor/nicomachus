@@ -5,8 +5,10 @@
 :canonical_id: Book II, Ch. 1
 :original_id: D'Ooge p. 230 · Hoche pp. 73–74
 :folio: introductio_arithmetica:0246
+:folios: introductio_arithmetica:0246
 :hero: /_static/figures/equality-unfolding-tree.svg
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Definition of an element (stoicheion) as the least indivisible constituent into which all things resolve, establishing Equality as the mother of all ratios.
 
 .. _unit-3-figurate-gnomons-cubes:
 .. _unit-3-figurate-gnomons-cubes-en:
@@ -14,12 +16,8 @@
 .. _sec_01_figurate_gnomons_cubes-en:
 .. _nicomachus-en-2-1:
 
-========================================================================
 Chapter 1: Element as Minimum & Equality as Principle of Relative Number
 ========================================================================
-
-.. folio:: introductio_arithmetica:0246
-   :page: p. 230
 
 **1.** That is called and truly is an *element* (*stoicheion*) which is the smallest thing from which anything is put together and the least into which it is resolved. Thus letters are called the elements of written speech, since from them all articulate utterance is constructed and into them at last it is resolved;
 musical notes are the elements of every melody, from which it begins to be composed and into which it is resolved; and commonly the so-called four elements of the cosmos are simple bodies—fire, water, air, and earth—for natural philosophy holds that the universe is compounded out of these first and is conceived as resolving back into them at last.

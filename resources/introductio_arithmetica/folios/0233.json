@@ -1,0 +1,29 @@
+{
+  "folio": "0233",
+  "edition": "introductio_arithmetica",
+  "page": "217",
+  "kind": "body",
+  "book": "Book I",
+  "section": "book_01/ch_19",
+  "unit": "book_01/ch_19",
+  "language": "en",
+  "title": "D'Ooge (1926) p. 217 — book_01/ch_19",
+  "scan_file": "0233.png",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0233.g1.png",
+      "svg_file": "0233.g1.svg",
+      "type": "diagram",
+      "caption": "D'Ooge (1926, p. 217): 10×10 multiplication table (1–100). (Interactive Vector)",
+      "bbox": [
+        4280,
+        6368,
+        1400,
+        574
+      ],
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

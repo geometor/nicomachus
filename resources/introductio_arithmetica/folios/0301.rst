@@ -1,0 +1,16 @@
+:folio: 0301
+:page: 285
+:book: Book II
+:unit: book_02/ch_29
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 285 — book_02/ch_29
+
+Again, if the greatest term stands to the one below it in the same difference as this latter stands to the least, such an examination reveals the arithmetic proportion, and the sum of the extremes is double that mean.
+And if the third term from the greatest exceeds and is exceeded by the same fractional part of the extremes themselves, that is harmonic, and the product of the mean with the sum of the extremes is twice the product of the extremes.
+
+**3.** Let our example of it be :math:`6, 8, 9, 12`. Here :math:`6` is a scalene solid from :math:`1 \times 2 \times 3`, and :math:`12` from :math:`2 \times 2 \times 3` extended in three dimensions; while of the middle terms the lesser comes from :math:`1 \times 2 \times 4` and the greater from :math:`1 \times 3 \times 3`. Thus the extremes are three-dimensional solids and the means are of like kind with them.
+By the geometric, as :math:`12` is to :math:`8`, so is :math:`9` to :math:`6`; by the arithmetic, by how much :math:`12` exceeds :math:`9`, by so much does :math:`9` exceed :math:`6`; and by the harmonic, by what fractional part of :math:`6` itself :math:`8` exceeds :math:`6`, by that same fractional part of :math:`12` itself is it exceeded by :math:`12`.
+
+Moreover, :math:`8 : 6` or :math:`12 : 9` gives the fourth in sesquitertian ratio; :math:`9 : 6` or :math:`12 : 8` gives the fifth in sesquialter ratio; and :math:`12 : 6` gives the octave in double ratio.
+And what remains, :math:`9 : 8`, is the interval of a whole tone (*toniaion*) in superoctave ratio—which serves as the common measure of all ratios in music, being indeed better known because it is in fact the difference between the first and most elementary concords toward one another.

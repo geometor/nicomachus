@@ -1,21 +1,19 @@
 :order: 3
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 3: Multiples Generating Superparticulars (Summary)
 :title: Chapter 3: Multiples Generating Corresponding Superparticular Ratios — Summary
 :canonical_id: Book II, Ch. 3
 :original_id: D'Ooge pp. 232–233 · Hoche pp. 76–77
 :folio: introductio_arithmetica:0248
-:hero: /_static/figures/equality-unfolding-tree.svg
+:folios: introductio_arithmetica:0248, introductio_arithmetica:0249
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Diagram of Doubles showing how consecutive powers of a multiple generate exact chains of corresponding superparticular (sesquialter) ratios.
 
 .. _nicomachus-summary-2-3:
 
-==============================================================================
 Chapter 3: Multiples Generating Corresponding Superparticular Ratios — Summary
 ==============================================================================
-
-.. folio:: introductio_arithmetica:0248
-   :page: p. 232
 
 Overview
 --------

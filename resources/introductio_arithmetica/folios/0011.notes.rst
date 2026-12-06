@@ -1,0 +1,8 @@
+:folio: 0011
+:page: [v]
+:kind: bound_with
+
+Folio 0011 (D'Ooge 1926, p. [v])
+================================
+
+Introductory preliminary leaf in the 1926 Michigan edition.

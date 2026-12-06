@@ -1,0 +1,19 @@
+:folio: 0219
+:page: 203
+:book: Book I
+:unit: book_01/ch_12
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 203 — book_01/ch_12, book_01/ch_13
+
+elemental in itself; for it has received its origin when another number is combined. Therefore, alongside the part bearing its own name, it comes to possess one or more parts with different names: the part sharing its own name is, as in every case, unity, whereas the differently named part or parts are never unity, but always that very number or those numbers by whose combination it was formed—for example, 9, 15, 21, 25, 27, 33, 35, 39.
+Each of these is measured by unity just as the others are, and has a part named after itself just as they do by reason of the nature of their shared genus; yet in a distinct and more specific way it also employs a part or parts with different names: 9 has a third besides its ninth, 15 a third and a fifth besides its fifteenth, 21 a seventh and a third besides its twenty-first, and 25 employs the differently named fifth alongside its own twenty-fifth.
+
+**2.** Now it is termed secondary because it can also employ another measure together with unity, and because it is not primal, but arose when another number was added to itself or combined with another—9 from 3, 15 from 5 or indeed from 3, and the succeeding ones in the same manner. And it is called composite for this reason: that it can be resolved back into the very numbers out of which it was constituted, inasmuch as it can also be measured by them; and nothing capable of resolution is incomposite, but altogether composite.
+
+----
+
+.. rubric:: Book I, Chapter 13
+
+**1.** While these two species of the odd stand opposed to one another, a third is discerned in the middle between them, taking its form as it were from both—that which in itself is secondary and composite, yet relative to another is prime and incomposite.
+This occurs whenever a number, besides unity as its common measure, is also measured by some other measure and is therefore able to admit a part or parts with a different name alongside the part sharing its own name; yet

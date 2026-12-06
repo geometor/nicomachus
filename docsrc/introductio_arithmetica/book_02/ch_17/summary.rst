@@ -1,20 +1,19 @@
 :order: 17
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 17: Heteromecic, Circular & Spherical Numbers (Summary)
 :title: Chapter 17: Heteromecic, Promecic, Circular & Spherical Numbers — Summary
 :canonical_id: Book II, Ch. 17
-:original_id: D'Ooge pp. 255–257 · Hoche pp. 109–112
+:original_id: D'Ooge pp. 255–257 · Hoche pp. 108–112
 :folio: introductio_arithmetica:0271
+:folios: introductio_arithmetica:0271, introductio_arithmetica:0272, introductio_arithmetica:0273
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Heteromecic (n(n+1)) versus promecic rectangular numbers, circular/spherical automorphic numbers (5, 6), and their grounding in Sameness and Otherness.
 
 .. _nicomachus-summary-2-17:
 
-=========================================================================
 Chapter 17: Heteromecic, Promecic, Circular & Spherical Numbers — Summary
 =========================================================================
-
-.. folio:: introductio_arithmetica:0271
-   :page: p. 255
 
 Overview
 --------

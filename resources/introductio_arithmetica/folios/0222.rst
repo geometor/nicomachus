@@ -1,0 +1,15 @@
+:folio: 0222
+:page: 206
+:book: Book I
+:unit: book_01/ch_13
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 206 — book_01/ch_13
+
+**9.** Now, that we may also possess a diagnostic method for numbers that are either prime and incomposite or secondary and composite relative to each other—since unity is the common measure of the former, while of the latter some other number besides unity is, and to find what number this is: if two odd numbers are set before us and someone asks us to determine whether they are relatively prime and incomposite or secondary and composite, and if secondary and composite, what number is their common measure,
+we must compare the proposed numbers against each other and continually subtract the lesser from the greater as many times as possible, then after subtracting it, subtract in turn from the remainder as often as possible; for this alternating reversal and mutual subtraction (*antaphairesis*) must of necessity terminate either at unity or at one and the same number, necessarily odd. Whenever the subtractions end at unity, they show the numbers to be relatively prime and incomposite;
+but whenever they terminate at some other odd number repeated as the same quantity, declare them relatively secondary and composite, and that repeated number itself to be their common measure.
+
+**10.** For instance, if 23 and 45 are proposed to us, subtract 23 from 45, and 22 will remain; subtracting this in turn from 23, 1 remains; subtracting 1 from 22 as many times as possible, you will end at 1. Therefore they are relatively prime and incomposite, and the remaining unity is their common measure.
+
+**11.** If someone proposes other numbers, 21 and 49, I subtract the lesser from the greater, leaving 28; then again from this I subtract the same 21 (for this is possible), leaving 7; this I subtract in turn from 21, leaving 14; from which again I subtract 7 (for this is possible), and 7 will remain, and 7 cannot be subtracted from 7. Their end therefore came to rest at the repeated 7; declare the original 21 and 49 relatively secondary and composite, and 7 their common measure alongside universal unity.

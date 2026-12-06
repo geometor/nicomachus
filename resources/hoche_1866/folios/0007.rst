@@ -1,0 +1,23 @@
+:folio: 0007
+:page: [i]
+:section: title_page
+:language: grc
+:kind: frontmatter
+:title: Title Page (Teubner, 1866)
+
+.. rubric:: Editio Teubneriana (Lipsiae, MDCCCLXVI)
+
+| ΝΙΚΟΜΑΧΟΥ ΓΕΡΑΣΗΝΟΥ
+| ΠΥΘΑΓΟΡΙΚΟΥ
+| ΑΡΙΘΜΗΤΙΚΗ ΕΙΣΑΓΩΓΗ.
+|
+| NICOMACHI GERASENI PYTHAGOREI
+| INTRODVCTIONIS ARITHMETICAE LIBRI II.
+| RECENSVIT
+| RICARDVS HOCHE.
+|
+| ACCEDVNT CODICIS CIZENSIS PROBLEMATA ARITHMETICA.
+|
+| LIPSIAE
+| IN AEDIBVS B. G. TEVBNERI.
+| MDCCCLXVI.

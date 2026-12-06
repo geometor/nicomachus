@@ -1,0 +1,14 @@
+:folio: 0221
+:page: 205
+:book: Book I
+:unit: book_01/ch_13
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 205 — book_01/ch_13
+
+terruption: they will succeed to the task of measuring according to the order of their position in the row; the count of terms skipped follows the regular progression of even numbers from 2 upward—that is, doubling the rank where the measurer stands; and how many times each is measured follows the regular advance of the odd numbers from 3 upward.
+
+**7.** If, then, you mark the numbers with distinguishing signs, you will discover that those taking turns at measuring never all measure the same number together—sometimes not even two measure the same one—nor do all the numbers set down fall under some measure of theirs; rather, some completely escape being measured by any whatever, some are measured by one alone, and some by two or even more.
+
+**8.** Those never measured at all, having escaped this process, are prime and incomposite, separated out as by a sieve; those measured by a single factor according to its own quantity will have only one differently named part in addition to the part sharing their own name; while those measured either by one factor in another's quantity (not its own), or by two factors together (such as :g:`15 <sieve-perfect-numbers:P15>`), will have several differently named parts besides the one sharing their name, and these will be secondary and composite.
+As for the third division common to both—that which in itself is secondary and composite, yet relative to another is prime and incomposite—it will consist of those numbers formed when a prime and incomposite number measures by its own quantity, whenever any number so generated is compared against another generated in the same way: for example, 9 (which came from 3 measuring by its own quantity, three times), if compared with 25 (which came from 5 measuring by its own quantity, five times), has no common measure with it except unity.

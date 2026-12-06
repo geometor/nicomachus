@@ -1,0 +1,16 @@
+:folio: 0255
+:page: 239
+:book: Book II
+:unit: book_02/ch_06
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 239 — book_02/ch_06, book_02/ch_07
+
+**5.** The statement also converts: whatever is solid has all three dimensions—length, depth, and breadth—and whatever has three dimensions is necessarily solid and nothing else. What has only two dimensions is not solid, but *surface*, admitting two dimensions alone; here too the converse holds: surface is what is two-dimensional, and what is two-dimensional is necessarily surface. Thus surface falls short of solid by one dimension; line, being one-dimensional, falls short of surface by one dimension and of solid by two; and the point falls short of line by one dimension—being dimensionless, falling short of solid by three dimensions, of surface by two, and of line by one.
+
+----
+
+.. rubric:: Book II, Chapter 7
+
+**1.** Thus the point is principle of interval, not interval; principle of line, not line; and line is principle of surface, not surface—principle of the two-dimensional, not two-dimensional. Naturally too, surface is principle of body, not body; principle of the three-dimensional, not three-dimensional.
+**2.** In numbers likewise, the :term:`monad <monas>` is principle of every number advancing by unity along one dimension; the linear number is principle of the plane number broadening out along a second dimension; and the plane number is principle of the solid number acquiring depth as a third dimension. By subdivision, linear numbers are simply all those beginning from :math:`2` and advancing by addition of unity in one and the same

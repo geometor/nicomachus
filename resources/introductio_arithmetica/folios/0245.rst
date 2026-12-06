@@ -1,0 +1,14 @@
+:folio: 0245
+:page: 229
+:book: Book I
+:unit: book_01/ch_23
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 229 — book_01/ch_23
+
+the one from which both spring, the last square remains the same while the first passes into the lesser, and in every case the extremes are squares.
+
+**16.** Furthermore, in yet another way out of the superpartients emerge the multiple superpartients and superpartients of another kind: for instance, from the superbipartient, from the lesser term comes the double superbipartient, and from the greater the super-3/5-partient (*trisepipemptos*), as from :g:`9, 15, 25 <equality-unfolding-tree:N91525>`, either :g:`9, 24, 64 <equality-unfolding-tree:N92464>` or 25, 40, 64;
+from the supertripartient, from the smaller term comes the double supertripartient, and from the greater the super-4/7-partient (*tetrakisephebdomos*), as in 16, 28, 49, either 16, 44, 121 or 49, 77, 121.
+
+**17.** Again, from the superquadripartient, such as 25, 45, 81, from the lesser comes the double superquadripartient in 25, 70, 196, and from the greater once more a superpartient, the super-5/9-partient (*pentakisepenatos*), as in 81, 126, 196; and in the succeeding cases you will find them proportional and well-fitted to infinity.

@@ -1,0 +1,15 @@
+:folio: 0199
+:page: 183
+:book: Book I
+:unit: book_01/ch_02
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 183 — book_01/ch_02
+
+processes, with reasoning, and is ever the same; the other can be guessed at by opinion in company with unreasoning sense, a thing which becomes and passes away, but never really is.”
+
+**3.** Therefore, if we crave for the goal that is worthy and fitting for man, namely, happiness of life—and this is accomplished by philosophy alone and by nothing else, and philosophy, as I said, means for us desire for wisdom, and wisdom the science of the truth in things, and of things some are properly so called, others merely share the name—it is reasonable and most necessary to distinguish and systematize the accidental qualities of things.
+
+**4.** Things, then, both those properly so called and those that simply have the name, are some of them unified and continuous, for example, an animal, the universe, a tree, and the like, which are properly and peculiarly called ‘magnitudes’; others are discontinuous, in a side-by-side arrangement, and, as it were, in heaps, which are called ‘multitudes,’ a flock, for instance, a people, a heap, a chorus, and the like.
+
+**5.** Wisdom, then, must be considered to be the knowledge of these two forms. Since, however, all multitude and magnitude are by their own nature of necessity infinite—for multitude starts from a definite root and never ceases increasing; and magnitude, when division beginning with a limited whole is carried on, cannot bring the dividing process to an end, but proceeds therefore to infinity—and since sciences are always sciences of limited things, and never of infinites, it is accordingly evident that a science dealing either with

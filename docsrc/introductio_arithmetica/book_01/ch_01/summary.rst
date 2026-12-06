@@ -1,22 +1,21 @@
 :order: 1
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 1: Philosophy as Love of Wisdom (Summary)
 :title: Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality — Summary
 :canonical_id: Book I, Ch. 1
 :original_id: D'Ooge pp. 181–182 · Hoche pp. 1–3
 :folio: introductio_arithmetica:0197
+:folios: introductio_arithmetica:0197, introductio_arithmetica:0198
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Pythagoras's definition of philosophy as love of wisdom and steadfast scientific comprehension of unchanging immaterial realities beyond bodily flux.
 
 .. _unit-1-philosophy-quadrivium-primes-summary:
 .. _sec_01_philosophy_quadrivium_primes-summary:
 .. _nicomachus-summary-1-1:
 
-======================================================================
 Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality — Summary
 ======================================================================
-
-.. folio:: introductio_arithmetica:0197
-   :page: p. 181
 
 Overview
 --------

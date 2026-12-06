@@ -1,0 +1,15 @@
+:folio: 0275
+:page: 259
+:book: Book II
+:unit: book_02/ch_18
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 259 — book_02/ch_18, book_02/ch_19
+
+**4.** Along this line, then, all the realities of number—and all things in the cosmos fashioned after them—stand divided apart, distributed, and manifestly contrasted with one another. Rightly did the ancients, when first investigating nature, draw the primary division of cosmic ordering in this very manner: :person:`Plato <plato>` naming them the nature of the Same and that of the Other, and again the indivisible substance that ever holds fast identically and the substance that becomes divisible; while :person:`Philolaus <philolaus>` affirms that all existing things must necessarily be either unlimited, or limiting, or at once limiting and unlimited—the last of which he endorses, namely that the cosmos is fitted together out of limiting and unlimited elements together, clearly after the likeness of number. For number as a whole is likewise composed out of the monad and the dyad, the odd and the even, which manifest equality and inequality, sameness and otherness, the limiting and the unlimited, the bounded and the unbounded.
+
+----
+
+.. rubric:: Book II, Chapter 19
+
+**1.** That we may also be vividly persuaded of what has been stated—that existing things were framed out of warring and contrary elements and rightly received harmony (for harmony always arises from opposites, being a union of diverse elements and a concord of disagreeing minds)—let us set out in two parallel horizontal rows no longer the even numbers from 2 and the odd numbers from 1 by themselves, as just now, but the figures formed by summing those very numbers: squares from the odd numbers, and heteromecics from the even. As we study their display, we shall marvel at their mutual friendliness and joint cooperation in bringing forth and completing all other things, so that we may justly conclude that in the nature of the whole cosmos as well, something of this sort is brought to pass by cosmic providence.

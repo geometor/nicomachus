@@ -1,21 +1,19 @@
 :order: 7
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 7: Point, Line & Primordial Triangle (Summary)
 :title: Chapter 7: Point, Line, Surface, and the Triangle as Element of Polygons — Summary
 :canonical_id: Book II, Ch. 7
 :original_id: D'Ooge pp. 239–241 · Hoche pp. 86–87
 :folio: introductio_arithmetica:0255
-:hero: /_static/figures/polygonal-alpha-gnomons.svg
+:folios: introductio_arithmetica:0255, introductio_arithmetica:0256, introductio_arithmetica:0257
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Correspondence between linear, plane, and solid numbers and geometric point, line, surface, and solid, establishing the triangle as elementary plane figure.
 
 .. _nicomachus-summary-2-7:
 
-==================================================================================
 Chapter 7: Point, Line, Surface, and the Triangle as Element of Polygons — Summary
 ==================================================================================
-
-.. folio:: introductio_arithmetica:0255
-   :page: p. 239
 
 Overview
 --------

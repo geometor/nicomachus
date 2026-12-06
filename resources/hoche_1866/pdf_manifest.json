@@ -1,12 +1,11 @@
 {
   "edition": "hoche_1866",
   "source_pdf": "resources/introductio_arithmetica/pdfs/hoche_1866_teubner.pdf",
+  "archive_id": "introductionisar00nicouoft",
   "total_pages": 224,
   "dpi": 300,
   "preserve_color": false,
   "folio_png_count": 224,
-  "rendered_new_count": 224,
-  "extracted_text_pages": 215,
-  "extracted_graphics_count": 0,
-  "extracted_graphics": []
+  "content_folio_count": 155,
+  "extracted_graphics_count": 18
 }

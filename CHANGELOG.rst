@@ -2,6 +2,14 @@
 changelog
 =========
 
+0.2.0 (2026-12-05)
+------------------
+
+- Standardized both archival witnesses (``resources/hoche_1866/`` — 224 scans, 155 verbatim Greek content folios, 18 calibrated diagram crops/SVGs; ``resources/introductio_arithmetica/`` — 348 scans, 108 verbatim English content folios, 17 calibrated diagram crops/SVGs) into the canonical flat ``folios/`` Digital Scriptorium architecture with exact ``[x, y, w, h]`` bounding boxes, complete ``structure_map.json`` and ``folio_map.json``, fixed D'Ooge 1926 ``pdf_manifest.json``, and full ``publish folio`` side-by-side reviewability.
+- Implemented deterministic dual-witness assembler (``geometor.nicomachus.assemble``) compiling all 52 chapters of ``docsrc/introductio_arithmetica/`` (3 declarative collection containers, 250 files) strictly from ``resources/``, with footer-only qualified ``:folios:`` badges (642/642 resolved), curated ``:excerpt:`` cards, container summaries, restored Book I Ch. 3 and Book II Ch. 12 passages, cross-folio hyphen healing, and cold-rebuild byte-for-byte parity tests (``tests/test_assemble.py``).
+- Retired legacy ``extracted_text/`` OCR directories and pruned 35 superseded raster diagram PNGs from ``docsrc/`` while preserving them in ``resources/`` for side-by-side folio review.
+- Verified with ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` issues, ``0`` advisories), ``pytest`` (21 passed), ``ruff`` (0 issues), and clean Sphinx build (0 warnings).
+
 0.1.5 (2026-11-15)
 ------------------
 

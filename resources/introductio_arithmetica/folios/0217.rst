@@ -1,0 +1,15 @@
+:folio: 0217
+:page: 201
+:book: Book I
+:unit: book_01/ch_10
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 201 — book_01/ch_10, book_01/ch_11
+
+will wondrously appear along the breadth the peculiar property of the even-times odd—that the middle term is always half the sum of the extremes if there is one mean, or if there are two means, they are equal in sum to the extremes—while along the length appears the property of the even-times even—for the product of the extremes equals the square of the mean if there is a single mean, or the product of the two means if there are two. Thus the properties of both belong to this species alone, as being a natural blend of them.
+
+----
+
+.. rubric:: Book I, Chapter 11
+
+**1.** Moreover, while the odd is set apart by subdivision from the even and shares nothing with it—since the even is divisible into two equal halves whereas the odd cannot be split into two equal parts—three species likewise appear within it, differing one from another. The first is called :term:`prime and incomposite <protos-asynthetos>`,

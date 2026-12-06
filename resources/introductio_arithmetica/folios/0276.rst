@@ -1,0 +1,18 @@
+:folio: 0276
+:page: 260
+:book: Book II
+:unit: book_02/ch_19
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 260 — book_02/ch_19
+
+**2.** Let the two rows be these:
+
+* Squares from unity: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225
+* Heteromecics beginning from 2: 2, 6, 12, 20, 30, 42, 56, 72, 90, 110, 132, 156, 182, 210, 240
+
+First, the first term of the latter row to the first of the former is the root multiple (double, 2 : 1), the second to the second is sesquialter (6 : 4), the third to the third is sesquitertian (12 : 9), the fourth to the fourth is sesquiquartan (20 : 16), then sesquiquintan (30 : 25), sesquisextan (42 : 36), and so to infinity in due proportion; meanwhile their differences advance along the unbroken number series from unity—1 for the first pair, 2 for the second, 3 for the third, and always so.
+
+**3.** Next, if the second square (4) is paired with the first heteromecic (2), the third (9) with the second (6), the fourth (16) with the third (12), and the rest in order, they preserve the exact same ratios unchanged as before (4 : 2, 9 : 6, 16 : 12), yet those same differences no longer start from 1, but advance starting from 2. Moreover, as we move forward in the first pairing, the first stands to the first as the first root multiple (2 : 1), the second to the second as the second from the root sesquialter (6 : 4), the third to the third as the third from the root sesquitertian (12 : 9), and the succeeding pairs progress in the same manner.
+
+**4.** Again, the squares have only the odd numbers as differences among themselves, while the heteromecics have the even numbers. And if we insert the first heteromecic (2) as mean between the first two squares (1 and 4), the second (6) between the next pair (4 and 9), the third (12) between the following pair (9 and 16), and the fourth (20) between the next (16 and 25), still more orderly relationships appear in each triad.

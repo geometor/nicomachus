@@ -1,0 +1,22 @@
+:folio: 0220
+:page: 204
+:book: Book I
+:unit: book_01/ch_13
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 204 — book_01/ch_13
+
+when set alongside another number similarly constituted, it proves unable to be measured by any common measure with that other, nor does it hold any part sharing the same name as those strictly contained in that other. For instance, 9 compared with 25: each on its own is secondary and composite, yet toward each other they have unity alone as a common measure,
+and no fractional part shares the same name in both—the third that lies in 9 is not in 25, nor is the fifth that lies in 25 found in 9.
+
+**2.** Their mode of generation is named by Eratosthenes a :term:`Sieve <koskinon>`, since we take the odd numbers mixed together and indistinguishable and separate them out by this generative procedure as through a sieve or sifting instrument, finding by themselves the prime and incomposite, by themselves the secondary and composite, and apart from them the mixed class.
+
+**3.** The working of the sieve is this: setting out in order all the odd numbers from :g:`3 <sieve-perfect-numbers:P3>` in as long a row as possible, I start from the first term and examine which ones it is able to measure, and I find that it can :g:`measure those that skip two intervening places <sieve-perfect-numbers:SIEVE3>` as far as we care to go—not measuring at random or carelessly, but measuring the very first reached (passing over two terms) according to the quantity of the first number in the row, namely itself, three times;
+the one skipping two places beyond that according to the second term in order, five times; the one again skipping two places further according to the third, seven times; the one lying still two places beyond according to the fourth, nine times; and so onward without end.
+
+**4.** Next, turning afresh to the second term, :g:`5 <sieve-perfect-numbers:P5>`, I inspect which numbers it can measure, and I find :g:`all those skipping four intervening places <sieve-perfect-numbers:SIEVE5>`: the first according to the quantity of the first in the row, three times;
+the second according to the second, five times; the third according to the third, seven times; and so on forever.
+
+**5.** Again starting from the top, the third number, :g:`7 <sieve-perfect-numbers:P7>`, takes over the measuring and will measure those skipping six intervening places: the very first according to the quantity of 3 standing first, the second according to 5 (which holds second place), and the third according to 7 (for it too holds third rank in the row).
+
+**6.** By the same proportion this will advance throughout without in-

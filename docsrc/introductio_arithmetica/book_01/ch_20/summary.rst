@@ -1,21 +1,19 @@
 :order: 20
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 20: The Superpartient (Summary)
 :title: Chapter 20: Third Species of Inequality: The Superpartient — Summary
 :canonical_id: Book I, Ch. 20
 :original_id: D'Ooge p. 220 · Hoche pp. 55–56
 :folio: introductio_arithmetica:0236
-:hero: /_static/figures/five-species-ratios.svg
+:folios: introductio_arithmetica:0236
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Third species of relative inequality: the Superpartient ((n+k):n for k >= 2, gcd(k,n)=1 — superbipartient, supertripartient, ...) and its subsuperpartient inverse.
 
 .. _nicomachus-summary-1-20:
 
-====================================================================
 Chapter 20: Third Species of Inequality: The Superpartient — Summary
 ====================================================================
-
-.. folio:: introductio_arithmetica:0236
-   :page: p. 220
 
 Overview
 --------

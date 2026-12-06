@@ -1,0 +1,29 @@
+{
+  "folio": "0049",
+  "edition": "hoche_1866",
+  "page": "31",
+  "kind": "body",
+  "book": "Book I",
+  "section": "book_01/ch_13",
+  "unit": "book_01/ch_13",
+  "language": "grc",
+  "title": "Hoche (1866) p. 31 — book_01/ch_13",
+  "scan_file": "0049.png",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0049.g1.png",
+      "svg_file": "0049.g1.svg",
+      "type": "diagram",
+      "caption": "Hoche (1866, p. 31): Sieve of Eratosthenes (τὸ Ἐρατοσθένειον κόσκινον). (Interactive Vector)",
+      "bbox": [
+        224,
+        416,
+        937,
+        746
+      ],
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

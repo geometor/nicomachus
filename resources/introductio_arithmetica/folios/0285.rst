@@ -1,0 +1,17 @@
+:folio: 0285
+:page: 269
+:book: Book II
+:unit: book_02/ch_23
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 269 — book_02/ch_23
+
+differences, but of unequal quality; for this reason it is arithmetic. If on the contrary it partook of similar quality, but not quantity, it would be geometric instead of arithmetic.
+
+**5.** A thing is peculiar to this proportion that does not belong to any other, namely, the mean is either half of, or equal to, the sum of the extremes, whether the proportion be viewed as continuous or disjunct or by alternation; for either the mean term with itself, or the mean terms with one another, are equal to the sum of the extremes.
+
+**6.** It has still another peculiarity; what ratio each term has to itself, this the differences have to the differences; that is, they are equal.
+
+Again, the thing which is most exact, and which has escaped the notice of the majority, the product of the extremes when compared to the square of the mean is found to be smaller than it by the product of the differences, whether they be :math:`1, 2, 3, 4`, or any number whatever.
+
+In the fourth place, a thing which all previous writers also have noted, the ratios between the smaller terms are larger, as compared to those between the greater terms. It will be shown that in the :term:`harmonic <harmonike>` proportion, on the contrary, the ratios between the greater terms are greater than those between the smaller; for this reason the harmonic proportion is :term:`subcontrary <hypenantia>` to the arithmetic, and the

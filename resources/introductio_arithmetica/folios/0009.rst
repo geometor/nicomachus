@@ -1,0 +1,22 @@
+:folio: 0009
+:page: [iii]
+:section: title_page
+:language: en
+:kind: frontmatter
+:title: Title Page (D'Ooge, Michigan 1926)
+
+.. rubric:: University of Michigan Studies, Humanistic Series, Vol. XVI (1926)
+
+| NICOMACHUS OF GERASA
+|
+| **INTRODUCTION TO ARITHMETIC**
+|
+| *TRANSLATED INTO ENGLISH BY*
+| MARTIN LUTHER D'OOGE
+|
+| *WITH STUDIES IN GREEK ARITHMETIC BY*
+| FRANK EGLESTON ROBBINS AND LOUIS CHARLES KARPINSKI
+|
+| New York: THE MACMILLAN COMPANY
+| London: MACMILLAN AND COMPANY, LTD.
+| 1926

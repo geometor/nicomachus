@@ -1,0 +1,9 @@
+:folio: 0289
+:page: 273
+:book: Book II
+:unit: book_02/ch_24
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 273 — book_02/ch_24
+
+squares, one mean alone is found preserving the geometric proportion—antecedent to the lesser and consequent to the greater—and never more than one; thus we observe two intervals toward either extreme from the mean itself in a relation of like ratios. Again, between two consecutive cubes, two proportional mean terms alone are found according to geometric proportion, and never more: thus there are three intervals—one between the two means toward one another, and two between the extremes and the means on either side. Hence solid figures are said to have three dimensions, and plane figures two. For example, :math:`1` and :math:`4` are plane numbers, with :math:`2` as their proportional mean; or :math:`4` and :math:`9` are two squares, and :math:`6` is their proportional mean, held by the greater in the same ratio in which it holds the lesser, and in which difference also stands to difference. The reason for this is that the sides of the two squares—one proper side for each—both together generated :math:`6` itself. Among cubes, however, such as :math:`8` and :math:`27`, no longer one mean, but two are found, namely :math:`12` and :math:`18`, bringing both themselves and the extremes

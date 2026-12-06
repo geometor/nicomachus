@@ -1,0 +1,13 @@
+:folio: 0278
+:page: 262
+:book: Book II
+:unit: book_02/ch_20
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 262 — book_02/ch_20
+
+**3.** Still more clearly, the square is related to sameness because it is a sum of odd numbers, and the heteromecic to otherness because of the even; for like friends in those two rows, these two kinds exchange with each other by turns either the same differences—though not the same ratios—or conversely the same ratios, though not the same differences. For what stands in double ratio between 4 and 2 stands in superparticular ratio between 6 and 4; and again what stands in sesquialter ratio between 9 and 6 stands in sesquitertian ratio between 12 and 9, and always so: whatever is the same in quality is other in quantity, and conversely whatever is the same in quantity is other in quality.
+
+**4.** Moreover, across every one of these relations, the identical difference between the two terms will necessarily be named as a part differing by one: being half of one term and a third of the other, or a third of one and a fourth of the other, or a fourth of one and a fifth of the other, and so in sequence.
+
+**5.** Yet what will confirm most decisively that the odd—and never the even—is the primary cause of sameness must be shown in every proportional series from unity. For instance, in the double series 1, 2, 4, 8, 16, 32, 64, 128, 256, and in the triple series 1, 3, 9, 27, 81, 243, 729, 2187, and as far as you please, you will find of necessity that all terms in odd positions are squares, and none others by any device, while not a single term in an even position is a square.

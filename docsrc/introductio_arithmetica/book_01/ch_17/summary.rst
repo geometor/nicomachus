@@ -1,23 +1,21 @@
 :order: 17
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 17: Relative Quantity & Equality (Summary)
 :title: Chapter 17: Relative Quantity, Equality & the Five Species of Inequality — Summary
 :canonical_id: Book I, Ch. 17
 :original_id: D'Ooge pp. 212–213 · Hoche pp. 44–46
 :folio: introductio_arithmetica:0228
-:hero: /_static/figures/five-species-ratios.svg
+:folios: introductio_arithmetica:0228, introductio_arithmetica:0229
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Transition from absolute to relative quantity, introducing Equality as the stable root and the five species of greater and lesser inequality.
 
 .. _unit-2-inequality-equality-tree-summary:
 .. _sec_02_inequality_equality_tree-summary:
 .. _nicomachus-summary-1-17:
 
-==================================================================================
 Chapter 17: Relative Quantity, Equality & the Five Species of Inequality — Summary
 ==================================================================================
-
-.. folio:: introductio_arithmetica:0228
-   :page: p. 212
 
 Overview
 --------

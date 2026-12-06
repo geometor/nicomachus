@@ -1,0 +1,8 @@
+:folio: 0010
+:page: IV
+:kind: bound_with
+
+Folio 0010 (Hoche 1866, p. IV)
+==============================
+
+Editorial Latin *Praefatio* (p. IV) by Richard Hoche describing the manuscript stemma (C, G, m, P, S, H) and textual principles; secondary editorial apparatus bound ahead of Nicomachus's Greek treatise.

@@ -1,0 +1,9 @@
+:folio: 0247
+:page: 231
+:book: Book II
+:unit: book_02/ch_02
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 231 — book_02/ch_02
+
+provided only that the middle term stands in the same ratio to the lesser as the greater stands to the middle, or conversely, always subtract the least term from the middle, whether it stands first or last; set down that least term itself as first term, and place what remains from the second after the subtraction as second term; then, after subtracting one such first term and two such second terms from the remaining term—that is, from the greatest of the given numbers—make what is left the third term, and the resulting terms will stand

@@ -1,0 +1,21 @@
+:folio: 0218
+:page: 202
+:book: Book I
+:unit: book_01/ch_11
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 202 — book_01/ch_11, book_01/ch_12
+
+the opposite of it secondary and composite, and the third is viewed in the middle ground between them as a mean between extremes—namely, that which in itself is secondary and composite, yet relative to another is prime and incomposite.
+
+**2.** Now the foremost species, the prime and incomposite, arises whenever an odd number admits no fractional part other than the one named after itself, which by necessity will be :term:`unity <monas>`: for instance, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31.
+By no contrivance will any of these be found to hold a part with a different denominator, but only the part sharing its own name, and in each case that part is unity: 3 has only a third, 5 only a fifth, 7 only a seventh, and 11 only an eleventh, and in every case these parts are unity.
+
+**3.** It has obtained this title because it can be measured by unity alone—the common and primary measure of all—and by no other; nor has it been produced by any other number combined with itself,
+but solely by unity added five times to yield 5, seven times to yield 7, and the rest according to their own measure. Yet when these numbers themselves are added together, others can come into being, taking their origin from them as from a spring and root; for this reason they are called prime, standing beforehand as principles for those others. Now every principle is elemental and incomposite, into which all things resolve and out of which all things take shape, whereas it itself resolves into nothing and arises from nothing.
+
+----
+
+.. rubric:: Book I, Chapter 12
+
+**1.** A secondary and composite number is indeed odd, since it is distinguished out of one and the same genus, yet it possesses nothing primary or

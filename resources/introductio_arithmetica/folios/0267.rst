@@ -1,0 +1,17 @@
+:folio: 0267
+:page: 251
+:book: Book II
+:unit: book_02/ch_14
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 251 — book_02/ch_14
+
+.. picture:: 0267.g1.svg
+   :alt: Calibrated vector diagram for 0267.g1
+   :caption: D'Ooge (1926, p. 251): Square-based pyramid alpha-layer representations. (Interactive Vector)
+
+for here as well every side of any pyramid must measure as many units as the count of polygons stacked together to build it. Once more, I set the whole pyramid 14, whose base is the square 9, upon the square 16, and 30 is completed—the third pyramid in actuality among those on a square base. By the very same ordering and procedure, from a pentagonal base, a hexagonal base, a heptagonal base, and advancing ever further, we shall construct pyramids by stacking upon each other the polygons proper to each class, beginning from unity as the least and proceeding indefinitely in each kind.
+
+**2.** From this too it grows plain that triangles are more elementary; for all pyramids without exception, whatever their several polygonal bases, are enclosed by triangles right up to the summit.
+
+**3.** So that we may not be unfamiliar with *truncated*, *bi-truncated*, and *tri-truncated* pyramids—terms we shall meet especially in theoretical writings—you must know that if a pyramid rising by accumulation from any base whatever (that is, having any polygon as its base, whether triangle, square, pentagon, or any subsequent polygon of the same kind) fails to taper to unity, it is called simply *truncated*, being robbed of the natural crowning summit common to all;

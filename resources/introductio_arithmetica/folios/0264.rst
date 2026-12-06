@@ -1,0 +1,23 @@
+:folio: 0264
+:page: 248
+:book: Book II
+:unit: book_02/ch_12
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 248 — book_02/ch_12, book_02/ch_13
+
+.. picture:: 0264.g1.svg
+   :alt: Calibrated vector diagram for 0264.g1
+   :caption: D'Ooge (1926, p. 248): Parallel rows of polygonal numbers (Triangles–Heptagons). (Interactive Vector)
+
+the same order, they will produce the hexagonals in due order, and again the same triangles with the latter will make the heptagonals in order, the octagonals after the heptagonals, and so on to infinity.
+
+**4.** To remind us, let us set forth rows of the polygonals, written in parallel lines, as follows: The first row, triangles, the next squares, after them pentagonals, then hexagonals, then heptagonals, then if one wishes the succeeding polygonals.
+
+----
+
+.. rubric:: Book II, Chapter 13
+
+**1.** From here it is already easy to perceive what a solid number is and how such a number advances with equal sides. For any number that, beyond the two dimensions observed in plane diagramming—length and breadth—has taken on a third dimension, which some call depth, others thickness, and still others height, is a solid number, extended in three directions and possessing length, depth, and breadth within itself.
+
+**2.** This solid form makes its earliest appearance in the figures called pyramids. These rise from broader bases and taper off to a sharp summit: first by triangulation from a triangular base, second by squaring from a square base, next from a pentagonal base, and thereafter in due order from hexagonal, heptagonal, octagonal bases, and so on without limit.

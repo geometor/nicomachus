@@ -1,0 +1,17 @@
+:folio: 0277
+:page: 261
+:book: Book II
+:unit: book_02/ch_19
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 261 — book_02/ch_19, book_02/ch_20
+
+For whatever ratio 4 has to 2, that same ratio 2 has to 1; as 9 is sesquialter to 6, so 6 is to 4; as 16 is to 12, so 12 is to 9; and thus onward as numbers and ratios progress regularly. For as the greatest term is to the middle, so will the middle be to the least—not in a single fixed ratio, but in a varied ratio advancing systematically. In every such triad, the product of the extremes equals the square of the mean; and adding the extremes once together with twice the mean will invariably yield a square. And most charming of all, by adding them together alternately—1 and 2, 2 and 4, 4 and 6, 6 and 9, 9 and 12, 12 and 16, 16 and 20, and always so—there arises in order the generation of the triangular numbers (3, 6, 10, 15, 21, 28, 36), signifying that the nature of these two is even more primal than the principle of all polygons.
+
+----
+
+.. rubric:: Book II, Chapter 20
+
+**1.** Furthermore, every square becomes a heteromecic when its own side is added to it—or, by Zeus, when its own side is subtracted from it. Thus the Other is conceived both in excess and in deficiency relative to the Same, seeing that it is produced by addition and subtraction, just as the two species of the unequal—the greater and the lesser—derive their generation from addition or subtraction applied to the equal.
+
+**2.** This too provides sufficient proof that both kinds share in sameness and otherness—in otherness indefinitely, and in sameness determinately: generically the monad and the dyad, and subordinately the odd sharing in sameness because it is akin to the monad, and the even in otherness because of the dyad.

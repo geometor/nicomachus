@@ -1,0 +1,21 @@
+:folio: 0262
+:page: 246
+:book: Book II
+:unit: book_02/ch_11
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 246 — book_02/ch_11, book_02/ch_12
+
+.. picture:: 0262.g1.svg
+   :alt: Calibrated vector diagram for 0262.g1
+   :caption: D'Ooge (1926, p. 246): Derivation of heptagonals and octagonal figure (Codex G). (Interactive Vector)
+
+**3.** The octagonals increase after the same fashion, with a difference of 6 in their root-numbers and corresponding variation in their total constitution.
+
+**4.** In order that, as you survey all cases, you may have a rule generally applicable, note that the root-numbers of any polygonal differ by 2 less than the number of the angles shown by the name of the polygonal—that is, by 1 in the triangle, 2 in the square, 3 in the pentagon, 4 in the hexagon, 5 in the heptagon, and so on, with similar increase.
+
+----
+
+.. rubric:: Book II, Chapter 12
+
+**1.** Concerning the nature of plane polygonals this is sufficient for a first *Introduction*. That, however, the doctrine of these numbers is to the highest degree in accord with their geometrical representation, and not out of harmony with it, would be evident, not only from the graphic representation in each case, but also from the following:

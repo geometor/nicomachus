@@ -1,20 +1,19 @@
 :order: 2
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 2: Eternal Being, Magnitude & Multitude (Summary)
 :title: Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude — Summary
 :canonical_id: Book I, Ch. 2
 :original_id: D'Ooge pp. 182–184 · Hoche pp. 3–5
 :folio: introductio_arithmetica:0198
+:folios: introductio_arithmetica:0198, introductio_arithmetica:0199, introductio_arithmetica:0200
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Plato's Timaeus distinction between eternal Being and continual Becoming, dividing quantity into discrete multitude (poson) and continuous magnitude (pēlikon).
 
 .. _nicomachus-summary-1-2:
 
-=========================================================================
 Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude — Summary
 =========================================================================
-
-.. folio:: introductio_arithmetica:0198
-   :page: p. 182
 
 Overview
 --------

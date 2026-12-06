@@ -1,21 +1,19 @@
 :order: 23
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 23: Multiple Superpartient & Unfolding from Equality (Summary)
 :title: Chapter 23: The Multiple Superpartient & Unfolding All Inequalities from Equality — Summary
 :canonical_id: Book I, Ch. 23
 :original_id: D'Ooge pp. 224–229 · Hoche pp. 63–72
 :folio: introductio_arithmetica:0240
-:hero: /_static/figures/equality-unfolding-tree.svg
+:folios: introductio_arithmetica:0240, introductio_arithmetica:0241, introductio_arithmetica:0242, introductio_arithmetica:0243, introductio_arithmetica:0244, introductio_arithmetica:0245
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Fifth species (Multiple Superpartient) and the three prostagma commands (a, a+b, a+2b+c) unfolding all five species of inequality from Equality (1, 1, 1).
 
 .. _nicomachus-summary-1-23:
 
-===========================================================================================
 Chapter 23: The Multiple Superpartient & Unfolding All Inequalities from Equality — Summary
 ===========================================================================================
-
-.. folio:: introductio_arithmetica:0240
-   :page: p. 224
 
 Overview
 --------

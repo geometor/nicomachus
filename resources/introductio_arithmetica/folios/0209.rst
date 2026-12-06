@@ -1,0 +1,15 @@
+:folio: 0209
+:page: 193
+:book: Book I
+:unit: book_01/ch_08
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 193 — book_01/ch_08
+
+naturally indivisible monad.
+
+**5.** Let :math:`64` serve as an example: its half is :math:`32`, of this the half is :math:`16`, of this the half is :math:`8`, of this :math:`4`, and of this :math:`2`; then last of all the monad is half of this, and being by nature indivisible it no longer admits a half.
+
+**6.** It follows as a property of this number that whatever part is taken in it has an even-times even name in its designation, and that same part is also even-times even in the multitude of its monads, neither of the two ever sharing with the other genus.
+
+**7.** And perhaps it is for this very reason that it has been named *even-times even*: because, being itself even, it always has its parts, and the parts of its parts down to the monad, even both in name and in value—or in other words, every part it possesses is even-times even in name, and the same part is also even-times even in value.

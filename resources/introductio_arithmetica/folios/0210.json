@@ -1,0 +1,29 @@
+{
+  "folio": "0210",
+  "edition": "introductio_arithmetica",
+  "page": "194",
+  "kind": "body",
+  "book": "Book I",
+  "section": "book_01/ch_08",
+  "unit": "book_01/ch_08",
+  "language": "en",
+  "title": "D'Ooge (1926) p. 194 — book_01/ch_08",
+  "scan_file": "0210.png",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0210.g1.png",
+      "svg_file": "0210.g1.svg",
+      "type": "diagram",
+      "caption": "D'Ooge (1926, p. 194): Factor correspondence arcs for even-times even numbers. (Interactive Vector)",
+      "bbox": [
+        1600,
+        6976,
+        1400,
+        644
+      ],
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

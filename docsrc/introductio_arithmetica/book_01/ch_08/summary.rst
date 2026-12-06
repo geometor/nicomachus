@@ -1,20 +1,19 @@
 :order: 8
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 8: Even-Times Even Numbers (Summary)
 :title: Chapter 8: The Even-Times Even Number — Summary
 :canonical_id: Book I, Ch. 8
 :original_id: D'Ooge pp. 192–196 · Hoche pp. 14–19
 :folio: introductio_arithmetica:0208
+:folios: introductio_arithmetica:0208, introductio_arithmetica:0209, introductio_arithmetica:0210, introductio_arithmetica:0211, introductio_arithmetica:0212
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The even-times even numbers (powers of two 2^k), their reciprocal factor-value pairing, partial-sum identity 2^k - 1, and extreme-mean product laws.
 
 .. _nicomachus-summary-1-8:
 
-===============================================
 Chapter 8: The Even-Times Even Number — Summary
 ===============================================
-
-.. folio:: introductio_arithmetica:0208
-   :page: p. 192
 
 Overview
 --------

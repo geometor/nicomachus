@@ -1,0 +1,12 @@
+:folio: 0195
+:page: [179]
+:section: part_ii_half_title
+:language: en
+:kind: frontmatter
+:title: Part II Half-Title (Translation of Nicomachus)
+
+.. rubric:: Part II — Half-Title
+
+| **PART II**
+|
+| TRANSLATION OF THE *INTRODUCTION TO ARITHMETIC* OF NICOMACHUS OF GERASA, THE PYTHAGOREAN

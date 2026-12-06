@@ -1,0 +1,8 @@
+:folio: 0197
+:page: 181
+:kind: body
+
+Folio 0197 (D'Ooge 1926, p. 181)
+================================
+
+English Book Codex witness for Nicomachus, *Introduction to Arithmetic* (book_01/ch_01), D'Ooge (1926) p. 181 (offset ``PDF = D'Ooge + 16``). Verified against 300 DPI scan ``0197.png``.

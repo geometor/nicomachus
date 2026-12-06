@@ -1,21 +1,19 @@
 :order: 13
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 13: Relatively Prime Numbers & Eratosthenes's Sieve (Summary)
 :title: Chapter 13: Relatively Prime Numbers & the Sieve of Eratosthenes — Summary
 :canonical_id: Book I, Ch. 13
 :original_id: D'Ooge pp. 203–206 · Hoche pp. 28–36
 :folio: introductio_arithmetica:0219
-:hero: /_static/figures/sieve-perfect-numbers.svg
+:folios: introductio_arithmetica:0219, introductio_arithmetica:0220, introductio_arithmetica:0221, introductio_arithmetica:0222
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Relatively prime odd numbers, Eratosthenes's Odd Sieve (Koskinon) separating primes from composites, and Euclid's mutual subtraction (antaphairesis) test.
 
 .. _nicomachus-summary-1-13:
 
-==========================================================================
 Chapter 13: Relatively Prime Numbers & the Sieve of Eratosthenes — Summary
 ==========================================================================
-
-.. folio:: introductio_arithmetica:0219
-   :page: p. 203
 
 Overview
 --------

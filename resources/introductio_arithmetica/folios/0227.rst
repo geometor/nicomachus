@@ -1,0 +1,15 @@
+:folio: 0227
+:page: 211
+:book: Book I
+:unit: book_01/ch_16
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 211 — book_01/ch_16
+
+2, and 4, is 7, and is found to be prime and incomposite, for it admits only the factor with denominator like itself, the seventh part. Therefore I multiply it by the quantity of the term last taken into the summation, and my result is :g:`28 <sieve-perfect-numbers:PERF28>`, equal to its own parts, and having its factors derived from the numbers already adduced, a half corresponding to 2; a fourth, to 7; a seventh, to 4; a fourteenth to offset the half; and a twenty-eighth, in accordance with its own nomenclature, which is 1 in all numbers.
+
+**6.** When these have been discovered, 6 among the units and 28 in the tens, you must do the same to fashion the next.
+
+**7.** Again add the next number, 8, and the sum is 15. Observing this, I find that we no longer have a prime and incomposite number, but in addition to the factor with denominator like the number itself, it has also a fifth and a third, with unlike denominators. Hence I do not multiply it by 8, but add the next number, 16, and 31 results. As this is a prime, incomposite number, of necessity it will be multiplied, in accordance with the general rule of the process, by the last number added, 16, and the result is 496, in the hundreds; and then comes 8,128 in the thousands, and so on, as far as it is convenient for one to follow.
+
+**8.** Now unity is potentially a perfect number, but not actually; for taking it from the series as the very first I observe what sort it is, according to the rule, and find it prime and incomposite; for it is so in very truth, not by participation like the rest, but it is the primary

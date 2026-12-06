@@ -1,0 +1,8 @@
+:folio: 0348
+:page: [cover]
+:kind: archive_boilerplate
+
+Folio 0348 (D'Ooge 1926, p. [cover])
+====================================
+
+Rear pastedown endpaper or back binding cover of the University of Michigan copy.

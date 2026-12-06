@@ -1,0 +1,21 @@
+:folio: 0206
+:page: 190
+:book: Book I
+:unit: book_01/ch_06
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 190 — book_01/ch_06, book_01/ch_07
+
+**3.** Now every harmonized thing is necessarily harmonized out of opposites, and indeed out of things that actually exist. For neither things that do not exist can be harmonized, nor things that exist yet are wholly alike to one another, nor things that differ yet lack any ratio toward one another. It remains, then, that the elements out of which a thing is harmonized must be existent, distinct, and possessed of a ratio to one another.
+
+**4.** Out of such elements, therefore, scientific number also consists. For its two primary species—having the substance of quantity, differing from one another, yet not alien in kind—are the **odd** and the **even**; and these are harmonized together alternately by a wondrous and divine nature, inseparably and in unified form, as we shall presently see.
+
+----
+
+.. rubric:: Book I, Chapter 7
+
+**1.** :term:`Number <arithmos>` is a bounded multitude, or an ordered assembly of :term:`monads <monas>`, or a flowing stream of quantity composed of monads. The first division of number is into the **even** and the **odd**.
+
+**2.** **Even** is that which admits division into two equal parts without a :term:`monad <monas>` falling between in the middle; **odd** is that which cannot be parted into two equal halves because of the aforementioned mediation of the monad.
+
+**3.** This definition, then, comes from popular opinion. According to the Pythagorean doctrine, however, an **even** number is that which admits at one and the same stroke a cut into the greatest and the smallest parts—greatest in size, smallest in multitude—

@@ -1,0 +1,19 @@
+:folio: 0198
+:page: 182
+:book: Book I
+:unit: book_01/ch_01
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 182 — book_01/ch_01, book_01/ch_02
+
+**3.** For bodily, material things are, to be sure, forever involved in continuous flow and change—in imitation of the nature and peculiar quality of that eternal matter and substance which has been from the beginning, and which was all changeable and variable throughout. The bodiless things, however, of which we conceive in connection with or together with matter, such as qualities, quantities, configurations, largeness, smallness, :term:`equality <isotes>`, relations, actualities, dispositions, places, times, all those things, in a word, whereby the qualities found in each body are comprehended—all these are of themselves immovable and unchangeable, but accidentally they share in and partake of the affections of the body to which they belong.
+
+**4.** Now it is with such things that ‘wisdom’ is particularly concerned, but accidentally also with things that share in them, that is, bodies.
+
+----
+
+.. rubric:: Book I, Chapter 2
+
+**1.** Those things, however, are immaterial, eternal, without end, and it is in their nature to persist ever the same and unchanging, abiding by their own essential being, and each one of them is called real in the proper sense. But what are involved in birth and destruction, growth and diminution, all kinds of change and participation, are seen to vary continually, and while they are called real things, by the same term as the former, so far as they partake of them, they are not actually real by their own nature; for they do not abide for even the shortest moment in the same condition, but are always passing over in all sorts of changes.
+
+**2.** To quote the words of Timaeus, in :person:`Plato <plato>` (:cite:`plato:timaeus:27d-36d`): “What is that which always is, and has no birth, and what is that which is always becoming but never is? The one is apprehended by the mental

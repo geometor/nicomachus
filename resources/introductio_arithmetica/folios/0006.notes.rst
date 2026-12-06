@@ -1,0 +1,8 @@
+:folio: 0006
+:page: [i]
+:kind: archive_boilerplate
+
+Folio 0006 (D'Ooge 1926, p. [i])
+================================
+
+Boxed series publication notice for the University of Michigan Studies, Graduate School.

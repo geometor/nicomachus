@@ -1,21 +1,19 @@
 :order: 16
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 16: Perfect Numbers (Summary)
 :title: Chapter 16: Perfect Numbers & Their Method of Generation — Summary
 :canonical_id: Book I, Ch. 16
 :original_id: D'Ooge pp. 209–212 · Hoche pp. 39–44
 :folio: introductio_arithmetica:0225
-:hero: /_static/figures/sieve-perfect-numbers.svg
+:folios: introductio_arithmetica:0225, introductio_arithmetica:0226, introductio_arithmetica:0227, introductio_arithmetica:0228
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Perfect numbers (6, 28, 496, 8128) balancing excess and defect, generated via the Euclid-Nicomachus rule whenever a cumulative power-of-two sum is prime.
 
 .. _nicomachus-summary-1-16:
 
-==================================================================
 Chapter 16: Perfect Numbers & Their Method of Generation — Summary
 ==================================================================
-
-.. folio:: introductio_arithmetica:0225
-   :page: p. 209
 
 Overview
 --------

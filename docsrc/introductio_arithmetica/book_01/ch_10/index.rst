@@ -5,25 +5,18 @@
 :canonical_id: Book I, Ch. 10
 :original_id: D'Ooge pp. 198–201 · Hoche pp. 21–25
 :folio: introductio_arithmetica:0214
+:folios: introductio_arithmetica:0214, introductio_arithmetica:0215, introductio_arithmetica:0216, introductio_arithmetica:0217
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The odd-times even numbers (2^m(2k+1) for m >= 2), mediating both extremes in a breadth-by-length multiplicative array uniting arithmetic and geometric laws.
 
 .. _nicomachus-en-1-10:
 
-=====================================
 Chapter 10: The Odd-Times Even Number
 =====================================
 
-.. folio:: introductio_arithmetica:0214
-   :page: p. 198
-
 **1.** The **odd-times even** is the number displaying the third species of the even, common to both of the aforementioned species as though it were itself a single mean between two extremes: for in one respect it resembles the even-times even, and in another the even-times odd; and wherein it is free of the one, therein it shares with the other, while wherein it holds something in common with the one, therein it differs from the other.
 
-**2.** This arises whenever an even number admits of being
-
-.. folio:: introductio_arithmetica:0215
-   :page: p. 199
-
-divided into two equal parts and has its own parts likewise divisible—and sometimes even the parts of its parts—yet cannot carry the resolution of its parts all the way down to the :term:`monad <monas>`; such are :math:`24`, :math:`28`, and :math:`40`. Each of these has its own half and invariably a half of its half; and sometimes one is found among them that admits bisection into its parts even further, yet none whatever will ever have its parts divisible into halves all the way down to the naturally indivisible monad.
+**2.** This arises whenever an even number admits of being divided into two equal parts and has its own parts likewise divisible—and sometimes even the parts of its parts—yet cannot carry the resolution of its parts all the way down to the :term:`monad <monas>`; such are :math:`24`, :math:`28`, and :math:`40`. Each of these has its own half and invariably a half of its half; and sometimes one is found among them that admits bisection into its parts even further, yet none whatever will ever have its parts divisible into halves all the way down to the naturally indivisible monad.
 
 **3.** By admitting more than a single cut, then, it resembles the even-times even and departs from the even-times odd; whereas by its cuts never terminating at the monad, it resembles the even-times odd and departs from the even-times even.
 
@@ -47,21 +40,11 @@ and onward; and again the even-times even numbers from :math:`4` onward in a sec
 
 and onward as far as you wish.
 
-**8.** Taking from either row (for it makes no difference which) the first number standing in it, multiply in order all the terms in the other row from the beginning and note down the products; then
-
-.. folio:: introductio_arithmetica:0216
-   :page: p. 200
-
-.. picture:: 0216.g1.png
-   :alt: Archival scan crop for 0216.g1
-   :caption: D'Ooge (1926, p. 200): Table of odd-times even numbers (Breadth × Length). (Archival Witness)
+**8.** Taking from either row (for it makes no difference which) the first number standing in it, multiply in order all the terms in the other row from the beginning and note down the products; then taking the second number of the same row, multiply those same terms from the top as far as you have them and record the results; then again with the third number multiply the same terms from the top—and as far as you advance, no others will be generated for you except the odd-times even numbers.
 
 .. picture:: 0216.g1.svg
    :alt: Calibrated vector diagram for 0216.g1
    :caption: D'Ooge (1926, p. 200): Table of odd-times even numbers (Breadth × Length). (Interactive Vector)
-
-
-taking the second number of the same row, multiply those same terms from the top as far as you have them and record the results; then again with the third number multiply the same terms from the top—and as far as you advance, no others will be generated for you except the odd-times even numbers.
 
 **9.** By way of example, let us take the first number of the row of odds and multiply by it all the terms of the other row in order:
 
@@ -142,12 +125,7 @@ and continuing in the same way as far as you please, the rule will hold true for
      - 1408
      - 2816
 
-**10.** When you have arranged the products of each multiplication in its own row, making the rows parallel to one another, there
-
-.. folio:: introductio_arithmetica:0217
-   :page: p. 201
-
-will wondrously appear along the breadth the peculiar property of the even-times odd—that the middle term is always half the sum of the extremes if there is one mean, or if there are two means, they are equal in sum to the extremes—while along the length appears the property of the even-times even—for the product of the extremes equals the square of the mean if there is a single mean, or the product of the two means if there are two. Thus the properties of both belong to this species alone, as being a natural blend of them.
+**10.** When you have arranged the products of each multiplication in its own row, making the rows parallel to one another, there will wondrously appear along the breadth the peculiar property of the even-times odd—that the middle term is always half the sum of the extremes if there is one mean, or if there are two means, they are equal in sum to the extremes—while along the length appears the property of the even-times even—for the product of the extremes equals the square of the mean if there is a single mean, or the product of the two means if there are two. Thus the properties of both belong to this species alone, as being a natural blend of them.
 
 .. toctree::
    :hidden:

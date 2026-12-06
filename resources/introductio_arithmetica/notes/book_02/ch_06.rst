@@ -1,0 +1,12 @@
+Archival Witnesses & Apparatus
+------------------------------
+
+* **English Witness**: D'Ooge (1926), pp. 236–239 (folios ``introductio_arithmetica:0252``–``0255``).
+* **Greek Witness**: Hoche (1866), pp. 82–86 (folios ``hoche_1866:0100``–``0104``).
+* **Boethius Parallel**: :person:`Boethius <boethius>`, *De Institutione Arithmetica* II.4 (:cite:`boethius:friedlein:1867`, pp. 86–90 Friedlein).
+
+Mathematical & Textual Notes
+----------------------------
+
+* **Alpha-Graphia (*Psēphophoria*)**: Nicomachus preserves the ancient Pythagorean practice of representing numbers by counters (*psēphoi*) arranged into geometric shapes; in Greek manuscripts these units are written with repeated alphas (`α`).
+* **Six Directions of Space**: The enumeration of the six rectilinear directions around any solid echoes Plato (*Timaeus* 43b) and Aristotle (*Physics* IV.1, 208b12; *De Caelo* II.2).

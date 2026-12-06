@@ -1,0 +1,23 @@
+:folio: 0284
+:page: 268
+:book: Book II
+:unit: book_02/ch_22
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 268 — book_02/ch_22, book_02/ch_23
+
+precedence of the means which are named for the other sciences, the geometric and harmonic; for it is plain that all the more will it take precedence over the :term:`subcontraries <hypenantia>`, over which the first three hold the leadership.
+
+**4.** As the first and original, therefore, since it is most deserving of the honor, let the arithmetic proportion have its discussion at our hands before the others.
+
+----
+
+.. rubric:: Book II, Chapter 23
+
+**1.** It is an arithmetic :term:`proportion <analogia>`, then, whenever three or more terms are set forth in succession, or are so conceived, and the same quantitative difference is found to exist between the successive numbers, but not the same ratio among the terms, one to another. For example, :math:`1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13`; for in this natural series of numbers, examined consecutively and without any omissions, every term whatsoever is discovered to be placed between two and to preserve the arithmetic proportion to them. For its differences as compared with those ranged on either side of it are equal; the same ratio, however, is not preserved among them.
+
+**2.** And we understand that in such a series there comes about both a continued and a disjunct proportion; for if the same middle term answers to those on either side as both antecedent and consequent, it would be a continued proportion, but if there is another mean along with it, a disjunct proportion comes about.
+
+**3.** Now if we separate out of this series any three consecutive terms whatsoever, after the form of the continued proportion, or four or more terms after the disjunct form, and consider them, the difference of them all would be :math:`1`, but their ratios would be different throughout. If, however, again we select three or more terms, not adjacent, but separated, separated nevertheless by a constant interval, if one term was omitted in setting down each term, the difference in every case will be :math:`2`; and once more with three terms it will be a continued proportion; with more, disjunct. If two terms are omitted, the difference will always be :math:`3` in all of them, continued or disjunct; if three, :math:`4`; if four, :math:`5`; and so on.
+
+**4.** Such a proportion, therefore, partakes in equal quantity in its

@@ -1,0 +1,17 @@
+:folio: 0282
+:page: 266
+:book: Book II
+:unit: book_02/ch_21
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 266 — book_02/ch_21, book_02/ch_22
+
+either side of it, to the greater as consequent and to the lesser as antecedent, such a proportion is called continued; for example, :math:`1, 2, 4` is a continued proportion as regards quality, for :math:`4 : 2` equals :math:`2 : 1`, and conversely :math:`1 : 2` equals :math:`2 : 4`. In quantity, :math:`1, 2, 3`, for example, is a continued proportion, for as :math:`3` exceeds :math:`2`, so :math:`2` exceeds :math:`1`, and conversely, as :math:`1` is less than :math:`2`, by so much :math:`2` is less than :math:`3`.
+
+**6.** If, however, one term answers to the lesser term, and becomes its antecedent and a greater term, and another, not the same, takes the place of consequent and lesser term with reference to the greater, such a mean and such a proportion is called no longer continued, but disjunct; for example, as regards quality, :math:`1, 2, 4, 8`, for :math:`2 : 1` equals :math:`8 : 4`, and conversely :math:`1 : 2` equals :math:`4 : 8`, and again :math:`1 : 4` equals :math:`2 : 8` or :math:`4 : 1` equals :math:`8 : 2`; and in quantity, :math:`1, 2, 3, 4`, for as :math:`1` is exceeded by :math:`2`, so :math:`3` is exceeded by :math:`4`, or as :math:`4` exceeds :math:`3`, so :math:`2` exceeds :math:`1`, and by interchange, as :math:`3` exceeds :math:`1`, so :math:`4` exceeds :math:`2`, or as :math:`1` is exceeded by :math:`3`, by so much :math:`2` is exceeded by :math:`4`.
+
+----
+
+.. rubric:: Book II, Chapter 22
+
+**1.** The first three :term:`proportions <analogia>`, then, which are acknowledged by all the ancients, :person:`Pythagoras <pythagoras>`, :person:`Plato <plato>`, and :person:`Aristotle <aristotle>`, are the arithmetic, geometric, and :term:`harmonic <harmonike>`; and there are three others :term:`subcontrary <hypenantia>` to

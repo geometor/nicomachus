@@ -1,0 +1,8 @@
+:folio: 0059
+:page: 41
+:kind: body
+
+Folio 0059 (Hoche 1866, p. 41)
+==============================
+
+Critical Greek text of Nicomachus, *Ἀριθμητικὴ Εἰσαγωγή* (book_01/ch_16), Hoche (1866) p. 41 (offset ``PDF = Hoche + 18``). Transcribed from the First1KGreek TEI-XML witness of Hoche 1866 with orthographic normalization and scan boundary verification against ``0059.png``.

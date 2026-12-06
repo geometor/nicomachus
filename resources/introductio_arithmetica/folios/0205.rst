@@ -1,0 +1,21 @@
+:folio: 0205
+:page: 189
+:book: Book I
+:unit: book_01/ch_05
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 189 — book_01/ch_05, book_01/ch_06
+
+to ‘richer’ and ‘man’ to ‘father,’ but also because the musical harmonies, diatessaron, diapente, and diapason, are named for numbers; similarly all of their harmonic ratios are arithmetical ones, for the diatessaron is the ratio of :math:`4 : 3`, the diapente that of :math:`3 : 2`, and the diapason the double ratio; and the most perfect, the di-diapason, is the quadruple ratio.
+
+**2.** More evidently still :g:`astronomy <quadrivium-tetrad:ASTRON>` attains through arithmetic the investigations that pertain to it, not alone because it is later than geometry in origin—for motion naturally comes after rest—nor because the motions of the stars have a perfectly melodious harmony, but also because risings, settings, progressions, retrogressions, increases, and all sorts of phases are governed by numerical cycles and quantities.
+
+**3.** So then we have rightly undertaken first the systematic treatment of this, as the science naturally prior, more honorable, and more venerable, and, as it were, mother and nurse of the rest; and here we will take our start for the sake of clearness.
+
+----
+
+.. rubric:: Book I, Chapter 6
+
+**1.** Everything in the cosmos that has been arranged by nature according to craftsmanship—both in its parts and as a whole—manifestly stands distinguished and adorned according to :term:`number <arithmos>` by Providence and by the Mind that crafted the universe. This exemplar was established like a preliminary sketch because number subsisted beforehand in the thought of the world-fashioning God: purely intelligible and altogether immaterial, yet truly eternal substance, so that in accordance with it, as an artistic pattern, all these things might be brought to completion—time, motion, heaven, the stars, and revolutions of every kind.
+
+**2.** It is necessary, therefore, that scientific number, already presiding over such things, be harmonized in itself—and not by another, but by itself.

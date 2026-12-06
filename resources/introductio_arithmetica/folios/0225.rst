@@ -1,0 +1,15 @@
+:folio: 0225
+:page: 209
+:book: Book I
+:unit: book_01/ch_16
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 209 — book_01/ch_16
+
+.. rubric:: Book I, Chapter 16
+
+**1.** While these two varieties are opposed after the manner of extremes, the so-called :term:`perfect number <teleios>` appears as a mean, which is discovered to be in the realm of :term:`equality <isotes>`, and neither makes its parts greater than itself, added together, nor shows itself greater than its parts, but is always equal to its own parts. For the equal is always conceived of as in the mid-ground between greater and less, and is, as it were, moderation between excess and deficiency, and that which is in tune, between pitches too high and too low.
+
+**2.** Now when a number, comparing with itself the sum and combination of all the factors whose presence it will admit, neither exceeds them in multitude nor is exceeded by them, then such a number is properly said to be perfect, as one which is equal to its own parts. Such numbers are :g:`6 <sieve-perfect-numbers:PERF6>` and :g:`28 <sieve-perfect-numbers:PERF28>`; for 6 has the factors half, third, and sixth, 3, 2, and 1, respectively, and these added together make 6 and are equal to the original number, and neither more nor less. Twenty-eight has the factors half, fourth, seventh, fourteenth, and twenty-eighth, which are 14, 7, 4, 2 and 1; these added together make 28, and so neither are the parts greater than the whole nor the whole greater than the parts, but their comparison is in equality, which is the peculiar quality of the perfect number.
+
+**3.** It comes about that even as fair and excellent things are few and easily enumerated, while ugly and evil ones are widespread, so also the superabundant and deficient numbers are found in great multitude and irregularly placed—for the method of their discovery is irregular—but the perfect numbers are easily enumerated and arranged with suitable order; for only one is found among the units, :g:`6 <sieve-perfect-numbers:PERF6>`, only one other among the tens, :g:`28 <sieve-perfect-numbers:PERF28>`, and a third in the rank of the hundreds, 496 alone, and a fourth within the limits of the thousands, that is, below ten thousand, 8,128. And it is their

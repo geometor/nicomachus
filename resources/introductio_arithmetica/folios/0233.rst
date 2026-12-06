@@ -1,0 +1,123 @@
+:folio: 0233
+:page: 217
+:book: Book I
+:unit: book_01/ch_19
+:language: en
+:kind: body
+:title: D'Ooge (1926) p. 217 — book_01/ch_19
+
+.. picture:: 0233.g1.svg
+   :alt: Calibrated vector diagram for 0233.g1
+   :caption: D'Ooge (1926, p. 217): 10×10 multiplication table (1–100). (Interactive Vector)
+
+**9.** demonstration, we must prepare in regular and parallel lines the multiples specified above, according to their varieties, first the double in one line, then in a second the triple, then the quadruple in a third, and so on as far as the tenfold multiples, so that we may detect their order and variety, their regulated progress, and which of them is naturally prior, and indeed other corollaries delightful in their exactness. Let the diagram be as follows:
+
+.. list-table::
+   :widths: 10 10 10 10 10 10 10 10 10 10
+
+   * - 1
+     - 2
+     - 3
+     - 4
+     - 5
+     - 6
+     - 7
+     - 8
+     - 9
+     - 10
+   * - 2
+     - 4
+     - 6
+     - 8
+     - 10
+     - 12
+     - 14
+     - 16
+     - 18
+     - 20
+   * - 3
+     - 6
+     - 9
+     - 12
+     - 15
+     - 18
+     - 21
+     - 24
+     - 27
+     - 30
+   * - 4
+     - 8
+     - 12
+     - 16
+     - 20
+     - 24
+     - 28
+     - 32
+     - 36
+     - 40
+   * - 5
+     - 10
+     - 15
+     - 20
+     - 25
+     - 30
+     - 35
+     - 40
+     - 45
+     - 50
+   * - 6
+     - 12
+     - 18
+     - 24
+     - 30
+     - 36
+     - 42
+     - 48
+     - 54
+     - 60
+   * - 7
+     - 14
+     - 21
+     - 28
+     - 35
+     - 42
+     - 49
+     - 56
+     - 63
+     - 70
+   * - 8
+     - 16
+     - 24
+     - 32
+     - 40
+     - 48
+     - 56
+     - 64
+     - 72
+     - 80
+   * - 9
+     - 18
+     - 27
+     - 36
+     - 45
+     - 54
+     - 63
+     - 72
+     - 81
+     - 90
+   * - 10
+     - 20
+     - 30
+     - 40
+     - 50
+     - 60
+     - 70
+     - 80
+     - 90
+     - 100
+
+**10.** Let there be set forth in the first row the natural series from unity, and then in order those species of the multiple which we were bidden to insert.
+
+**11.** Now then in comparison with the first rows beginning with unity, if we read both across and up and down in the form of the letter gamma, the next rows both ways, themselves in the form of a gamma, beginning with 4, are multiples according to the first form of the multiple, for they are doubles. The first differs by unity from the first, the second from the second by 2, the third from the third by 3, the next by 4, those following by 5, and you will find that this follows throughout.
+
+The third rows in both directions from 9, their common origin, will be the triples of the terms in that same first row according to the second form of the multiple; the cross-lines like the letter chi, ending in the

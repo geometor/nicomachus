@@ -1,21 +1,19 @@
 :order: 27
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 27: Inserting the Three Means (Summary)
 :title: Chapter 27: Insertion of the Three Classical Means Between Two Extremes — Summary
 :canonical_id: Book II, Ch. 27
-:original_id: D'Ooge pp. 279–281 · Hoche pp. 136–139
+:original_id: D'Ooge pp. 279–281 · Hoche pp. 136–140
 :folio: introductio_arithmetica:0295
-:hero: /_static/figures/three-classical-means-semicircle.svg
+:folios: introductio_arithmetica:0295, introductio_arithmetica:0296, introductio_arithmetica:0297
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Explicit construction rules for inserting the arithmetic, geometric, and harmonic means between any two even or odd extremes.
 
 .. _nicomachus-summary-2-27:
 
-=================================================================================
 Chapter 27: Insertion of the Three Classical Means Between Two Extremes — Summary
 =================================================================================
-
-.. folio:: introductio_arithmetica:0295
-   :page: p. 279
 
 Overview
 --------
