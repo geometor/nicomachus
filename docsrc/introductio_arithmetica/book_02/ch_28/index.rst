@@ -1,7 +1,7 @@
 :order: 28
 :layout: book
-:breadcrumb_title: Ch. 28: The Seven Additional Means
-:title: Chapter 28: The Seven Additional Means Completing the Ten Proportions
+:breadcrumb_title: Chapter XXVIII
+:title: Book II, Chapter XXVIII
 :canonical_id: Book II, Ch. 28
 :original_id: D'Ooge pp. 281–284 · Hoche pp. 140–144
 :folio: introductio_arithmetica:0297
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-28:
 
-Chapter 28: The Seven Additional Means Completing the Ten Proportions
-=====================================================================
+Chapter XXVIII
+==============
 
 **1.** So much, then, concerning the three proportions celebrated among the ancients, which I have deliberately set forth more clearly and more fully because we meet them frequently and in varied guises throughout our readings. Those that follow must be treated more concisely, since they are not commonly found in the ancient writers, yet are taken up for our own practice and to round out, as it were, the completeness of our reasoning.
 **2.** I shall present these in order according to their contrariety to the three archetypal means already expounded, since they are fashioned out of those very three and obtain a corresponding sequence.

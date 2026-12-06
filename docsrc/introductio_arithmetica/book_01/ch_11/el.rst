@@ -1,8 +1,8 @@
 :order: 11
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 11: Prime & Incomposite Numbers (Greek)
-:title: Chapter 11: Prime and Incomposite Numbers — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιαʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιαʹ
 :canonical_id: Book I, Ch. 11
 :original_id: Hoche pp. 25–27
 :folio: hoche_1866:0043
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-11:
 
-Chapter 11: Prime and Incomposite Numbers — Greek (Hoche 1866)
-==============================================================
+Κεφάλαιον ιαʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 11 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιαʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

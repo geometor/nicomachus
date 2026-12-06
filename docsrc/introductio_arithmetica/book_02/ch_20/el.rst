@@ -1,8 +1,8 @@
 :order: 20
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 20: Cubes from Odd Blocks (Greek)
-:title: Chapter 20: Generation of Cubes from Consecutive Odd Blocks — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κʹ
 :canonical_id: Book II, Ch. 20
 :original_id: Hoche pp. 117–119
 :folio: hoche_1866:0135
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-20:
 
-Chapter 20: Generation of Cubes from Consecutive Odd Blocks — Greek (Hoche 1866)
-================================================================================
+Κεφάλαιον κʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 20 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

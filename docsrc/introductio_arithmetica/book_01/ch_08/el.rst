@@ -1,8 +1,8 @@
 :order: 8
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 8: Even-Times Even Numbers (Greek)
-:title: Chapter 8: The Even-Times Even Number — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ηʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ηʹ
 :canonical_id: Book I, Ch. 8
 :original_id: Hoche pp. 14–19
 :folio: hoche_1866:0032
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-8:
 
-Chapter 8: The Even-Times Even Number — Greek (Hoche 1866)
-==========================================================
+Κεφάλαιον ηʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 8 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ηʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

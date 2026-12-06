@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
-:breadcrumb_title: Ch. 8: Even-Times Even Numbers
-:title: Chapter 8: The Even-Times Even Number
+:breadcrumb_title: Chapter VIII
+:title: Book I, Chapter VIII
 :canonical_id: Book I, Ch. 8
 :original_id: D'Ooge pp. 192–196 · Hoche pp. 14–19
 :folio: introductio_arithmetica:0208
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-1-8:
 
-Chapter 8: The Even-Times Even Number
-=====================================
+Chapter VIII
+============
 
 **1.** Every number is half of the sum of the two lying adjacent to it on either side, and likewise half of the sum of those standing one beyond on either side, and again of those beyond them, and so on as far as it is possible to go.
 

@@ -1,7 +1,7 @@
 :order: 13
 :layout: book
-:breadcrumb_title: Ch. 13: Relatively Prime Numbers & Eratosthenes's Sieve
-:title: Chapter 13: Relatively Prime Numbers & the Sieve of Eratosthenes
+:breadcrumb_title: Chapter XIII
+:title: Book I, Chapter XIII
 :canonical_id: Book I, Ch. 13
 :original_id: D'Ooge pp. 203–206 · Hoche pp. 28–36
 :folio: introductio_arithmetica:0219
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-13:
 
-Chapter 13: Relatively Prime Numbers & the Sieve of Eratosthenes
-================================================================
+Chapter XIII
+============
 
 .. picture:: /_static/figures/sieve-perfect-numbers.svg
    :alt: Nicomachus's Odd Sieve of Eratosthenes and Euclid-Nicomachus Perfect Numbers

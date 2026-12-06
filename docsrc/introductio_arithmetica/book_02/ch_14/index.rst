@@ -1,7 +1,7 @@
 :order: 14
 :layout: book
-:breadcrumb_title: Ch. 14: Truncated Pyramids
-:title: Chapter 14: Truncated, Bi-Truncated & Tri-Truncated Pyramids
+:breadcrumb_title: Chapter XIV
+:title: Book II, Chapter XIV
 :canonical_id: Book II, Ch. 14
 :original_id: D'Ooge pp. 250–252 · Hoche pp. 102–104
 :folio: introductio_arithmetica:0266
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-2-14:
 
-Chapter 14: Truncated, Bi-Truncated & Tri-Truncated Pyramids
-============================================================
+Chapter XIV
+===========
 
 **1.** Next come the pyramids that rise in uniform figure from a square base toward one and the same summit. These are shaped in the exact same manner as the triangular pyramids already described. Setting out the regular squares from unity in a row—1, 4, 9, 16, 25, 36, 49, 64, 81, 100, and those following—I stack them in heaps one atop another in depth: placing 1 on top of 4, I obtain 5, the first pyramid in actuality from a square base, since here too unity is first in potentiality. Again, I set this very pyramid of five units, just as it stands, entire upon the square 9, and there is formed for me the pyramid 14 on a square base, having 3 as its side on every edge, whereas the preceding one, 5, had side 2, and the primal one in potentiality had side 1;
 

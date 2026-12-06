@@ -1,19 +1,21 @@
 :order: 3
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 3: The Four Mathematical Sciences (Summary)
-:title: Chapter 3: The Four Sister Sciences (Mathemata / Quadrivium) — Summary
+:breadcrumb_title: Chapter III (Summary)
+:title: Book I, Chapter III — Summary
 :canonical_id: Book I, Ch. 3
 :original_id: D'Ooge pp. 184–187 · Hoche pp. 5–9
 :folio: introductio_arithmetica:0200
 :folios: introductio_arithmetica:0200, introductio_arithmetica:0201, introductio_arithmetica:0202, introductio_arithmetica:0203
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
-:excerpt: Ontological bifurcation of quantity into the four sister sciences (Arithmetic, Music, Geometry, Astronomy), attested by Androcydes, Archytas, and Plato.
+:excerpt: The Four Sister Sciences (Mathemata / Quadrivium): ontological bifurcation of quantity into Arithmetic, Music, Geometry, and Astronomy, attested by Androcydes, Archytas, and Plato.
 
 .. _nicomachus-summary-1-3:
 
-Chapter 3: The Four Sister Sciences (Mathemata / Quadrivium) — Summary
-======================================================================
+Book I, Chapter III — Summary
+=============================
+
+.. rubric:: The Four Sister Sciences (Mathemata / Quadrivium)
 
 Overview
 --------

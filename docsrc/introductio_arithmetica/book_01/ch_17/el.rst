@@ -1,8 +1,8 @@
 :order: 17
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 17: Relative Quantity & Equality (Greek)
-:title: Chapter 17: Relative Quantity, Equality & the Five Species of Inequality — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιζʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιζʹ
 :canonical_id: Book I, Ch. 17
 :original_id: Hoche pp. 44–46
 :folio: hoche_1866:0062
@@ -14,10 +14,10 @@
 .. _sec_02_inequality_equality_tree-el:
 .. _nicomachus-el-1-17:
 
-Chapter 17: Relative Quantity, Equality & the Five Species of Inequality — Greek (Hoche 1866)
-=============================================================================================
+Κεφάλαιον ιζʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 17 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιζʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

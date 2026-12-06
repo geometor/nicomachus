@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 5: Arithmetic Prior to Music & Astronomy (Summary)
-:title: Chapter 5: Arithmetic Prior to Music & Astronomy — Summary
+:breadcrumb_title: Chapter V (Summary)
+:title: Book I, Chapter V — Summary
 :canonical_id: Book I, Ch. 5
 :original_id: D'Ooge pp. 188–189 · Hoche pp. 10–11
 :folio: introductio_arithmetica:0204
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-5:
 
-Chapter 5: Arithmetic Prior to Music & Astronomy — Summary
-==========================================================
+Book I, Chapter V — Summary
+===========================
+
+.. rubric:: Arithmetic Prior to Music & Astronomy
 
 Overview
 --------

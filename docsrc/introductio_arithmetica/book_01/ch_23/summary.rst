@@ -1,8 +1,8 @@
 :order: 23
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 23: Multiple Superpartient & Unfolding from Equality (Summary)
-:title: Chapter 23: The Multiple Superpartient & Unfolding All Inequalities from Equality — Summary
+:breadcrumb_title: Chapter XXIII (Summary)
+:title: Book I, Chapter XXIII — Summary
 :canonical_id: Book I, Ch. 23
 :original_id: D'Ooge pp. 224–229 · Hoche pp. 63–72
 :folio: introductio_arithmetica:0240
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-23:
 
-Chapter 23: The Multiple Superpartient & Unfolding All Inequalities from Equality — Summary
-===========================================================================================
+Book I, Chapter XXIII — Summary
+===============================
+
+.. rubric:: The Multiple Superpartient & Unfolding All Inequalities from Equality
 
 Overview
 --------

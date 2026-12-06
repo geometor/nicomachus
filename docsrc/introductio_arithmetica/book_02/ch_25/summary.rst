@@ -1,8 +1,8 @@
 :order: 25
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 25: The Harmonic Proportion (Summary)
-:title: Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law — Summary
+:breadcrumb_title: Chapter XXV (Summary)
+:title: Book II, Chapter XXV — Summary
 :canonical_id: Book II, Ch. 25
 :original_id: D'Ooge pp. 274–276 · Hoche pp. 131–133
 :folio: introductio_arithmetica:0290
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-25:
 
-Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law — Summary
-=================================================================================
+Book II, Chapter XXV — Summary
+==============================
+
+.. rubric:: The Harmonic Proportion (Subcontrary) & Extreme-Product Law
 
 Overview
 --------

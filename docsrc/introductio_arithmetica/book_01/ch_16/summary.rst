@@ -1,8 +1,8 @@
 :order: 16
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 16: Perfect Numbers (Summary)
-:title: Chapter 16: Perfect Numbers & Their Method of Generation — Summary
+:breadcrumb_title: Chapter XVI (Summary)
+:title: Book I, Chapter XVI — Summary
 :canonical_id: Book I, Ch. 16
 :original_id: D'Ooge pp. 209–212 · Hoche pp. 39–44
 :folio: introductio_arithmetica:0225
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-16:
 
-Chapter 16: Perfect Numbers & Their Method of Generation — Summary
-==================================================================
+Book I, Chapter XVI — Summary
+=============================
+
+.. rubric:: Perfect Numbers & Their Method of Generation
 
 Overview
 --------

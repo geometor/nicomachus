@@ -12,7 +12,9 @@ from pathlib import Path
 from geometor.nicomachus.assemble import (
     BOOK_DOCSRC,
     EDITION_SLUG,
+    GREEK_NUMERALS,
     HOCHE_EDITION_SLUG,
+    ROMAN_NUMERALS,
     _clean_folio_lines,
     _slice_folio_lines,
     assemble_all,
@@ -222,3 +224,61 @@ def test_cold_rebuild_byte_for_byte_parity(tmp_path: Path) -> None:
     )
     for rel_path, exp_bytes in expected.items():
         assert actual[rel_path] == exp_bytes, f"Byte mismatch on cold rebuild: {rel_path}"
+
+
+def test_authorial_title_parity_and_zero_table_provenance_colophon() -> None:
+    """Verify strict Hoche/D'Ooge authorial title parity and compact provenance colophon across all 52 chapters."""
+    d_smap = json.loads((DOOGE_DIR / "structure_map.json").read_text(encoding="utf-8"))
+    h_smap = json.loads((HOCHE_DIR / "structure_map.json").read_text(encoding="utf-8"))
+    h_by_slug = {str(u["slug"]): u for u in h_smap["units"]}
+
+    # Book containers use clean D'Ooge titles
+    assert "\nBook I\n======\n" in (DOC_BOOK / "book_01/index.rst").read_text(encoding="utf-8")
+    assert "\nBook II\n=======\n" in (DOC_BOOK / "book_02/index.rst").read_text(encoding="utf-8")
+
+    for u in d_smap["units"]:
+        slug = str(u["slug"])
+        bnum = int(u["book_num"])
+        cnum = int(u["chapter"])
+        b_rom = "I" if bnum == 1 else "II"
+        b_el = "Αʹ" if bnum == 1 else "Βʹ"
+        c_rom = ROMAN_NUMERALS[cnum]
+        c_el = GREEK_NUMERALS[cnum]
+        topic = str(u["topic"]).strip()
+        assert topic, f"Missing preserved editorial topic for {slug}"
+
+        # Hoche structure_map carries authoritative Greek chapter headings
+        hu = h_by_slug[slug]
+        assert hu["greek_numeral"] == c_el
+        assert hu["heading_el"] == f"Κεφάλαιον {c_el}"
+        assert hu["title_el"] == f"Βιβλίον {b_el}, Κεφάλαιον {c_el}"
+        assert hu["breadcrumb_title_el"] == f"Κεφάλαιον {c_el}"
+
+        unit_dir = DOC_BOOK / slug
+        en_txt = (unit_dir / "index.rst").read_text(encoding="utf-8")
+        el_txt = (unit_dir / "el.rst").read_text(encoding="utf-8")
+        sum_txt = (unit_dir / "summary.rst").read_text(encoding="utf-8")
+        not_txt = (unit_dir / "notes.rst").read_text(encoding="utf-8")
+
+        # English track matches D'Ooge 1926 (Chapter I..XXIII / XXIX)
+        assert f":breadcrumb_title: Chapter {c_rom}\n" in en_txt
+        assert f":title: Book {b_rom}, Chapter {c_rom}\n" in en_txt
+        assert f"\nChapter {c_rom}\n{'=' * len(f'Chapter {c_rom}')}\n" in en_txt
+        assert ":excerpt: " in en_txt
+
+        # Greek track matches Hoche 1866 (Κεφάλαιον αʹ..κγʹ / κθʹ) with zero English leakage
+        assert f":breadcrumb_title: Κεφάλαιον {c_el}\n" in el_txt
+        assert f":title: Βιβλίον {b_el}, Κεφάλαιον {c_el}\n" in el_txt
+        assert f"\nΚεφάλαιον {c_el}\n{'=' * len(f'Κεφάλαιον {c_el}')}\n" in el_txt
+        assert "— Greek" not in el_txt
+        assert "(Greek)" not in el_txt
+        assert "Book " not in el_txt.split(".. rst-class:: greek-source", 1)[0].split("\n\n", 1)[1]
+
+        # Summary & Notes preserve the descriptive topic rubric; Notes uses compact provenance colophon
+        assert f"\nBook {b_rom}, Chapter {c_rom} — Summary\n" in sum_txt
+        assert f".. rubric:: {topic}\n" in sum_txt
+        assert f"\nBook {b_rom}, Chapter {c_rom} — Notes\n" in not_txt
+        assert f".. rubric:: {topic}\n" in not_txt
+        assert ".. container:: provenance-colophon\n" in not_txt
+        assert "Archival Folio Provenance" not in not_txt
+        assert ".. list-table::" not in not_txt.split(".. container:: provenance-colophon", 1)[1]

@@ -1,8 +1,8 @@
 :order: 12
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 12: Secondary & Composite Numbers (Greek)
-:title: Chapter 12: Secondary and Composite Numbers — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιβʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιβʹ
 :canonical_id: Book I, Ch. 12
 :original_id: Hoche pp. 27–28
 :folio: hoche_1866:0045
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-12:
 
-Chapter 12: Secondary and Composite Numbers — Greek (Hoche 1866)
-================================================================
+Κεφάλαιον ιβʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 12 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιβʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

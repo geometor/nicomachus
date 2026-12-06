@@ -1,8 +1,8 @@
 :order: 17
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 17: Heteromecic, Circular & Spherical Numbers (Summary)
-:title: Chapter 17: Heteromecic, Promecic, Circular & Spherical Numbers — Summary
+:breadcrumb_title: Chapter XVII (Summary)
+:title: Book II, Chapter XVII — Summary
 :canonical_id: Book II, Ch. 17
 :original_id: D'Ooge pp. 255–257 · Hoche pp. 108–112
 :folio: introductio_arithmetica:0271
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-17:
 
-Chapter 17: Heteromecic, Promecic, Circular & Spherical Numbers — Summary
-=========================================================================
+Book II, Chapter XVII — Summary
+===============================
+
+.. rubric:: Heteromecic, Promecic, Circular & Spherical Numbers
 
 Overview
 --------

@@ -1,7 +1,7 @@
 :layout: book
 :order: 1
 :breadcrumb_title: Book I
-:title: Book I: Philosophy of Number, Prime & Figurate Numbers, Multiple & Superparticular Ratios
+:title: Book I
 :tracks: English: index | Summary: summary
 :folios: introductio_arithmetica:0197
 :folio: introductio_arithmetica:0197
@@ -13,8 +13,8 @@
 .. _book-1:
 .. _introductio-book-1:
 
-Book I: Philosophy of Number, Prime & Figurate Numbers, Multiple & Superparticular Ratios
-=========================================================================================
+Book I
+======
 
 .. rubric:: *Ἀριθμητικὴ Εἰσαγωγή αʹ* — Nicomachus of Gerasa (ed. R. Hoche 1866 & M. L. D'Ooge 1926)
 

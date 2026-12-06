@@ -1,8 +1,8 @@
 :order: 24
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 24: The Geometric Proportion (Summary)
-:title: Chapter 24: The Geometric Proportion, Platonic Solid Bonding & Square Differences — Summary
+:breadcrumb_title: Chapter XXIV (Summary)
+:title: Book II, Chapter XXIV — Summary
 :canonical_id: Book II, Ch. 24
 :original_id: D'Ooge pp. 270–274 · Hoche pp. 126–131
 :folio: introductio_arithmetica:0286
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-24:
 
-Chapter 24: The Geometric Proportion, Platonic Solid Bonding & Square Differences — Summary
-===========================================================================================
+Book II, Chapter XXIV — Summary
+===============================
+
+.. rubric:: The Geometric Proportion, Platonic Solid Bonding & Square Differences
 
 Overview
 --------

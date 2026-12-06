@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 2: Eternal Being, Magnitude & Multitude (Summary)
-:title: Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude — Summary
+:breadcrumb_title: Chapter II (Summary)
+:title: Book I, Chapter II — Summary
 :canonical_id: Book I, Ch. 2
 :original_id: D'Ooge pp. 182–184 · Hoche pp. 3–5
 :folio: introductio_arithmetica:0198
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-2:
 
-Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude — Summary
-=========================================================================
+Book I, Chapter II — Summary
+============================
+
+.. rubric:: Eternal Being vs. Bodily Flux; Magnitude & Multitude
 
 Overview
 --------

@@ -1,7 +1,7 @@
 :order: 6
 :layout: book
-:breadcrumb_title: Ch. 6: Number as Cosmic Exemplar
-:title: Chapter 6: Number as Cosmic Exemplar in the Mind of the Creator
+:breadcrumb_title: Chapter VI
+:title: Book I, Chapter VI
 :canonical_id: Book I, Ch. 6
 :original_id: D'Ooge pp. 189–190 · Hoche pp. 12–13
 :folio: introductio_arithmetica:0205
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-1-6:
 
-Chapter 6: Number as Cosmic Exemplar in the Mind of the Creator
-===============================================================
+Chapter VI
+==========
 
 **1.** Everything in the cosmos that has been arranged by nature according to craftsmanship—both in its parts and as a whole—manifestly stands distinguished and adorned according to :term:`number <arithmos>` by Providence and by the Mind that crafted the universe. This exemplar was established like a preliminary sketch because number subsisted beforehand in the thought of the world-fashioning God: purely intelligible and altogether immaterial, yet truly eternal substance, so that in accordance with it, as an artistic pattern, all these things might be brought to completion—time, motion, heaven, the stars, and revolutions of every kind.
 

@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 3: Multiples Generating Superparticulars (Greek)
-:title: Chapter 3: Multiples Generating Corresponding Superparticular Ratios — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον γʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον γʹ
 :canonical_id: Book II, Ch. 3
 :original_id: Hoche pp. 76–77
 :folio: hoche_1866:0094
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-3:
 
-Chapter 3: Multiples Generating Corresponding Superparticular Ratios — Greek (Hoche 1866)
-=========================================================================================
+Κεφάλαιον γʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 3 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον γʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

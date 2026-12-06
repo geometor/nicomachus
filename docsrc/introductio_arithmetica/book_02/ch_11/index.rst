@@ -1,7 +1,7 @@
 :order: 11
 :layout: book
-:breadcrumb_title: Ch. 11: Hexagonal & Higher Polygons
-:title: Chapter 11: Hexagonal, Heptagonal, and Higher Polygonal Numbers
+:breadcrumb_title: Chapter XI
+:title: Book II, Chapter XI
 :canonical_id: Book II, Ch. 11
 :original_id: D'Ooge pp. 245–246 · Hoche pp. 94–95
 :folio: introductio_arithmetica:0261
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-11:
 
-Chapter 11: Hexagonal, Heptagonal, and Higher Polygonal Numbers
-===============================================================
+Chapter XI
+==========
 
 .. picture:: 0261.g1.svg
    :alt: Calibrated vector diagram for 0261.g1

@@ -1,7 +1,7 @@
 :layout: book
 :order: 2
 :breadcrumb_title: Book II
-:title: Book II: Reverse Reduction, Polygonal Solids, Proportions & the Ten Musical Means
+:title: Book II
 :tracks: English: index | Summary: summary
 :folios: introductio_arithmetica:0246
 :folio: introductio_arithmetica:0246
@@ -13,8 +13,8 @@
 .. _book-2:
 .. _introductio-book-2:
 
-Book II: Reverse Reduction, Polygonal Solids, Proportions & the Ten Musical Means
-=================================================================================
+Book II
+=======
 
 .. rubric:: *Ἀριθμητικὴ Εἰσαγωγή βʹ* — Nicomachus of Gerasa (ed. R. Hoche 1866 & M. L. D'Ooge 1926)
 

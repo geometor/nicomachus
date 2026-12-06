@@ -1,8 +1,8 @@
 :order: 26
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 26: Musical Consonances & Cube Harmony (Greek)
-:title: Chapter 26: Musical Consonances & Philolaus's Cube as Geometric Harmony — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κϛʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κϛʹ
 :canonical_id: Book II, Ch. 26
 :original_id: Hoche pp. 134–136
 :folio: hoche_1866:0152
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-26:
 
-Chapter 26: Musical Consonances & Philolaus's Cube as Geometric Harmony — Greek (Hoche 1866)
-============================================================================================
+Κεφάλαιον κϛʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 26 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κϛʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

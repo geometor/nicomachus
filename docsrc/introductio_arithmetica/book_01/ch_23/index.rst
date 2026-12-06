@@ -1,7 +1,7 @@
 :order: 23
 :layout: book
-:breadcrumb_title: Ch. 23: Multiple Superpartient & Unfolding from Equality
-:title: Chapter 23: The Multiple Superpartient & Unfolding All Inequalities from Equality
+:breadcrumb_title: Chapter XXIII
+:title: Book I, Chapter XXIII
 :canonical_id: Book I, Ch. 23
 :original_id: D'Ooge pp. 224–229 · Hoche pp. 63–72
 :folio: introductio_arithmetica:0240
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-23:
 
-Chapter 23: The Multiple Superpartient & Unfolding All Inequalities from Equality
-=================================================================================
+Chapter XXIII
+=============
 
 .. picture:: /_static/figures/equality-unfolding-tree.svg
    :alt: The Three Prostagma Commands Unfolding All Ratios from Equality

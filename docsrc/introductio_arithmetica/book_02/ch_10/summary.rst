@@ -1,8 +1,8 @@
 :order: 10
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 10: Pentagonal Numbers (Summary)
-:title: Chapter 10: Pentagonal Numbers and Gnomons Differing by Three — Summary
+:breadcrumb_title: Chapter X (Summary)
+:title: Book II, Chapter X — Summary
 :canonical_id: Book II, Ch. 10
 :original_id: D'Ooge pp. 243–244 · Hoche pp. 92–93
 :folio: introductio_arithmetica:0259
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-10:
 
-Chapter 10: Pentagonal Numbers and Gnomons Differing by Three — Summary
-=======================================================================
+Book II, Chapter X — Summary
+============================
+
+.. rubric:: Pentagonal Numbers and Gnomons Differing by Three
 
 Overview
 --------

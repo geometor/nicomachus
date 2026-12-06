@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 1: Element as Minimum & Equality (Greek)
-:title: Chapter 1: Element as Minimum & Equality as Principle of Relative Number — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον αʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον αʹ
 :canonical_id: Book II, Ch. 1
 :original_id: Hoche pp. 73–74
 :folio: hoche_1866:0091
@@ -15,14 +15,14 @@
 .. _sec_01_figurate_gnomons_cubes-el:
 .. _nicomachus-el-2-1:
 
-Chapter 1: Element as Minimum & Equality as Principle of Relative Number — Greek (Hoche 1866)
-=============================================================================================
+Κεφάλαιον αʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 1 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον αʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 
-.. rubric:: ΝΙΚΟΜΑΧΟΥ ΓΕΡΑΣΗΝΟΥ ΠΥΘΑΓΟΡΙΚΟΥ ΑΡΙΘΜΗΤΙΚΗΣ ΕΙΣΑΓΩΓΗΣ ΤΩΝ ΕΙΣ ΔΥΟ ΤΟ ΔΕΥΤΓΡΟΝ.
+.. rubric:: ΝΙΚΟΜΑΧΟΥ ΓΕΡΑΣΗΝΟΥ ΠΥΘΑΓΟΡΙΚΟΥ ΑΡΙΘΜΗΤΙΚΗΣ ΕΙΣΑΓΩΓΗΣ ΤΩΝ ΕΙΣ ΔΥΟ ΤΟ ΔΕΥΤΕΡΟΝ.
 
 ----
 

@@ -1,8 +1,8 @@
 :order: 18
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 18: The Multiple (Greek)
-:title: Chapter 18: First Species of Inequality: The Multiple — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιηʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιηʹ
 :canonical_id: Book I, Ch. 18
 :original_id: Hoche pp. 46–48
 :folio: hoche_1866:0064
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-18:
 
-Chapter 18: First Species of Inequality: The Multiple — Greek (Hoche 1866)
-==========================================================================
+Κεφάλαιον ιηʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 18 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιηʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

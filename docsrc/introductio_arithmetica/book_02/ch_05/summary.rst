@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 5: Composition of Multiples & Superparticulars (Summary)
-:title: Chapter 5: Composition and Resolution of Multiples from Superparticulars — Summary
+:breadcrumb_title: Chapter V (Summary)
+:title: Book II, Chapter V — Summary
 :canonical_id: Book II, Ch. 5
 :original_id: D'Ooge pp. 234–236 · Hoche pp. 80–82
 :folio: introductio_arithmetica:0250
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-5:
 
-Chapter 5: Composition and Resolution of Multiples from Superparticulars — Summary
-==================================================================================
+Book II, Chapter V — Summary
+============================
+
+.. rubric:: Composition and Resolution of Multiples from Superparticulars
 
 Overview
 --------

@@ -1,8 +1,8 @@
 :order: 20
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 20: The Superpartient (Greek)
-:title: Chapter 20: Third Species of Inequality: The Superpartient — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον κʹ
 :canonical_id: Book I, Ch. 20
 :original_id: Hoche pp. 55–56
 :folio: hoche_1866:0073
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-20:
 
-Chapter 20: Third Species of Inequality: The Superpartient — Greek (Hoche 1866)
-===============================================================================
+Κεφάλαιον κʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 20 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον κʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

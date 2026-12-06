@@ -1,8 +1,8 @@
 :order: 14
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 14: Superabundant Numbers (Greek)
-:title: Chapter 14: Superabundant Numbers — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιδʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιδʹ
 :canonical_id: Book I, Ch. 14
 :original_id: Hoche pp. 36–38
 :folio: hoche_1866:0054
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-14:
 
-Chapter 14: Superabundant Numbers — Greek (Hoche 1866)
-======================================================
+Κεφάλαιον ιδʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 14 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιδʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

@@ -1,8 +1,8 @@
 :order: 20
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 20: Cubes from Odd Blocks (Summary)
-:title: Chapter 20: Generation of Cubes from Consecutive Odd Blocks — Summary
+:breadcrumb_title: Chapter XX (Summary)
+:title: Book II, Chapter XX — Summary
 :canonical_id: Book II, Ch. 20
 :original_id: D'Ooge pp. 261–263 · Hoche pp. 117–119
 :folio: introductio_arithmetica:0277
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-20:
 
-Chapter 20: Generation of Cubes from Consecutive Odd Blocks — Summary
-=====================================================================
+Book II, Chapter XX — Summary
+=============================
+
+.. rubric:: Generation of Cubes from Consecutive Odd Blocks
 
 Overview
 --------

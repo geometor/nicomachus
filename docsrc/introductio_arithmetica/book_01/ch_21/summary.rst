@@ -1,8 +1,8 @@
 :order: 21
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 21: Generation of Superpartients (Summary)
-:title: Chapter 21: Generation of Superpartients & Overview of Compound Species — Summary
+:breadcrumb_title: Chapter XXI (Summary)
+:title: Book I, Chapter XXI — Summary
 :canonical_id: Book I, Ch. 21
 :original_id: D'Ooge pp. 221–222 · Hoche pp. 56–59
 :folio: introductio_arithmetica:0237
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-21:
 
-Chapter 21: Generation of Superpartients & Overview of Compound Species — Summary
-=================================================================================
+Book I, Chapter XXI — Summary
+=============================
+
+.. rubric:: Generation of Superpartients & Overview of Compound Species
 
 Overview
 --------

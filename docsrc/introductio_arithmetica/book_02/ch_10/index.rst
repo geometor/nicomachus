@@ -1,7 +1,7 @@
 :order: 10
 :layout: book
-:breadcrumb_title: Ch. 10: Pentagonal Numbers
-:title: Chapter 10: Pentagonal Numbers and Gnomons Differing by Three
+:breadcrumb_title: Chapter X
+:title: Book II, Chapter X
 :canonical_id: Book II, Ch. 10
 :original_id: D'Ooge pp. 243–244 · Hoche pp. 92–93
 :folio: introductio_arithmetica:0259
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-10:
 
-Chapter 10: Pentagonal Numbers and Gnomons Differing by Three
-=============================================================
+Chapter X
+=========
 
 .. picture:: /_static/figures/polygonal-alpha-gnomons.svg
    :alt: Polygonal Numbers Built by Alpha-Pebble Gnomons and Decomposed into Triangles

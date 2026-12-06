@@ -1,7 +1,7 @@
 :order: 22
 :layout: book
-:breadcrumb_title: Ch. 22: The Multiple Superparticular Species
-:title: Chapter 22: The Multiple Superparticular Species
+:breadcrumb_title: Chapter XXII
+:title: Book I, Chapter XXII
 :canonical_id: Book I, Ch. 22
 :original_id: D'Ooge pp. 222–224 · Hoche pp. 59–63
 :folio: introductio_arithmetica:0238
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-22:
 
-Chapter 22: The Multiple Superparticular Species
-================================================
+Chapter XXII
+============
 
 **1.** The :g:`multiple superparticular <five-species-ratios:SP4>` is a relation in which the greater of the terms compared holds the lesser within itself more than once, and in addition some single part of it, whatever that part may be.
 As a compound, this species varies in two respects according to the proper character of each of the combined names. Because the multiple superparticular is compounded generally out of the multiple and the superparticular, in its specific subdivisions it will display variety and alternation—separately in the first part of the name, and specifically in the second: in the first, from the multiple, double, triple, quadruple, quintuple, and so on; in the second, from the superparticular generally, its orderly specific forms—sesquialter, sesquitertian, sesquiquartan, sesquiquintan, and so on—so that their compounding advances in such an order as this:

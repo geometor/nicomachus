@@ -1,8 +1,8 @@
 :order: 26
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 26: Musical Consonances & Cube Harmony (Summary)
-:title: Chapter 26: Musical Consonances & Philolaus's Cube as Geometric Harmony — Summary
+:breadcrumb_title: Chapter XXVI (Summary)
+:title: Book II, Chapter XXVI — Summary
 :canonical_id: Book II, Ch. 26
 :original_id: D'Ooge pp. 276–279 · Hoche pp. 134–136
 :folio: introductio_arithmetica:0292
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-26:
 
-Chapter 26: Musical Consonances & Philolaus's Cube as Geometric Harmony — Summary
-=================================================================================
+Book II, Chapter XXVI — Summary
+===============================
+
+.. rubric:: Musical Consonances & Philolaus's Cube as Geometric Harmony
 
 Overview
 --------

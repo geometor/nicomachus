@@ -1,8 +1,8 @@
 :order: 12
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 12: Secondary & Composite Numbers (Summary)
-:title: Chapter 12: Secondary and Composite Numbers — Summary
+:breadcrumb_title: Chapter XII (Summary)
+:title: Book I, Chapter XII — Summary
 :canonical_id: Book I, Ch. 12
 :original_id: D'Ooge pp. 202–203 · Hoche pp. 27–28
 :folio: introductio_arithmetica:0218
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-12:
 
-Chapter 12: Secondary and Composite Numbers — Summary
-=====================================================
+Book I, Chapter XII — Summary
+=============================
+
+.. rubric:: Secondary and Composite Numbers
 
 Overview
 --------

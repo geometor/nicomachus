@@ -1,7 +1,7 @@
 :order: 21
 :layout: book
-:breadcrumb_title: Ch. 21: Proportion & Ratio
-:title: Chapter 21: Nature of Proportion, Ratio, Continuous & Disjunct Forms
+:breadcrumb_title: Chapter XXI
+:title: Book II, Chapter XXI
 :canonical_id: Book II, Ch. 21
 :original_id: D'Ooge pp. 264–266 · Hoche pp. 119–122
 :folio: introductio_arithmetica:0280
@@ -16,8 +16,8 @@
 .. _sec_02_ten_means_cube_harmony-en:
 .. _nicomachus-en-2-21:
 
-Chapter 21: Nature of Proportion, Ratio, Continuous & Disjunct Forms
-====================================================================
+Chapter XXI
+===========
 
 **1.** After this it would be the proper time to incorporate the nature of :term:`proportions <analogia>`, a thing most essential for speculation about the nature of the universe and for the propositions of music, astronomy, and geometry, and not least for the study of the works of the ancients, and thus to bring the *Introduction to Arithmetic* to the end that is at once suitable and fitting.
 

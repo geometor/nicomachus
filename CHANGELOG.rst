@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Restored authentic authorial chapter numbering across all 52 chapters of *Introduction to Arithmetic* — Hoche's 1866 Greek Ionian numerals (``Κεφάλαιον αʹ``–``κθʹ`` with exact stigma ``ϛʹ``) on ``el.rst`` and D'Ooge's 1926 ``Chapter I``–``XXIX`` on ``index.rst`` — removing all 52 English titles from ``el.rst`` and moving descriptive editorial topics into ``:excerpt:`` collection cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+- **Primary-Source OCR Fix & Hygiene**: Corrected transcription typo ``ΔΕΥΤΓΡΟΝ`` → ``ΔΕΥΤΕΡΟΝ`` in ``resources/hoche_1866/folios/0091.rst``, upgraded ``src/geometor/nicomachus/assemble.py`` to emit compact ``.. container:: provenance-colophon`` blocks via ``render_provenance_colophon``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added automated title-parity regression tests in ``tests/test_assemble.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (642/642 resolved), ``pytest``, ``ruff``, title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0 (2026-12-05)
 ------------------
 

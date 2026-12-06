@@ -1,8 +1,8 @@
 :order: 13
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 13: Pyramidal Numbers (Summary)
-:title: Chapter 13: Solid Pyramidal Numbers on Polygonal Bases — Summary
+:breadcrumb_title: Chapter XIII (Summary)
+:title: Book II, Chapter XIII — Summary
 :canonical_id: Book II, Ch. 13
 :original_id: D'Ooge pp. 248–250 · Hoche pp. 99–102
 :folio: introductio_arithmetica:0264
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-13:
 
-Chapter 13: Solid Pyramidal Numbers on Polygonal Bases — Summary
-================================================================
+Book II, Chapter XIII — Summary
+===============================
+
+.. rubric:: Solid Pyramidal Numbers on Polygonal Bases
 
 Overview
 --------

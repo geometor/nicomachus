@@ -1,8 +1,8 @@
 :order: 7
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 7: Definition of Number, Even, and Odd (Greek)
-:title: Chapter 7: Definition of Number, Even, and Odd — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ζʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ζʹ
 :canonical_id: Book I, Ch. 7
 :original_id: Hoche pp. 13–14
 :folio: hoche_1866:0031
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-7:
 
-Chapter 7: Definition of Number, Even, and Odd — Greek (Hoche 1866)
-===================================================================
+Κεφάλαιον ζʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 7 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ζʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

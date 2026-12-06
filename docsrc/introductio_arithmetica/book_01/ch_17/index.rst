@@ -1,7 +1,7 @@
 :order: 17
 :layout: book
-:breadcrumb_title: Ch. 17: Relative Quantity & Equality
-:title: Chapter 17: Relative Quantity, Equality & the Five Species of Inequality
+:breadcrumb_title: Chapter XVII
+:title: Book I, Chapter XVII
 :canonical_id: Book I, Ch. 17
 :original_id: D'Ooge pp. 212–213 · Hoche pp. 44–46
 :folio: introductio_arithmetica:0228
@@ -16,8 +16,8 @@
 .. _sec_02_inequality_equality_tree-en:
 .. _nicomachus-en-1-17:
 
-Chapter 17: Relative Quantity, Equality & the Five Species of Inequality
-========================================================================
+Chapter XVII
+============
 
 .. picture:: /_static/figures/five-species-ratios.svg
    :alt: Nicomachus's Five Species of Greater Relative Inequality

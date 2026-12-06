@@ -1,8 +1,8 @@
 :order: 8
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 8: Even-Times Even Numbers (Summary)
-:title: Chapter 8: The Even-Times Even Number — Summary
+:breadcrumb_title: Chapter VIII (Summary)
+:title: Book I, Chapter VIII — Summary
 :canonical_id: Book I, Ch. 8
 :original_id: D'Ooge pp. 192–196 · Hoche pp. 14–19
 :folio: introductio_arithmetica:0208
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-8:
 
-Chapter 8: The Even-Times Even Number — Summary
-===============================================
+Book I, Chapter VIII — Summary
+==============================
+
+.. rubric:: The Even-Times Even Number
 
 Overview
 --------

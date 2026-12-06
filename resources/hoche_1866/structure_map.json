@@ -2526,6 +2526,12 @@
   "units": [
     {
       "slug": "book_01/ch_01",
+      "book_num": 1,
+      "chapter": 1,
+      "greek_numeral": "αʹ",
+      "heading_el": "Κεφάλαιον αʹ",
+      "breadcrumb_title_el": "Κεφάλαιον αʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον αʹ",
       "folios": [
         "0019",
         "0020",
@@ -2537,6 +2543,12 @@
     },
     {
       "slug": "book_01/ch_02",
+      "book_num": 1,
+      "chapter": 2,
+      "greek_numeral": "βʹ",
+      "heading_el": "Κεφάλαιον βʹ",
+      "breadcrumb_title_el": "Κεφάλαιον βʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον βʹ",
       "folios": [
         "0021",
         "0022",
@@ -2548,6 +2560,12 @@
     },
     {
       "slug": "book_01/ch_03",
+      "book_num": 1,
+      "chapter": 3,
+      "greek_numeral": "γʹ",
+      "heading_el": "Κεφάλαιον γʹ",
+      "breadcrumb_title_el": "Κεφάλαιον γʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον γʹ",
       "folios": [
         "0023",
         "0024",
@@ -2561,6 +2579,12 @@
     },
     {
       "slug": "book_01/ch_04",
+      "book_num": 1,
+      "chapter": 4,
+      "greek_numeral": "δʹ",
+      "heading_el": "Κεφάλαιον δʹ",
+      "breadcrumb_title_el": "Κεφάλαιον δʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον δʹ",
       "folios": [
         "0027",
         "0028"
@@ -2571,6 +2595,12 @@
     },
     {
       "slug": "book_01/ch_05",
+      "book_num": 1,
+      "chapter": 5,
+      "greek_numeral": "εʹ",
+      "heading_el": "Κεφάλαιον εʹ",
+      "breadcrumb_title_el": "Κεφάλαιον εʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον εʹ",
       "folios": [
         "0028",
         "0029"
@@ -2581,6 +2611,12 @@
     },
     {
       "slug": "book_01/ch_06",
+      "book_num": 1,
+      "chapter": 6,
+      "greek_numeral": "ϛʹ",
+      "heading_el": "Κεφάλαιον ϛʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ϛʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ϛʹ",
       "folios": [
         "0030",
         "0031"
@@ -2591,6 +2627,12 @@
     },
     {
       "slug": "book_01/ch_07",
+      "book_num": 1,
+      "chapter": 7,
+      "greek_numeral": "ζʹ",
+      "heading_el": "Κεφάλαιον ζʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ζʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ζʹ",
       "folios": [
         "0031",
         "0032"
@@ -2601,6 +2643,12 @@
     },
     {
       "slug": "book_01/ch_08",
+      "book_num": 1,
+      "chapter": 8,
+      "greek_numeral": "ηʹ",
+      "heading_el": "Κεφάλαιον ηʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ηʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ηʹ",
       "folios": [
         "0032",
         "0033",
@@ -2615,6 +2663,12 @@
     },
     {
       "slug": "book_01/ch_09",
+      "book_num": 1,
+      "chapter": 9,
+      "greek_numeral": "θʹ",
+      "heading_el": "Κεφάλαιον θʹ",
+      "breadcrumb_title_el": "Κεφάλαιον θʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον θʹ",
       "folios": [
         "0037",
         "0038",
@@ -2626,6 +2680,12 @@
     },
     {
       "slug": "book_01/ch_10",
+      "book_num": 1,
+      "chapter": 10,
+      "greek_numeral": "ιʹ",
+      "heading_el": "Κεφάλαιον ιʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιʹ",
       "folios": [
         "0039",
         "0040",
@@ -2639,6 +2699,12 @@
     },
     {
       "slug": "book_01/ch_11",
+      "book_num": 1,
+      "chapter": 11,
+      "greek_numeral": "ιαʹ",
+      "heading_el": "Κεφάλαιον ιαʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιαʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιαʹ",
       "folios": [
         "0043",
         "0044",
@@ -2650,6 +2716,12 @@
     },
     {
       "slug": "book_01/ch_12",
+      "book_num": 1,
+      "chapter": 12,
+      "greek_numeral": "ιβʹ",
+      "heading_el": "Κεφάλαιον ιβʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιβʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιβʹ",
       "folios": [
         "0045",
         "0046"
@@ -2660,6 +2732,12 @@
     },
     {
       "slug": "book_01/ch_13",
+      "book_num": 1,
+      "chapter": 13,
+      "greek_numeral": "ιγʹ",
+      "heading_el": "Κεφάλαιον ιγʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιγʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιγʹ",
       "folios": [
         "0046",
         "0047",
@@ -2677,6 +2755,12 @@
     },
     {
       "slug": "book_01/ch_14",
+      "book_num": 1,
+      "chapter": 14,
+      "greek_numeral": "ιδʹ",
+      "heading_el": "Κεφάλαιον ιδʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιδʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιδʹ",
       "folios": [
         "0054",
         "0055",
@@ -2688,6 +2772,12 @@
     },
     {
       "slug": "book_01/ch_15",
+      "book_num": 1,
+      "chapter": 15,
+      "greek_numeral": "ιεʹ",
+      "heading_el": "Κεφάλαιον ιεʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιεʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιεʹ",
       "folios": [
         "0056",
         "0057"
@@ -2698,6 +2788,12 @@
     },
     {
       "slug": "book_01/ch_16",
+      "book_num": 1,
+      "chapter": 16,
+      "greek_numeral": "ιϛʹ",
+      "heading_el": "Κεφάλαιον ιϛʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιϛʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιϛʹ",
       "folios": [
         "0057",
         "0058",
@@ -2712,6 +2808,12 @@
     },
     {
       "slug": "book_01/ch_17",
+      "book_num": 1,
+      "chapter": 17,
+      "greek_numeral": "ιζʹ",
+      "heading_el": "Κεφάλαιον ιζʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιζʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιζʹ",
       "folios": [
         "0062",
         "0063",
@@ -2723,6 +2825,12 @@
     },
     {
       "slug": "book_01/ch_18",
+      "book_num": 1,
+      "chapter": 18,
+      "greek_numeral": "ιηʹ",
+      "heading_el": "Κεφάλαιον ιηʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιηʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιηʹ",
       "folios": [
         "0064",
         "0065",
@@ -2734,6 +2842,12 @@
     },
     {
       "slug": "book_01/ch_19",
+      "book_num": 1,
+      "chapter": 19,
+      "greek_numeral": "ιθʹ",
+      "heading_el": "Κεφάλαιον ιθʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιθʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον ιθʹ",
       "folios": [
         "0067",
         "0068",
@@ -2749,6 +2863,12 @@
     },
     {
       "slug": "book_01/ch_20",
+      "book_num": 1,
+      "chapter": 20,
+      "greek_numeral": "κʹ",
+      "heading_el": "Κεφάλαιον κʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον κʹ",
       "folios": [
         "0073",
         "0074"
@@ -2759,6 +2879,12 @@
     },
     {
       "slug": "book_01/ch_21",
+      "book_num": 1,
+      "chapter": 21,
+      "greek_numeral": "καʹ",
+      "heading_el": "Κεφάλαιον καʹ",
+      "breadcrumb_title_el": "Κεφάλαιον καʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον καʹ",
       "folios": [
         "0074",
         "0075",
@@ -2771,6 +2897,12 @@
     },
     {
       "slug": "book_01/ch_22",
+      "book_num": 1,
+      "chapter": 22,
+      "greek_numeral": "κβʹ",
+      "heading_el": "Κεφάλαιον κβʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κβʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον κβʹ",
       "folios": [
         "0077",
         "0078",
@@ -2784,6 +2916,12 @@
     },
     {
       "slug": "book_01/ch_23",
+      "book_num": 1,
+      "chapter": 23,
+      "greek_numeral": "κγʹ",
+      "heading_el": "Κεφάλαιον κγʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κγʹ",
+      "title_el": "Βιβλίον Αʹ, Κεφάλαιον κγʹ",
       "folios": [
         "0081",
         "0082",
@@ -2802,6 +2940,12 @@
     },
     {
       "slug": "book_02/ch_01",
+      "book_num": 2,
+      "chapter": 1,
+      "greek_numeral": "αʹ",
+      "heading_el": "Κεφάλαιον αʹ",
+      "breadcrumb_title_el": "Κεφάλαιον αʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον αʹ",
       "folios": [
         "0091",
         "0092"
@@ -2812,6 +2956,12 @@
     },
     {
       "slug": "book_02/ch_02",
+      "book_num": 2,
+      "chapter": 2,
+      "greek_numeral": "βʹ",
+      "heading_el": "Κεφάλαιον βʹ",
+      "breadcrumb_title_el": "Κεφάλαιον βʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον βʹ",
       "folios": [
         "0092",
         "0093"
@@ -2822,6 +2972,12 @@
     },
     {
       "slug": "book_02/ch_03",
+      "book_num": 2,
+      "chapter": 3,
+      "greek_numeral": "γʹ",
+      "heading_el": "Κεφάλαιον γʹ",
+      "breadcrumb_title_el": "Κεφάλαιον γʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον γʹ",
       "folios": [
         "0094",
         "0095"
@@ -2832,6 +2988,12 @@
     },
     {
       "slug": "book_02/ch_04",
+      "book_num": 2,
+      "chapter": 4,
+      "greek_numeral": "δʹ",
+      "heading_el": "Κεφάλαιον δʹ",
+      "breadcrumb_title_el": "Κεφάλαιον δʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον δʹ",
       "folios": [
         "0096",
         "0097"
@@ -2842,6 +3004,12 @@
     },
     {
       "slug": "book_02/ch_05",
+      "book_num": 2,
+      "chapter": 5,
+      "greek_numeral": "εʹ",
+      "heading_el": "Κεφάλαιον εʹ",
+      "breadcrumb_title_el": "Κεφάλαιον εʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον εʹ",
       "folios": [
         "0098",
         "0099",
@@ -2853,6 +3021,12 @@
     },
     {
       "slug": "book_02/ch_06",
+      "book_num": 2,
+      "chapter": 6,
+      "greek_numeral": "ϛʹ",
+      "heading_el": "Κεφάλαιον ϛʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ϛʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ϛʹ",
       "folios": [
         "0100",
         "0101",
@@ -2866,6 +3040,12 @@
     },
     {
       "slug": "book_02/ch_07",
+      "book_num": 2,
+      "chapter": 7,
+      "greek_numeral": "ζʹ",
+      "heading_el": "Κεφάλαιον ζʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ζʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ζʹ",
       "folios": [
         "0104",
         "0105"
@@ -2876,6 +3056,12 @@
     },
     {
       "slug": "book_02/ch_08",
+      "book_num": 2,
+      "chapter": 8,
+      "greek_numeral": "ηʹ",
+      "heading_el": "Κεφάλαιον ηʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ηʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ηʹ",
       "folios": [
         "0105",
         "0106",
@@ -2887,6 +3073,12 @@
     },
     {
       "slug": "book_02/ch_09",
+      "book_num": 2,
+      "chapter": 9,
+      "greek_numeral": "θʹ",
+      "heading_el": "Κεφάλαιον θʹ",
+      "breadcrumb_title_el": "Κεφάλαιον θʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον θʹ",
       "folios": [
         "0108",
         "0109"
@@ -2897,6 +3089,12 @@
     },
     {
       "slug": "book_02/ch_10",
+      "book_num": 2,
+      "chapter": 10,
+      "greek_numeral": "ιʹ",
+      "heading_el": "Κεφάλαιον ιʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιʹ",
       "folios": [
         "0110",
         "0111"
@@ -2907,6 +3105,12 @@
     },
     {
       "slug": "book_02/ch_11",
+      "book_num": 2,
+      "chapter": 11,
+      "greek_numeral": "ιαʹ",
+      "heading_el": "Κεφάλαιον ιαʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιαʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιαʹ",
       "folios": [
         "0112",
         "0113"
@@ -2917,6 +3121,12 @@
     },
     {
       "slug": "book_02/ch_12",
+      "book_num": 2,
+      "chapter": 12,
+      "greek_numeral": "ιβʹ",
+      "heading_el": "Κεφάλαιον ιβʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιβʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιβʹ",
       "folios": [
         "0113",
         "0114",
@@ -2930,6 +3140,12 @@
     },
     {
       "slug": "book_02/ch_13",
+      "book_num": 2,
+      "chapter": 13,
+      "greek_numeral": "ιγʹ",
+      "heading_el": "Κεφάλαιον ιγʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιγʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιγʹ",
       "folios": [
         "0117",
         "0118",
@@ -2942,6 +3158,12 @@
     },
     {
       "slug": "book_02/ch_14",
+      "book_num": 2,
+      "chapter": 14,
+      "greek_numeral": "ιδʹ",
+      "heading_el": "Κεφάλαιον ιδʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιδʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιδʹ",
       "folios": [
         "0120",
         "0121",
@@ -2953,6 +3175,12 @@
     },
     {
       "slug": "book_02/ch_15",
+      "book_num": 2,
+      "chapter": 15,
+      "greek_numeral": "ιεʹ",
+      "heading_el": "Κεφάλαιον ιεʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιεʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιεʹ",
       "folios": [
         "0123",
         "0124"
@@ -2963,6 +3191,12 @@
     },
     {
       "slug": "book_02/ch_16",
+      "book_num": 2,
+      "chapter": 16,
+      "greek_numeral": "ιϛʹ",
+      "heading_el": "Κεφάλαιον ιϛʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιϛʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιϛʹ",
       "folios": [
         "0124",
         "0125",
@@ -2974,6 +3208,12 @@
     },
     {
       "slug": "book_02/ch_17",
+      "book_num": 2,
+      "chapter": 17,
+      "greek_numeral": "ιζʹ",
+      "heading_el": "Κεφάλαιον ιζʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιζʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιζʹ",
       "folios": [
         "0126",
         "0127",
@@ -2987,6 +3227,12 @@
     },
     {
       "slug": "book_02/ch_18",
+      "book_num": 2,
+      "chapter": 18,
+      "greek_numeral": "ιηʹ",
+      "heading_el": "Κεφάλαιον ιηʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιηʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιηʹ",
       "folios": [
         "0130",
         "0131",
@@ -2998,6 +3244,12 @@
     },
     {
       "slug": "book_02/ch_19",
+      "book_num": 2,
+      "chapter": 19,
+      "greek_numeral": "ιθʹ",
+      "heading_el": "Κεφάλαιον ιθʹ",
+      "breadcrumb_title_el": "Κεφάλαιον ιθʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον ιθʹ",
       "folios": [
         "0132",
         "0133",
@@ -3010,6 +3262,12 @@
     },
     {
       "slug": "book_02/ch_20",
+      "book_num": 2,
+      "chapter": 20,
+      "greek_numeral": "κʹ",
+      "heading_el": "Κεφάλαιον κʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κʹ",
       "folios": [
         "0135",
         "0136",
@@ -3021,6 +3279,12 @@
     },
     {
       "slug": "book_02/ch_21",
+      "book_num": 2,
+      "chapter": 21,
+      "greek_numeral": "καʹ",
+      "heading_el": "Κεφάλαιον καʹ",
+      "breadcrumb_title_el": "Κεφάλαιον καʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον καʹ",
       "folios": [
         "0137",
         "0138",
@@ -3033,6 +3297,12 @@
     },
     {
       "slug": "book_02/ch_22",
+      "book_num": 2,
+      "chapter": 22,
+      "greek_numeral": "κβʹ",
+      "heading_el": "Κεφάλαιον κβʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κβʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κβʹ",
       "folios": [
         "0140",
         "0141"
@@ -3043,6 +3313,12 @@
     },
     {
       "slug": "book_02/ch_23",
+      "book_num": 2,
+      "chapter": 23,
+      "greek_numeral": "κγʹ",
+      "heading_el": "Κεφάλαιον κγʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κγʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κγʹ",
       "folios": [
         "0142",
         "0143",
@@ -3054,6 +3330,12 @@
     },
     {
       "slug": "book_02/ch_24",
+      "book_num": 2,
+      "chapter": 24,
+      "greek_numeral": "κδʹ",
+      "heading_el": "Κεφάλαιον κδʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κδʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κδʹ",
       "folios": [
         "0144",
         "0145",
@@ -3068,6 +3350,12 @@
     },
     {
       "slug": "book_02/ch_25",
+      "book_num": 2,
+      "chapter": 25,
+      "greek_numeral": "κεʹ",
+      "heading_el": "Κεφάλαιον κεʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κεʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κεʹ",
       "folios": [
         "0149",
         "0150",
@@ -3079,6 +3367,12 @@
     },
     {
       "slug": "book_02/ch_26",
+      "book_num": 2,
+      "chapter": 26,
+      "greek_numeral": "κϛʹ",
+      "heading_el": "Κεφάλαιον κϛʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κϛʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κϛʹ",
       "folios": [
         "0152",
         "0153",
@@ -3090,6 +3384,12 @@
     },
     {
       "slug": "book_02/ch_27",
+      "book_num": 2,
+      "chapter": 27,
+      "greek_numeral": "κζʹ",
+      "heading_el": "Κεφάλαιον κζʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κζʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κζʹ",
       "folios": [
         "0154",
         "0155",
@@ -3103,6 +3403,12 @@
     },
     {
       "slug": "book_02/ch_28",
+      "book_num": 2,
+      "chapter": 28,
+      "greek_numeral": "κηʹ",
+      "heading_el": "Κεφάλαιον κηʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κηʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κηʹ",
       "folios": [
         "0158",
         "0159",
@@ -3116,6 +3422,12 @@
     },
     {
       "slug": "book_02/ch_29",
+      "book_num": 2,
+      "chapter": 29,
+      "greek_numeral": "κθʹ",
+      "heading_el": "Κεφάλαιον κθʹ",
+      "breadcrumb_title_el": "Κεφάλαιον κθʹ",
+      "title_el": "Βιβλίον Βʹ, Κεφάλαιον κθʹ",
       "folios": [
         "0162",
         "0163",

@@ -1,8 +1,8 @@
 :order: 11
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 11: Hexagonal & Higher Polygons (Summary)
-:title: Chapter 11: Hexagonal, Heptagonal, and Higher Polygonal Numbers — Summary
+:breadcrumb_title: Chapter XI (Summary)
+:title: Book II, Chapter XI — Summary
 :canonical_id: Book II, Ch. 11
 :original_id: D'Ooge pp. 245–246 · Hoche pp. 94–95
 :folio: introductio_arithmetica:0261
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-11:
 
-Chapter 11: Hexagonal, Heptagonal, and Higher Polygonal Numbers — Summary
-=========================================================================
+Book II, Chapter XI — Summary
+=============================
+
+.. rubric:: Hexagonal, Heptagonal, and Higher Polygonal Numbers
 
 Overview
 --------

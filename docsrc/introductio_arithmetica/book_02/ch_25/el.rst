@@ -1,8 +1,8 @@
 :order: 25
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 25: Harmonic Proportion (Greek)
-:title: Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κεʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κεʹ
 :canonical_id: Book II, Ch. 25
 :original_id: Hoche pp. 131–133
 :folio: hoche_1866:0149
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-25:
 
-Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law — Greek (Hoche 1866)
-============================================================================================
+Κεφάλαιον κεʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 25 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κεʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

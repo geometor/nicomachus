@@ -16,9 +16,9 @@ Sources
 Specimen Pages
 --------------
 
-* :doc:`Chapter 8: The Even-Times Even Number </introductio_arithmetica/book_01/ch_08/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
-* :doc:`Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality </introductio_arithmetica/book_01/ch_01/index>` — Opening unit of the compiled Book Codex.
-* :doc:`Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude </introductio_arithmetica/book_01/ch_02/index>` — Synchronized parallel reading unit.
+* :doc:`Book I, Chapter VIII </introductio_arithmetica/book_01/ch_08/index>` (Even-Times Even Numbers) — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
+* :doc:`Book I, Chapter I </introductio_arithmetica/book_01/ch_01/index>` (Philosophy as Love of Wisdom) — Opening unit of the compiled Book Codex.
+* :doc:`Book I, Chapter II </introductio_arithmetica/book_01/ch_02/index>` (Magnitude & Multitude) — Synchronized parallel reading unit.
 
 Apparatus Scope
 ---------------

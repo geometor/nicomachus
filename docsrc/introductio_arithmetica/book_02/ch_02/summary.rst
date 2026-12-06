@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 2: Inverse Reduction to Equality (Summary)
-:title: Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Summary
+:breadcrumb_title: Chapter II (Summary)
+:title: Book II, Chapter II — Summary
 :canonical_id: Book II, Ch. 2
 :original_id: D'Ooge pp. 230–232 · Hoche pp. 74–75
 :folio: introductio_arithmetica:0246
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-2:
 
-Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Summary
-==============================================================================
+Book II, Chapter II — Summary
+=============================
+
+.. rubric:: Inverse Three-Subtraction Reduction to Equality (1, 1, 1)
 
 Overview
 --------

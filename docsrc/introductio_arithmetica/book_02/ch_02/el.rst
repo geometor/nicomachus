@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 2: Inverse Reduction to Equality (Greek)
-:title: Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον βʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον βʹ
 :canonical_id: Book II, Ch. 2
 :original_id: Hoche pp. 74–75
 :folio: hoche_1866:0092
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-2:
 
-Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Greek (Hoche 1866)
-=========================================================================================
+Κεφάλαιον βʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 2 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον βʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

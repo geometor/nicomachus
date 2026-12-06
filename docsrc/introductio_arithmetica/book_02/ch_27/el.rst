@@ -1,8 +1,8 @@
 :order: 27
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 27: Inserting the Three Means (Greek)
-:title: Chapter 27: Insertion of the Three Classical Means Between Two Extremes — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κζʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κζʹ
 :canonical_id: Book II, Ch. 27
 :original_id: Hoche pp. 136–140
 :folio: hoche_1866:0154
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-27:
 
-Chapter 27: Insertion of the Three Classical Means Between Two Extremes — Greek (Hoche 1866)
-============================================================================================
+Κεφάλαιον κζʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 27 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κζʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

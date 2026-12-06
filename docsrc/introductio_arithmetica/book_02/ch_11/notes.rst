@@ -1,8 +1,8 @@
 :order: 11
 :layout: book
 :type: notes
-:breadcrumb_title: Ch. 11: Hexagonal & Higher Polygons (Notes)
-:title: Chapter 11: Hexagonal, Heptagonal, and Higher Polygonal Numbers — Notes
+:breadcrumb_title: Chapter XI (Notes)
+:title: Book II, Chapter XI — Notes
 :canonical_id: Book II, Ch. 11
 :original_id: D'Ooge pp. 245–246 · Hoche pp. 94–95
 :folio: introductio_arithmetica:0261
@@ -12,8 +12,10 @@
 
 .. _nicomachus-notes-2-11:
 
-Chapter 11: Hexagonal, Heptagonal, and Higher Polygonal Numbers — Notes
-=======================================================================
+Book II, Chapter XI — Notes
+===========================
+
+.. rubric:: Hexagonal, Heptagonal, and Higher Polygonal Numbers
 
 Archival Witnesses & Apparatus
 ------------------------------
@@ -28,37 +30,8 @@ Mathematical & Historical Notes
 * **Hypsicles's Theorem**: As D'Ooge notes (p. 246 n. 2), Diophantus (*De Polygonis Numeris*, Prop. IV) attributes this general gnomon-difference rule (:math:`d = s - 2`) to Hypsicles of Alexandria (c. 180 BCE) in a lost definition (*en horōi*).
 * **Manuscript Diagrams (Codex G)**: Hoche's critical apparatus (pp. 94–95) reproduces the marginal pebble diagrams from Codex Gottingensis (:math:`G`) illustrating the hexagonal number :math:`15` (:math:`1 + 5 + 9`), the derivation of heptagonals (:math:`7, 18, 34, 55`) by marking positions :math:`1, 6, 11, 16, 21` along the natural number line, and the alpha-pebble heptagon and octagon.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary witnesses: Richard Hoche (ed.), *Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II* (Leipzig: B. G. Teubner, 1866; Internet Archive `introductionisar00nicouoft <https://archive.org/details/introductionisar00nicouoft>`__) and Martin Luther D'Ooge (trans.), *Nicomachus of Gerasa: Introduction to Arithmetic* (New York: Macmillan / University of Michigan Studies, Vol. XVI, 1926; Internet Archive `NicomachusIntroToArithmetic <https://archive.org/details/NicomachusIntroToArithmetic>`__).
+   **Archival Provenance (D'Ooge 1926):** Folios ``0261``–``0262`` (pp. 245–246) · `D'Ooge 1926 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/introductio_arithmetica/folios>`__ · `Edit this unit <https://github.com/geometor/nicomachus/tree/main/docsrc/introductio_arithmetica/book_02/ch_11>`__ · `Internet Archive (D'Ooge 1926) <https://archive.org/details/NicomachusIntroToArithmetic/page/n260/mode/1up>`__.
 
-.. list-table::
-   :header-rows: 1
-   :widths: 16 10 10 20 44
-
-   * - Witness
-     - Folio
-     - Page
-     - Internet Archive
-     - GitHub Witness Assets
-   * - D'Ooge 1926
-     - ``0261``
-     - 245
-     - `leaf n260 <https://archive.org/details/NicomachusIntroToArithmetic/page/n260/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0261.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0261.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0261.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0261.json>`__
-   * - D'Ooge 1926
-     - ``0262``
-     - 246
-     - `leaf n261 <https://archive.org/details/NicomachusIntroToArithmetic/page/n261/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0262.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0262.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0262.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0262.json>`__
-   * - Hoche 1866
-     - ``0112``
-     - 94
-     - `leaf n111 <https://archive.org/details/introductionisar00nicouoft/page/n111/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0112.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0112.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0112.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0112.json>`__
-   * - Hoche 1866
-     - ``0113``
-     - 95
-     - `leaf n112 <https://archive.org/details/introductionisar00nicouoft/page/n112/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0113.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0113.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0113.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0113.json>`__
+   **Archival Provenance (Hoche 1866):** Folios ``0112``–``0113`` (pp. 94–95) · `Hoche 1866 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/hoche_1866/folios>`__ · `Internet Archive (Hoche 1866) <https://archive.org/details/introductionisar00nicouoft/page/n111/mode/1up>`__.

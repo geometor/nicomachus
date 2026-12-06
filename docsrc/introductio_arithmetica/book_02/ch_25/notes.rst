@@ -1,8 +1,8 @@
 :order: 25
 :layout: book
 :type: notes
-:breadcrumb_title: Ch. 25: The Harmonic Proportion (Notes)
-:title: Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law — Notes
+:breadcrumb_title: Chapter XXV (Notes)
+:title: Book II, Chapter XXV — Notes
 :canonical_id: Book II, Ch. 25
 :original_id: D'Ooge pp. 274–276 · Hoche pp. 131–133
 :folio: introductio_arithmetica:0290
@@ -12,8 +12,10 @@
 
 .. _nicomachus-notes-2-25:
 
-Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law — Notes
-===============================================================================
+Book II, Chapter XXV — Notes
+============================
+
+.. rubric:: The Harmonic Proportion (Subcontrary) & Extreme-Product Law
 
 Archival Witnesses & Apparatus
 ------------------------------
@@ -29,47 +31,8 @@ Mathematical & Historical Notes
 * **Subcontrary Origin**: :person:`Archytas <archytas>` (Fr. B2) and :person:`Iamblichus <iamblichus>` report that the third mean was originally called *subcontrary* (*hypenantia*) before :person:`Archytas <archytas>` and :person:`Hippasus <hippasus>` named it *harmonic*.
 * **Geometric Realization**: On :g:`semicircle PR <three-classical-means-semicircle:SEMICIRC>` (:math:`a=6, c=12`), right-triangle similarity :math:`\triangle SQF \sim \triangle OQS` yields :g:`SF = H = 8 <three-classical-means-semicircle:SF>` with :math:`Q(S, F) = 64`.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary witnesses: Richard Hoche (ed.), *Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II* (Leipzig: B. G. Teubner, 1866; Internet Archive `introductionisar00nicouoft <https://archive.org/details/introductionisar00nicouoft>`__) and Martin Luther D'Ooge (trans.), *Nicomachus of Gerasa: Introduction to Arithmetic* (New York: Macmillan / University of Michigan Studies, Vol. XVI, 1926; Internet Archive `NicomachusIntroToArithmetic <https://archive.org/details/NicomachusIntroToArithmetic>`__).
+   **Archival Provenance (D'Ooge 1926):** Folios ``0290``–``0292`` (pp. 274–276) · `D'Ooge 1926 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/introductio_arithmetica/folios>`__ · `Edit this unit <https://github.com/geometor/nicomachus/tree/main/docsrc/introductio_arithmetica/book_02/ch_25>`__ · `Internet Archive (D'Ooge 1926) <https://archive.org/details/NicomachusIntroToArithmetic/page/n289/mode/1up>`__.
 
-.. list-table::
-   :header-rows: 1
-   :widths: 16 10 10 20 44
-
-   * - Witness
-     - Folio
-     - Page
-     - Internet Archive
-     - GitHub Witness Assets
-   * - D'Ooge 1926
-     - ``0290``
-     - 274
-     - `leaf n289 <https://archive.org/details/NicomachusIntroToArithmetic/page/n289/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0290.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0290.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0290.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0290.json>`__
-   * - D'Ooge 1926
-     - ``0291``
-     - 275
-     - `leaf n290 <https://archive.org/details/NicomachusIntroToArithmetic/page/n290/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0291.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0291.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0291.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0291.json>`__
-   * - D'Ooge 1926
-     - ``0292``
-     - 276
-     - `leaf n291 <https://archive.org/details/NicomachusIntroToArithmetic/page/n291/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0292.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0292.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0292.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0292.json>`__
-   * - Hoche 1866
-     - ``0149``
-     - 131
-     - `leaf n148 <https://archive.org/details/introductionisar00nicouoft/page/n148/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0149.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0149.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0149.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0149.json>`__
-   * - Hoche 1866
-     - ``0150``
-     - 132
-     - `leaf n149 <https://archive.org/details/introductionisar00nicouoft/page/n149/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0150.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0150.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0150.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0150.json>`__
-   * - Hoche 1866
-     - ``0151``
-     - 133
-     - `leaf n150 <https://archive.org/details/introductionisar00nicouoft/page/n150/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0151.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0151.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0151.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0151.json>`__
+   **Archival Provenance (Hoche 1866):** Folios ``0149``–``0151`` (pp. 131–133) · `Hoche 1866 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/hoche_1866/folios>`__ · `Internet Archive (Hoche 1866) <https://archive.org/details/introductionisar00nicouoft/page/n148/mode/1up>`__.
