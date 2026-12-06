@@ -5,8 +5,10 @@
 :canonical_id: Book I, Ch. 17
 :original_id: D'Ooge pp. 212–213 · Hoche pp. 44–46
 :folio: introductio_arithmetica:0228
+:folios: introductio_arithmetica:0228, introductio_arithmetica:0229
 :hero: /_static/figures/five-species-ratios.svg
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Transition from absolute to relative quantity, introducing Equality as the stable root and the five species of greater and lesser inequality.
 
 .. _unit-2-inequality-equality-tree:
 .. _unit-2-inequality-equality-tree-en:
@@ -14,16 +16,12 @@
 .. _sec_02_inequality_equality_tree-en:
 .. _nicomachus-en-1-17:
 
-========================================================================
 Chapter 17: Relative Quantity, Equality & the Five Species of Inequality
 ========================================================================
 
 .. picture:: /_static/figures/five-species-ratios.svg
    :alt: Nicomachus's Five Species of Greater Relative Inequality
    :caption: Book I, Chs. 17–22: Relative quantity divides into Equality (1:1) and Inequality, whose greater and lesser sides each unfold into five exact species—Multiple, Superparticular (Epimoric), Superpartient, Multiple Superparticular, and Multiple Superpartient.
-
-.. folio:: introductio_arithmetica:0228
-   :page: p. 212
 
 **1.** Now that we have given a preliminary systematic account of absolute quantity we come in turn to relative quantity.
 
@@ -34,9 +32,6 @@ Chapter 17: Relative Quantity, Equality & the Five Species of Inequality
 **4.** And as a peculiar characteristic, also, this relation is of itself not to be divided or separated, as being most elementary, for it admits of no difference. For there is no such thing as this kind of equality and that kind, but the equal exists in one and the same manner.
 
 **5.** And that which corresponds to an equal thing, to be sure, does not have a different name from it, but the same;
-
-.. folio:: introductio_arithmetica:0229
-   :page: p. 213
 
 like ‘friend,’ ‘neighbor,’ ‘comrade,’ so also ‘equal’; for it is equal to an equal.
 

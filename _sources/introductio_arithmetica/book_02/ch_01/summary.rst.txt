@@ -1,23 +1,21 @@
 :order: 1
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 1: Element as Minimum & Equality (Summary)
 :title: Chapter 1: Element as Minimum & Equality as Principle of Relative Number — Summary
 :canonical_id: Book II, Ch. 1
 :original_id: D'Ooge p. 230 · Hoche pp. 73–74
 :folio: introductio_arithmetica:0246
-:hero: /_static/figures/equality-unfolding-tree.svg
+:folios: introductio_arithmetica:0246
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Definition of an element (stoicheion) as the least indivisible constituent into which all things resolve, establishing Equality as the mother of all ratios.
 
 .. _unit-3-figurate-gnomons-cubes-summary:
 .. _sec_01_figurate_gnomons_cubes-summary:
 .. _nicomachus-summary-2-1:
 
-==================================================================================
 Chapter 1: Element as Minimum & Equality as Principle of Relative Number — Summary
 ==================================================================================
-
-.. folio:: introductio_arithmetica:0246
-   :page: p. 230
 
 Overview
 --------

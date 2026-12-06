@@ -1,21 +1,19 @@
 :order: 29
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 29: The Most Perfect Proportion (Summary)
 :title: Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12) — Summary
 :canonical_id: Book II, Ch. 29
 :original_id: D'Ooge pp. 284–286 · Hoche pp. 144–147
 :folio: introductio_arithmetica:0300
-:hero: /_static/figures/cube-most-perfect-proportion.svg
+:folios: introductio_arithmetica:0300, introductio_arithmetica:0301, introductio_arithmetica:0302
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The Most Perfect Three-Dimensional Proportion (6 : 8 :: 9 : 12), uniting arithmetic, geometric, and harmonic proportions with all fundamental musical concords.
 
 .. _nicomachus-summary-2-29:
 
-===================================================================
 Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12) — Summary
 ===================================================================
-
-.. folio:: introductio_arithmetica:0300
-   :page: p. 284
 
 Overview
 --------

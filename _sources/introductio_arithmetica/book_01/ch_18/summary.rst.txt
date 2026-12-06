@@ -1,21 +1,19 @@
 :order: 18
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 18: The Multiple (Summary)
 :title: Chapter 18: First Species of Inequality: The Multiple — Summary
 :canonical_id: Book I, Ch. 18
 :original_id: D'Ooge pp. 214–215 · Hoche pp. 46–48
 :folio: introductio_arithmetica:0230
-:hero: /_static/figures/five-species-ratios.svg
+:folios: introductio_arithmetica:0230, introductio_arithmetica:0231
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: First species of relative inequality: the Multiple (double, triple, quadruple, ...) and its reciprocal Submultiple generated from the natural series.
 
 .. _nicomachus-summary-1-18:
 
-===============================================================
 Chapter 18: First Species of Inequality: The Multiple — Summary
 ===============================================================
-
-.. folio:: introductio_arithmetica:0230
-   :page: p. 214
 
 Overview
 --------

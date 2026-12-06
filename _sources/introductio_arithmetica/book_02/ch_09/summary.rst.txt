@@ -1,21 +1,19 @@
 :order: 9
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 9: Square Numbers (Summary)
 :title: Chapter 9: Square Numbers and Odd-Number Gnomons — Summary
 :canonical_id: Book II, Ch. 9
 :original_id: D'Ooge pp. 242–243 · Hoche pp. 90–91
 :folio: introductio_arithmetica:0258
-:hero: /_static/figures/polygonal-alpha-gnomons.svg
+:folios: introductio_arithmetica:0258, introductio_arithmetica:0259
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Square numbers (1, 4, 9, 16, 25, ...) built from equilateral alpha-pebble arrays by summing consecutive odd-number gnomons (1 + 3 + 5 + ...).
 
 .. _nicomachus-summary-2-9:
 
-==========================================================
 Chapter 9: Square Numbers and Odd-Number Gnomons — Summary
 ==========================================================
-
-.. folio:: introductio_arithmetica:0258
-   :page: p. 242
 
 Overview
 --------

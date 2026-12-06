@@ -1,21 +1,19 @@
 :order: 21
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 21: Generation of Superpartients (Summary)
 :title: Chapter 21: Generation of Superpartients & Overview of Compound Species — Summary
 :canonical_id: Book I, Ch. 21
 :original_id: D'Ooge pp. 221–222 · Hoche pp. 56–59
 :folio: introductio_arithmetica:0237
-:hero: /_static/figures/five-species-ratios.svg
+:folios: introductio_arithmetica:0237, introductio_arithmetica:0238
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Tabular generation of all superpartient ratios from odd and natural rows, preparing the passage from simple to compound species of inequality.
 
 .. _nicomachus-summary-1-21:
 
-=================================================================================
 Chapter 21: Generation of Superpartients & Overview of Compound Species — Summary
 =================================================================================
-
-.. folio:: introductio_arithmetica:0237
-   :page: p. 221
 
 Overview
 --------

@@ -1,21 +1,19 @@
 :order: 22
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 22: The Ten Means & Priority (Summary)
 :title: Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean — Summary
 :canonical_id: Book II, Ch. 22
 :original_id: D'Ooge pp. 266–268 · Hoche pp. 122–123
 :folio: introductio_arithmetica:0282
-:hero: /_static/figures/three-classical-means-semicircle.svg
+:folios: introductio_arithmetica:0282, introductio_arithmetica:0283, introductio_arithmetica:0284
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Overview of the complete Pythagorean Decad of ten means (three classical plus seven later) and the natural priority of the arithmetic proportion.
 
 .. _nicomachus-summary-2-22:
 
-===================================================================================
 Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean — Summary
 ===================================================================================
-
-.. folio:: introductio_arithmetica:0282
-   :page: p. 266
 
 Overview
 --------

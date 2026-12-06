@@ -1,21 +1,19 @@
 :order: 19
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 19: The Superparticular (Summary)
 :title: Chapter 19: Second Species of Inequality: The Superparticular — Summary
 :canonical_id: Book I, Ch. 19
 :original_id: D'Ooge pp. 215–220 · Hoche pp. 49–55
 :folio: introductio_arithmetica:0231
-:hero: /_static/figures/five-species-ratios.svg
+:folios: introductio_arithmetica:0231, introductio_arithmetica:0232, introductio_arithmetica:0233, introductio_arithmetica:0234, introductio_arithmetica:0235, introductio_arithmetica:0236
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Second species of relative inequality: the Superparticular ((n+1):n — sesquialter, sesquitertian, ...) illustrated across the 10x10 multiplication table.
 
 .. _nicomachus-summary-1-19:
 
-=======================================================================
 Chapter 19: Second Species of Inequality: The Superparticular — Summary
 =======================================================================
-
-.. folio:: introductio_arithmetica:0231
-   :page: p. 215
 
 Overview
 --------

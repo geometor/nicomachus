@@ -1,0 +1,135 @@
+geometor.nicomachus.assemble
+============================
+
+.. py:module:: geometor.nicomachus.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Nicomachus's *Introduction to Arithmetic*.
+
+   Compiles 100% of the Book Codex under ``docsrc/introductio_arithmetica/`` directly from the
+   dual archival witness folio layers under ``resources/introductio_arithmetica/`` (D'Ooge 1926,
+   348 scans) and ``resources/hoche_1866/`` (Hoche 1866 Teubner Greek, 224 scans):
+
+   - Book Root (``index.rst``), Book I (``book_01/index.rst``), and Book II
+     (``book_02/index.rst``) ``.. collection::`` containers via ``sync_collection_containers``
+   - Greek title page (``title-el.rst``) and all three container analytical summaries
+     (``summary.rst``, ``book_01/summary.rst``, ``book_02/summary.rst``)
+   - All 52 treatise chapters (Book I Chs. 1–23, Book II Chs. 1–29) across 4 synchronized tracks:
+
+     - ``index.rst``: de-paginated English text compiled directly from
+       ``resources/introductio_arithmetica/folios/<NNNN>.rst`` with lossless mid-page
+       boundary slicing and cross-folio hyphen/paragraph healing
+     - ``el.rst``: de-paginated verbatim Hoche 1866 Greek text compiled directly from
+       ``resources/hoche_1866/folios/<NNNN>.rst`` with lossless mid-page boundary slicing
+       and cross-folio Greek hyphen/paragraph healing
+     - ``summary.rst``: analytical summary compiled from ``summaries/book_XX/ch_YY.rst``
+     - ``notes.rst``: scholarly commentary compiled from ``notes/book_XX/ch_YY.rst`` plus a
+       deterministic **Archival Folio Provenance** table linking both D'Ooge 1926 and Hoche 1866
+       witness scans and transcriptions on Internet Archive and GitHub
+   - Calibrated ``.euclid-graphic`` ``<NNNN>.g<k>.svg`` diagrams synced from both folio layers
+     (pruning superseded routine diagram ``.g<k>.png`` bitmaps from ``docsrc/`` while keeping
+     archival scan crops intact under ``resources/``)
+
+   Usage::
+
+       python -m geometor.nicomachus.assemble --check
+       python -m geometor.nicomachus.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.nicomachus.assemble.EDITION_SLUG
+   geometor.nicomachus.assemble.HOCHE_EDITION_SLUG
+   geometor.nicomachus.assemble.BOOK_DOCSRC
+   geometor.nicomachus.assemble.UNIT_TRACKS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.nicomachus.assemble.default_repo_root
+   geometor.nicomachus.assemble.compile_unit_en_body
+   geometor.nicomachus.assemble.compile_unit_el_body
+   geometor.nicomachus.assemble.assemble_edition
+   geometor.nicomachus.assemble.assemble_book
+   geometor.nicomachus.assemble.assemble_all
+   geometor.nicomachus.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'introductio_arithmetica'
+
+
+.. py:data:: HOCHE_EDITION_SLUG
+   :value: 'hoche_1866'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'introductio_arithmetica'
+
+
+.. py:data:: UNIT_TRACKS
+   :value: 'English: index | Greek: el | Summary: summary | Notes: notes'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/nicomachus`` repository.
+
+
+.. py:function:: compile_unit_en_body(unit: dict[str, Any], dooge_folios_dir: pathlib.Path) -> str
+
+   Compile de-paginated English RST body for one chapter from ``resources/introductio_arithmetica/folios/``.
+
+   :param unit: Chapter metadata entry from ``resources/introductio_arithmetica/structure_map.json``.
+   :param dooge_folios_dir: Path to ``resources/introductio_arithmetica/folios``.
+
+   :returns: De-paginated English RST body string with healed cross-folio paragraphs and hyphens.
+
+
+.. py:function:: compile_unit_el_body(unit: dict[str, Any], hoche_folios_dir: pathlib.Path) -> str
+
+   Compile de-paginated Hoche 1866 Greek RST body for one chapter from ``resources/hoche_1866/folios/``.
+
+   :param unit: Chapter metadata entry from ``resources/introductio_arithmetica/structure_map.json``.
+   :param hoche_folios_dir: Path to ``resources/hoche_1866/folios``.
+
+   :returns: De-paginated verbatim Greek RST body string with healed cross-folio paragraphs and hyphens.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble ``docsrc/introductio_arithmetica/`` deterministically from both archival folio layers.
+
+   :param repo_root: Path to repository root (defaults to the ``geometor/nicomachus`` checkout).
+   :param write: When ``True`` (and ``check`` is ``False``), write updated files to disk.
+   :param check: Dry-run mode reporting any drift in ``diffs`` without modifying files.
+
+   :returns: Structured assembly report dict compatible with ``publish assemble --check``.
+
+
+.. py:function:: assemble_book(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Alias for :func:`assemble_edition` matching the canonical single-book hook.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble all source-backed editions in ``geometor/nicomachus``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.nicomachus.assemble``.
+
+

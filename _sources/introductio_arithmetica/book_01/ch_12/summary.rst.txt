@@ -1,20 +1,19 @@
 :order: 12
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 12: Secondary & Composite Numbers (Summary)
 :title: Chapter 12: Secondary and Composite Numbers — Summary
 :canonical_id: Book I, Ch. 12
 :original_id: D'Ooge pp. 202–203 · Hoche pp. 27–28
 :folio: introductio_arithmetica:0218
+:folios: introductio_arithmetica:0218, introductio_arithmetica:0219
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: Secondary and composite odd numbers (9, 15, 21, 25, ...), measured by odd divisors smaller than themselves and admitting differently named fractional parts.
 
 .. _nicomachus-summary-1-12:
 
-=====================================================
 Chapter 12: Secondary and Composite Numbers — Summary
 =====================================================
-
-.. folio:: introductio_arithmetica:0218
-   :page: p. 202
 
 Overview
 --------

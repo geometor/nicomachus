@@ -1,21 +1,19 @@
 :order: 25
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 25: The Harmonic Proportion (Summary)
 :title: Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law — Summary
 :canonical_id: Book II, Ch. 25
-:original_id: D'Ooge pp. 273–277 · Hoche pp. 131–134
-:folio: introductio_arithmetica:0289
-:hero: /_static/figures/three-classical-means-semicircle.svg
+:original_id: D'Ooge pp. 274–276 · Hoche pp. 131–133
+:folio: introductio_arithmetica:0290
+:folios: introductio_arithmetica:0290, introductio_arithmetica:0291, introductio_arithmetica:0292
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The Harmonic (Subcontrary) Proportion: equal extreme-to-difference ratios, fractional symmetry against extremes, and the identity b(a + c) = 2ac.
 
 .. _nicomachus-summary-2-25:
 
-=================================================================================
 Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law — Summary
 =================================================================================
-
-.. folio:: introductio_arithmetica:0289
-   :page: p. 273
 
 Overview
 --------

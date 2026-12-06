@@ -1,20 +1,19 @@
 :order: 10
 :layout: book
+:type: summary
 :breadcrumb_title: Ch. 10: Odd-Times Even Numbers (Summary)
 :title: Chapter 10: The Odd-Times Even Number — Summary
 :canonical_id: Book I, Ch. 10
 :original_id: D'Ooge pp. 198–201 · Hoche pp. 21–25
 :folio: introductio_arithmetica:0214
+:folios: introductio_arithmetica:0214, introductio_arithmetica:0215, introductio_arithmetica:0216, introductio_arithmetica:0217
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
+:excerpt: The odd-times even numbers (2^m(2k+1) for m >= 2), mediating both extremes in a breadth-by-length multiplicative array uniting arithmetic and geometric laws.
 
 .. _nicomachus-summary-1-10:
 
-===============================================
 Chapter 10: The Odd-Times Even Number — Summary
 ===============================================
-
-.. folio:: introductio_arithmetica:0214
-   :page: p. 198
 
 Overview
 --------
