@@ -1,7 +1,7 @@
 :order: 20
 :layout: book
-:breadcrumb_title: Ch. 20: The Superpartient
-:title: Chapter 20: Third Species of Inequality: The Superpartient
+:breadcrumb_title: Chapter XX
+:title: Book I, Chapter XX
 :canonical_id: Book I, Ch. 20
 :original_id: D'Ooge p. 220 · Hoche pp. 55–56
 :folio: introductio_arithmetica:0236
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-20:
 
-Chapter 20: Third Species of Inequality: The Superpartient
-==========================================================
+Chapter XX
+==========
 
 **1.** It is the :g:`superpartient <five-species-ratios:SP3>` (:term:`epimeres <epimeres>`) relation when a number contains within itself the whole of the number compared and in addition more than one part of it; and ‘more than one’ starts with 2 and goes on to all the numbers in succession. Thus the root-form of the superpartient is naturally the one which has in addition to the whole two parts of the number compared, and as a species will be called superbipartient; after this the one with three parts besides the whole will be called supertripartient as a species; then comes the superquadripartient, the superquintipartient, and so forth.
 

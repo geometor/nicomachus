@@ -1,8 +1,8 @@
 :order: 18
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 18: Same and Other in Numbers (Greek)
-:title: Chapter 18: Pythagorean Dualities of Same (Odd/Square) & Other (Even/Oblong) — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιηʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιηʹ
 :canonical_id: Book II, Ch. 18
 :original_id: Hoche pp. 112–114
 :folio: hoche_1866:0130
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-18:
 
-Chapter 18: Pythagorean Dualities of Same (Odd/Square) & Other (Even/Oblong) — Greek (Hoche 1866)
-=================================================================================================
+Κεφάλαιον ιηʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 18 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιηʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

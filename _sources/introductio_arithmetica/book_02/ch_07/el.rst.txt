@@ -1,8 +1,8 @@
 :order: 7
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 7: Point, Line & Primordial Triangle (Greek)
-:title: Chapter 7: Point, Line, Surface, and the Triangle as Element of Polygons — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ζʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ζʹ
 :canonical_id: Book II, Ch. 7
 :original_id: Hoche pp. 86–87
 :folio: hoche_1866:0104
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-7:
 
-Chapter 7: Point, Line, Surface, and the Triangle as Element of Polygons — Greek (Hoche 1866)
-=============================================================================================
+Κεφάλαιον ζʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 7 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ζʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

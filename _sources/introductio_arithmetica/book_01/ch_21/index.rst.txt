@@ -1,7 +1,7 @@
 :order: 21
 :layout: book
-:breadcrumb_title: Ch. 21: Generation of Superpartients & Compound Species
-:title: Chapter 21: Generation of Superpartients & Overview of Compound Species
+:breadcrumb_title: Chapter XXI
+:title: Book I, Chapter XXI
 :canonical_id: Book I, Ch. 21
 :original_id: D'Ooge pp. 221–222 · Hoche pp. 56–59
 :folio: introductio_arithmetica:0237
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-21:
 
-Chapter 21: Generation of Superpartients & Overview of Compound Species
-=======================================================================
+Chapter XXI
+===========
 
 .. picture:: 0237.g1.svg
    :alt: Calibrated vector diagram for 0237.g1

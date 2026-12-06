@@ -1,8 +1,8 @@
 :order: 16
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 16: Perfect Numbers (Greek)
-:title: Chapter 16: Perfect Numbers & Their Method of Generation — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιϛʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιϛʹ
 :canonical_id: Book I, Ch. 16
 :original_id: Hoche pp. 39–44
 :folio: hoche_1866:0057
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-16:
 
-Chapter 16: Perfect Numbers & Their Method of Generation — Greek (Hoche 1866)
-=============================================================================
+Κεφάλαιον ιϛʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 16 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιϛʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

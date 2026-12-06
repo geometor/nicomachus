@@ -1,8 +1,8 @@
 :order: 29
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 29: The Most Perfect Proportion (Greek)
-:title: Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12) — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κθʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κθʹ
 :canonical_id: Book II, Ch. 29
 :original_id: Hoche pp. 144–147
 :folio: hoche_1866:0162
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-29:
 
-Chapter 29: The Most Perfect Proportion (6 : 8 :: 9 : 12) — Greek (Hoche 1866)
-==============================================================================
+Κεφάλαιον κθʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 29 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κθʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

@@ -1,8 +1,8 @@
 :order: 9
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 9: Square Numbers (Summary)
-:title: Chapter 9: Square Numbers and Odd-Number Gnomons — Summary
+:breadcrumb_title: Chapter IX (Summary)
+:title: Book II, Chapter IX — Summary
 :canonical_id: Book II, Ch. 9
 :original_id: D'Ooge pp. 242–243 · Hoche pp. 90–91
 :folio: introductio_arithmetica:0258
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-9:
 
-Chapter 9: Square Numbers and Odd-Number Gnomons — Summary
-==========================================================
+Book II, Chapter IX — Summary
+=============================
+
+.. rubric:: Square Numbers and Odd-Number Gnomons
 
 Overview
 --------

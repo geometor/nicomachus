@@ -1,8 +1,8 @@
 :order: 11
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 11: Hexagonal & Higher Polygons (Greek)
-:title: Chapter 11: Hexagonal, Heptagonal, and Higher Polygonal Numbers — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιαʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιαʹ
 :canonical_id: Book II, Ch. 11
 :original_id: Hoche pp. 94–95
 :folio: hoche_1866:0112
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-11:
 
-Chapter 11: Hexagonal, Heptagonal, and Higher Polygonal Numbers — Greek (Hoche 1866)
-====================================================================================
+Κεφάλαιον ιαʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 11 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιαʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

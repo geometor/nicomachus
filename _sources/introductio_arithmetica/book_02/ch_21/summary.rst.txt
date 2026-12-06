@@ -1,8 +1,8 @@
 :order: 21
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 21: Proportion & Ratio (Summary)
-:title: Chapter 21: Nature of Proportion, Ratio, Continuous & Disjunct Forms — Summary
+:breadcrumb_title: Chapter XXI (Summary)
+:title: Book II, Chapter XXI — Summary
 :canonical_id: Book II, Ch. 21
 :original_id: D'Ooge pp. 264–266 · Hoche pp. 119–122
 :folio: introductio_arithmetica:0280
@@ -14,8 +14,10 @@
 .. _sec_02_ten_means_cube_harmony-summary:
 .. _nicomachus-summary-2-21:
 
-Chapter 21: Nature of Proportion, Ratio, Continuous & Disjunct Forms — Summary
-==============================================================================
+Book II, Chapter XXI — Summary
+==============================
+
+.. rubric:: Nature of Proportion, Ratio, Continuous & Disjunct Forms
 
 Overview
 --------

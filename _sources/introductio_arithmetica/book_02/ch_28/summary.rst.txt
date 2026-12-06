@@ -1,8 +1,8 @@
 :order: 28
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 28: The Seven Additional Means (Summary)
-:title: Chapter 28: The Seven Additional Means Completing the Ten Proportions — Summary
+:breadcrumb_title: Chapter XXVIII (Summary)
+:title: Book II, Chapter XXVIII — Summary
 :canonical_id: Book II, Ch. 28
 :original_id: D'Ooge pp. 281–284 · Hoche pp. 140–144
 :folio: introductio_arithmetica:0297
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-28:
 
-Chapter 28: The Seven Additional Means Completing the Ten Proportions — Summary
-===============================================================================
+Book II, Chapter XXVIII — Summary
+=================================
+
+.. rubric:: The Seven Additional Means Completing the Ten Proportions
 
 Overview
 --------

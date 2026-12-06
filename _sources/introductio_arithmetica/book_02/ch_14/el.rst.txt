@@ -1,8 +1,8 @@
 :order: 14
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 14: Truncated Pyramids (Greek)
-:title: Chapter 14: Truncated, Bi-Truncated & Tri-Truncated Pyramids — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιδʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιδʹ
 :canonical_id: Book II, Ch. 14
 :original_id: Hoche pp. 102–104
 :folio: hoche_1866:0120
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-14:
 
-Chapter 14: Truncated, Bi-Truncated & Tri-Truncated Pyramids — Greek (Hoche 1866)
-=================================================================================
+Κεφάλαιον ιδʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 14 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιδʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

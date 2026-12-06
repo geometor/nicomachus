@@ -1,7 +1,7 @@
 :order: 15
 :layout: book
-:breadcrumb_title: Ch. 15: Cubes & Solid Numbers
-:title: Chapter 15: Cubes, Beams, Bricks, Wedges & Scalene Solids
+:breadcrumb_title: Chapter XV
+:title: Book II, Chapter XV
 :canonical_id: Book II, Ch. 15
 :original_id: D'Ooge pp. 252–254 · Hoche pp. 105–106
 :folio: introductio_arithmetica:0268
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-2-15:
 
-Chapter 15: Cubes, Beams, Bricks, Wedges & Scalene Solids
-=========================================================
+Chapter XV
+==========
 
 **1.** Such is the generation, progression, growth, and nature of the equilateral pyramidal solids, having for their seed and root the polygonal numbers themselves and their orderly stacking. Yet there exists another orderly family of solids of a different kind—those named *cubes*, *beams*, *bricks*, *wedges*, *spherical* numbers, and *parallelepipeds*—whose order of progression runs as follows.
 

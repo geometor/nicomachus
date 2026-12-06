@@ -1,8 +1,8 @@
 :order: 16
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 16: Scalene & Parallelepiped Solids (Summary)
-:title: Chapter 16: Scalene Solids, Wedges, Altars & Parallelepipeds — Summary
+:breadcrumb_title: Chapter XVI (Summary)
+:title: Book II, Chapter XVI — Summary
 :canonical_id: Book II, Ch. 16
 :original_id: D'Ooge pp. 254–255 · Hoche pp. 106–108
 :folio: introductio_arithmetica:0270
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-16:
 
-Chapter 16: Scalene Solids, Wedges, Altars & Parallelepipeds — Summary
-======================================================================
+Book II, Chapter XVI — Summary
+==============================
+
+.. rubric:: Scalene Solids, Wedges, Altars & Parallelepipeds
 
 Overview
 --------

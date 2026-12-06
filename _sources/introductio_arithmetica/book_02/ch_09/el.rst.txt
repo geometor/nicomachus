@@ -1,8 +1,8 @@
 :order: 9
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 9: Square Numbers (Greek)
-:title: Chapter 9: Square Numbers and Odd-Number Gnomons — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον θʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον θʹ
 :canonical_id: Book II, Ch. 9
 :original_id: Hoche pp. 90–91
 :folio: hoche_1866:0108
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-9:
 
-Chapter 9: Square Numbers and Odd-Number Gnomons — Greek (Hoche 1866)
-=====================================================================
+Κεφάλαιον θʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 9 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον θʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

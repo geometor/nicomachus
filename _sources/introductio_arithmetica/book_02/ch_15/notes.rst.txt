@@ -1,8 +1,8 @@
 :order: 15
 :layout: book
 :type: notes
-:breadcrumb_title: Ch. 15: Cubes & Solid Numbers (Notes)
-:title: Chapter 15: Cubes, Beams, Bricks, Wedges & Scalene Solids — Notes
+:breadcrumb_title: Chapter XV (Notes)
+:title: Book II, Chapter XV — Notes
 :canonical_id: Book II, Ch. 15
 :original_id: D'Ooge pp. 252–254 · Hoche pp. 105–106
 :folio: introductio_arithmetica:0268
@@ -12,8 +12,10 @@
 
 .. _nicomachus-notes-2-15:
 
-Chapter 15: Cubes, Beams, Bricks, Wedges & Scalene Solids — Notes
-=================================================================
+Book II, Chapter XV — Notes
+===========================
+
+.. rubric:: Cubes, Beams, Bricks, Wedges & Scalene Solids
 
 Archival Witnesses & Apparatus
 ------------------------------
@@ -28,42 +30,8 @@ Mathematical & Textual Notes
 * **Euler Characteristic of the Cube**: Nicomachus's explicit tally—:math:`F = 6` faces, :math:`E = 12` edges, :math:`V = 8` solid angles—anticipates the combinatorial invariants of the cube (:math:`V - E + F = 2`) and lays the groundwork for the harmonic reading of the cube in II.29 (:math:`6 : 8 :: 9 : 12`, where :math:`6, 8, 12` are the faces, vertices, and edges).
 * **Chapter Structure**: Notice that beams, bricks, wedges, sphericals, and parallelepipeds are announced in II.15.1 and systematically defined across Chapters 16–17.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary witnesses: Richard Hoche (ed.), *Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II* (Leipzig: B. G. Teubner, 1866; Internet Archive `introductionisar00nicouoft <https://archive.org/details/introductionisar00nicouoft>`__) and Martin Luther D'Ooge (trans.), *Nicomachus of Gerasa: Introduction to Arithmetic* (New York: Macmillan / University of Michigan Studies, Vol. XVI, 1926; Internet Archive `NicomachusIntroToArithmetic <https://archive.org/details/NicomachusIntroToArithmetic>`__).
+   **Archival Provenance (D'Ooge 1926):** Folios ``0268``–``0270`` (pp. 252–254) · `D'Ooge 1926 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/introductio_arithmetica/folios>`__ · `Edit this unit <https://github.com/geometor/nicomachus/tree/main/docsrc/introductio_arithmetica/book_02/ch_15>`__ · `Internet Archive (D'Ooge 1926) <https://archive.org/details/NicomachusIntroToArithmetic/page/n267/mode/1up>`__.
 
-.. list-table::
-   :header-rows: 1
-   :widths: 16 10 10 20 44
-
-   * - Witness
-     - Folio
-     - Page
-     - Internet Archive
-     - GitHub Witness Assets
-   * - D'Ooge 1926
-     - ``0268``
-     - 252
-     - `leaf n267 <https://archive.org/details/NicomachusIntroToArithmetic/page/n267/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0268.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0268.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0268.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0268.json>`__
-   * - D'Ooge 1926
-     - ``0269``
-     - 253
-     - `leaf n268 <https://archive.org/details/NicomachusIntroToArithmetic/page/n268/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0269.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0269.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0269.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0269.json>`__
-   * - D'Ooge 1926
-     - ``0270``
-     - 254
-     - `leaf n269 <https://archive.org/details/NicomachusIntroToArithmetic/page/n269/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0270.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0270.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0270.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0270.json>`__
-   * - Hoche 1866
-     - ``0123``
-     - 105
-     - `leaf n122 <https://archive.org/details/introductionisar00nicouoft/page/n122/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0123.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0123.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0123.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0123.json>`__
-   * - Hoche 1866
-     - ``0124``
-     - 106
-     - `leaf n123 <https://archive.org/details/introductionisar00nicouoft/page/n123/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0124.png>`__ · `Transcription (.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0124.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0124.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0124.json>`__
+   **Archival Provenance (Hoche 1866):** Folios ``0123``–``0124`` (pp. 105–106) · `Hoche 1866 witness on GitHub <https://github.com/geometor/nicomachus/tree/main/resources/hoche_1866/folios>`__ · `Internet Archive (Hoche 1866) <https://archive.org/details/introductionisar00nicouoft/page/n122/mode/1up>`__.

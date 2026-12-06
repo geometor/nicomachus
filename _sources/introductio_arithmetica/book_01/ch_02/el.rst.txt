@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 2: Eternal Being, Magnitude & Multitude (Greek)
-:title: Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον βʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον βʹ
 :canonical_id: Book I, Ch. 2
 :original_id: Hoche pp. 3–5
 :folio: hoche_1866:0021
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-2:
 
-Chapter 2: Eternal Being vs. Bodily Flux; Magnitude & Multitude — Greek (Hoche 1866)
-====================================================================================
+Κεφάλαιον βʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 2 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον βʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

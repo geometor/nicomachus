@@ -1,8 +1,8 @@
 :order: 21
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 21: Proportion & Ratio (Greek)
-:title: Chapter 21: Nature of Proportion, Ratio, Continuous & Disjunct Forms — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον καʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον καʹ
 :canonical_id: Book II, Ch. 21
 :original_id: Hoche pp. 119–122
 :folio: hoche_1866:0137
@@ -14,10 +14,10 @@
 .. _sec_02_ten_means_cube_harmony-el:
 .. _nicomachus-el-2-21:
 
-Chapter 21: Nature of Proportion, Ratio, Continuous & Disjunct Forms — Greek (Hoche 1866)
-=========================================================================================
+Κεφάλαιον καʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 21 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον καʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

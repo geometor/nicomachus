@@ -1,8 +1,8 @@
 :order: 15
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 15: Deficient Numbers (Summary)
-:title: Chapter 15: Deficient Numbers — Summary
+:breadcrumb_title: Chapter XV (Summary)
+:title: Book I, Chapter XV — Summary
 :canonical_id: Book I, Ch. 15
 :original_id: D'Ooge p. 208 · Hoche pp. 38–39
 :folio: introductio_arithmetica:0224
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-15:
 
-Chapter 15: Deficient Numbers — Summary
-=======================================
+Book I, Chapter XV — Summary
+============================
+
+.. rubric:: Deficient Numbers
 
 Overview
 --------

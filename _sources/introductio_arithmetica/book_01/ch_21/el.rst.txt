@@ -1,8 +1,8 @@
 :order: 21
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 21: Generation of Superpartients (Greek)
-:title: Chapter 21: Generation of Superpartients & Overview of Compound Species — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον καʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον καʹ
 :canonical_id: Book I, Ch. 21
 :original_id: Hoche pp. 56–59
 :folio: hoche_1866:0074
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-21:
 
-Chapter 21: Generation of Superpartients & Overview of Compound Species — Greek (Hoche 1866)
-============================================================================================
+Κεφάλαιον καʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 21 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον καʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

@@ -1,8 +1,8 @@
 :order: 7
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 7: Point, Line & Primordial Triangle (Summary)
-:title: Chapter 7: Point, Line, Surface, and the Triangle as Element of Polygons — Summary
+:breadcrumb_title: Chapter VII (Summary)
+:title: Book II, Chapter VII — Summary
 :canonical_id: Book II, Ch. 7
 :original_id: D'Ooge pp. 239–241 · Hoche pp. 86–87
 :folio: introductio_arithmetica:0255
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-7:
 
-Chapter 7: Point, Line, Surface, and the Triangle as Element of Polygons — Summary
-==================================================================================
+Book II, Chapter VII — Summary
+==============================
+
+.. rubric:: Point, Line, Surface, and the Triangle as Element of Polygons
 
 Overview
 --------

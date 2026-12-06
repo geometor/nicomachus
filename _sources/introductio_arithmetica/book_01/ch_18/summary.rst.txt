@@ -1,8 +1,8 @@
 :order: 18
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 18: The Multiple (Summary)
-:title: Chapter 18: First Species of Inequality: The Multiple — Summary
+:breadcrumb_title: Chapter XVIII (Summary)
+:title: Book I, Chapter XVIII — Summary
 :canonical_id: Book I, Ch. 18
 :original_id: D'Ooge pp. 214–215 · Hoche pp. 46–48
 :folio: introductio_arithmetica:0230
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-18:
 
-Chapter 18: First Species of Inequality: The Multiple — Summary
-===============================================================
+Book I, Chapter XVIII — Summary
+===============================
+
+.. rubric:: First Species of Inequality: The Multiple
 
 Overview
 --------

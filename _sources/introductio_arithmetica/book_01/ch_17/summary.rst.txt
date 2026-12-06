@@ -1,8 +1,8 @@
 :order: 17
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 17: Relative Quantity & Equality (Summary)
-:title: Chapter 17: Relative Quantity, Equality & the Five Species of Inequality — Summary
+:breadcrumb_title: Chapter XVII (Summary)
+:title: Book I, Chapter XVII — Summary
 :canonical_id: Book I, Ch. 17
 :original_id: D'Ooge pp. 212–213 · Hoche pp. 44–46
 :folio: introductio_arithmetica:0228
@@ -14,8 +14,10 @@
 .. _sec_02_inequality_equality_tree-summary:
 .. _nicomachus-summary-1-17:
 
-Chapter 17: Relative Quantity, Equality & the Five Species of Inequality — Summary
-==================================================================================
+Book I, Chapter XVII — Summary
+==============================
+
+.. rubric:: Relative Quantity, Equality & the Five Species of Inequality
 
 Overview
 --------

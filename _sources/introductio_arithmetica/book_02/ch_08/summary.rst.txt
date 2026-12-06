@@ -1,8 +1,8 @@
 :order: 8
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 8: Triangular Numbers (Summary)
-:title: Chapter 8: Triangular Numbers and Natural-Number Gnomons — Summary
+:breadcrumb_title: Chapter VIII (Summary)
+:title: Book II, Chapter VIII — Summary
 :canonical_id: Book II, Ch. 8
 :original_id: D'Ooge pp. 241–242 · Hoche pp. 87–89
 :folio: introductio_arithmetica:0257
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-8:
 
-Chapter 8: Triangular Numbers and Natural-Number Gnomons — Summary
-==================================================================
+Book II, Chapter VIII — Summary
+===============================
+
+.. rubric:: Triangular Numbers and Natural-Number Gnomons
 
 Overview
 --------

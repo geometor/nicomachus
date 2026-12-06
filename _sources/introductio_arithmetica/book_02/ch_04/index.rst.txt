@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
-:breadcrumb_title: Ch. 4: Triple Diagram & Natural Priority
-:title: Chapter 4: Triple Ratio Diagram and Natural Order of Multiples
+:breadcrumb_title: Chapter IV
+:title: Book II, Chapter IV
 :canonical_id: Book II, Ch. 4
 :original_id: D'Ooge pp. 233–234 · Hoche pp. 78–79
 :folio: introductio_arithmetica:0249
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-4:
 
-Chapter 4: Triple Ratio Diagram and Natural Order of Multiples
-==============================================================
+Chapter IV
+==========
 
 .. picture:: 0249.g2.svg
    :alt: Calibrated vector diagram for 0249.g2

@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
-:breadcrumb_title: Ch. 8: Triangular Numbers
-:title: Chapter 8: Triangular Numbers and Natural-Number Gnomons
+:breadcrumb_title: Chapter VIII
+:title: Book II, Chapter VIII
 :canonical_id: Book II, Ch. 8
 :original_id: D'Ooge pp. 241–242 · Hoche pp. 87–89
 :folio: introductio_arithmetica:0257
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-8:
 
-Chapter 8: Triangular Numbers and Natural-Number Gnomons
-========================================================
+Chapter VIII
+============
 
 .. picture:: /_static/figures/polygonal-alpha-gnomons.svg
    :alt: Polygonal Numbers Built by Alpha-Pebble Gnomons and Decomposed into Triangles

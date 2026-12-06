@@ -1,7 +1,7 @@
 :order: 20
 :layout: book
-:breadcrumb_title: Ch. 20: Cubes from Odd Blocks
-:title: Chapter 20: Generation of Cubes from Consecutive Odd Blocks
+:breadcrumb_title: Chapter XX
+:title: Book II, Chapter XX
 :canonical_id: Book II, Ch. 20
 :original_id: D'Ooge pp. 261–263 · Hoche pp. 117–119
 :folio: introductio_arithmetica:0277
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-20:
 
-Chapter 20: Generation of Cubes from Consecutive Odd Blocks
-===========================================================
+Chapter XX
+==========
 
 .. picture:: /_static/figures/nicomachus-sum-of-cubes.svg
    :alt: Nicomachus's Sum-of-Cubes Theorem and Gnomonic Square Proof

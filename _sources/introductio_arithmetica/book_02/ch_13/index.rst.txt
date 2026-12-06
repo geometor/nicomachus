@@ -1,7 +1,7 @@
 :order: 13
 :layout: book
-:breadcrumb_title: Ch. 13: Pyramidal Numbers
-:title: Chapter 13: Solid Pyramidal Numbers on Polygonal Bases
+:breadcrumb_title: Chapter XIII
+:title: Book II, Chapter XIII
 :canonical_id: Book II, Ch. 13
 :original_id: D'Ooge pp. 248–250 · Hoche pp. 99–102
 :folio: introductio_arithmetica:0264
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-2-13:
 
-Chapter 13: Solid Pyramidal Numbers on Polygonal Bases
-======================================================
+Chapter XIII
+============
 
 **1.** From here it is already easy to perceive what a solid number is and how such a number advances with equal sides. For any number that, beyond the two dimensions observed in plane diagramming—length and breadth—has taken on a third dimension, which some call depth, others thickness, and still others height, is a solid number, extended in three directions and possessing length, depth, and breadth within itself.
 

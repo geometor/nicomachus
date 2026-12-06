@@ -1,8 +1,8 @@
 :order: 10
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 10: Odd-Times Even Numbers (Summary)
-:title: Chapter 10: The Odd-Times Even Number — Summary
+:breadcrumb_title: Chapter X (Summary)
+:title: Book I, Chapter X — Summary
 :canonical_id: Book I, Ch. 10
 :original_id: D'Ooge pp. 198–201 · Hoche pp. 21–25
 :folio: introductio_arithmetica:0214
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-10:
 
-Chapter 10: The Odd-Times Even Number — Summary
-===============================================
+Book I, Chapter X — Summary
+===========================
+
+.. rubric:: The Odd-Times Even Number
 
 Overview
 --------

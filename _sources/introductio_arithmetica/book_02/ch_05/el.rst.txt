@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 5: Composition of Multiples & Superparticulars (Greek)
-:title: Chapter 5: Composition and Resolution of Multiples from Superparticulars — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον εʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον εʹ
 :canonical_id: Book II, Ch. 5
 :original_id: Hoche pp. 80–82
 :folio: hoche_1866:0098
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-5:
 
-Chapter 5: Composition and Resolution of Multiples from Superparticulars — Greek (Hoche 1866)
-=============================================================================================
+Κεφάλαιον εʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 5 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον εʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

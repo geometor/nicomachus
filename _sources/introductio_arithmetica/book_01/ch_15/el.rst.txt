@@ -1,8 +1,8 @@
 :order: 15
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 15: Deficient Numbers (Greek)
-:title: Chapter 15: Deficient Numbers — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιεʹ
+:title: Βιβλίον Αʹ, Κεφάλαιον ιεʹ
 :canonical_id: Book I, Ch. 15
 :original_id: Hoche pp. 38–39
 :folio: hoche_1866:0056
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-1-15:
 
-Chapter 15: Deficient Numbers — Greek (Hoche 1866)
-==================================================
+Κεφάλαιον ιεʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book I, Ch. 15 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Αʹ, Κεφάλαιον ιεʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

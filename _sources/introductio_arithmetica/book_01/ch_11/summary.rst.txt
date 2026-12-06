@@ -1,8 +1,8 @@
 :order: 11
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 11: Prime & Incomposite Numbers (Summary)
-:title: Chapter 11: Prime and Incomposite Numbers — Summary
+:breadcrumb_title: Chapter XI (Summary)
+:title: Book I, Chapter XI — Summary
 :canonical_id: Book I, Ch. 11
 :original_id: D'Ooge pp. 201–202 · Hoche pp. 25–27
 :folio: introductio_arithmetica:0217
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-11:
 
-Chapter 11: Prime and Incomposite Numbers — Summary
-===================================================
+Book I, Chapter XI — Summary
+============================
+
+.. rubric:: Prime and Incomposite Numbers
 
 Overview
 --------

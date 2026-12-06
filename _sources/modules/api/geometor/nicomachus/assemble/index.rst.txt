@@ -25,8 +25,9 @@ geometor.nicomachus.assemble
        and cross-folio Greek hyphen/paragraph healing
      - ``summary.rst``: analytical summary compiled from ``summaries/book_XX/ch_YY.rst``
      - ``notes.rst``: scholarly commentary compiled from ``notes/book_XX/ch_YY.rst`` plus a
-       deterministic **Archival Folio Provenance** table linking both D'Ooge 1926 and Hoche 1866
-       witness scans and transcriptions on Internet Archive and GitHub
+       compact zero-table ``.. container:: provenance-colophon`` (generated via
+       ``photon_platform.publish.folio_assemble.render_provenance_colophon``) linking both
+       D'Ooge 1926 and Hoche 1866 witness assets on GitHub and Internet Archive
    - Calibrated ``.euclid-graphic`` ``<NNNN>.g<k>.svg`` diagrams synced from both folio layers
      (pruning superseded routine diagram ``.g<k>.png`` bitmaps from ``docsrc/`` while keeping
      archival scan crops intact under ``resources/``)
@@ -47,6 +48,8 @@ Attributes
    geometor.nicomachus.assemble.HOCHE_EDITION_SLUG
    geometor.nicomachus.assemble.BOOK_DOCSRC
    geometor.nicomachus.assemble.UNIT_TRACKS
+   geometor.nicomachus.assemble.ROMAN_NUMERALS
+   geometor.nicomachus.assemble.GREEK_NUMERALS
 
 
 Functions
@@ -80,6 +83,16 @@ Module Contents
 
 .. py:data:: UNIT_TRACKS
    :value: 'English: index | Greek: el | Summary: summary | Notes: notes'
+
+
+.. py:data:: ROMAN_NUMERALS
+   :type:  tuple[str, ...]
+   :value: ('', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV',...
+
+
+.. py:data:: GREEK_NUMERALS
+   :type:  tuple[str, ...]
+   :value: ('', 'αʹ', 'βʹ', 'γʹ', 'δʹ', 'εʹ', 'ϛʹ', 'ζʹ', 'ηʹ', 'θʹ', 'ιʹ', 'ιαʹ', 'ιβʹ', 'ιγʹ', 'ιδʹ',...
 
 
 .. py:function:: default_repo_root() -> pathlib.Path

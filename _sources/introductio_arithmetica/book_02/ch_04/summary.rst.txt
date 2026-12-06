@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 4: Triple Diagram & Natural Priority (Summary)
-:title: Chapter 4: Triple Ratio Diagram and Natural Order of Multiples — Summary
+:breadcrumb_title: Chapter IV (Summary)
+:title: Book II, Chapter IV — Summary
 :canonical_id: Book II, Ch. 4
 :original_id: D'Ooge pp. 233–234 · Hoche pp. 78–79
 :folio: introductio_arithmetica:0249
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-4:
 
-Chapter 4: Triple Ratio Diagram and Natural Order of Multiples — Summary
-========================================================================
+Book II, Chapter IV — Summary
+=============================
+
+.. rubric:: Triple Ratio Diagram and Natural Order of Multiples
 
 Overview
 --------

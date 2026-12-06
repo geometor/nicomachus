@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 4: Priority of Arithmetic (Summary)
-:title: Chapter 4: Ontological Priority of Arithmetic via Co-Removal — Summary
+:breadcrumb_title: Chapter IV (Summary)
+:title: Book I, Chapter IV — Summary
 :canonical_id: Book I, Ch. 4
 :original_id: D'Ooge pp. 187–188 · Hoche pp. 9–10
 :folio: introductio_arithmetica:0203
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-4:
 
-Chapter 4: Ontological Priority of Arithmetic via Co-Removal — Summary
-======================================================================
+Book I, Chapter IV — Summary
+============================
+
+.. rubric:: Ontological Priority of Arithmetic via Co-Removal
 
 Overview
 --------

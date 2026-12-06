@@ -1,8 +1,8 @@
 :order: 15
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 15: Cubes & Solid Numbers (Summary)
-:title: Chapter 15: Cubes, Beams, Bricks, Wedges & Scalene Solids — Summary
+:breadcrumb_title: Chapter XV (Summary)
+:title: Book II, Chapter XV — Summary
 :canonical_id: Book II, Ch. 15
 :original_id: D'Ooge pp. 252–254 · Hoche pp. 105–106
 :folio: introductio_arithmetica:0268
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-2-15:
 
-Chapter 15: Cubes, Beams, Bricks, Wedges & Scalene Solids — Summary
-===================================================================
+Book II, Chapter XV — Summary
+=============================
+
+.. rubric:: Cubes, Beams, Bricks, Wedges & Scalene Solids
 
 Overview
 --------

@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
-:breadcrumb_title: Ch. 5: Arithmetic Prior to Music & Astronomy
-:title: Chapter 5: Arithmetic Prior to Music & Astronomy
+:breadcrumb_title: Chapter V
+:title: Book I, Chapter V
 :canonical_id: Book I, Ch. 5
 :original_id: D'Ooge pp. 188–189 · Hoche pp. 10–11
 :folio: introductio_arithmetica:0204
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-5:
 
-Chapter 5: Arithmetic Prior to Music & Astronomy
-================================================
+Chapter V
+=========
 
 **1.** And once more is this true in the case of :g:`music <quadrivium-tetrad:MUSIC>`; not only because the absolute is prior to the relative, as ‘great’ to ‘greater’ and ‘rich’ to ‘richer’ and ‘man’ to ‘father,’ but also because the musical harmonies, diatessaron, diapente, and diapason, are named for numbers; similarly all of their harmonic ratios are arithmetical ones, for the diatessaron is the ratio of :math:`4 : 3`, the diapente that of :math:`3 : 2`, and the diapason the double ratio; and the most perfect, the di-diapason, is the quadruple ratio.
 

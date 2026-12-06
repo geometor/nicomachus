@@ -7,14 +7,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Book I, Ch. 13: Chapter 13: Relatively Prime Numbers &amp; the Sieve of Eratosthenes — Greek (Hoche 1866) — Introduction to Arithmetic • GEOMETOR</title>
+  <title>Book I, Ch. 13: Κεφάλαιον ιγʹ — Introduction to Arithmetic • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/nicomachus/introductio_arithmetica/book_01/ch_13/el.html" />
   <meta name="description" content="Relatively prime odd numbers, Eratosthenes’s Odd Sieve (Koskinon) separating primes from composites, and Euclid’s mutual subtraction (antaphairesis) test." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Book I, Ch. 13: Chapter 13: Relatively Prime Numbers &amp; the Sieve of Eratosthenes — Greek (Hoche 1866) — Introduction to Arithmetic • GEOMETOR" />
+  <meta property="og:title" content="Book I, Ch. 13: Κεφάλαιον ιγʹ — Introduction to Arithmetic • GEOMETOR" />
   <meta property="og:description" content="Relatively prime odd numbers, Eratosthenes’s Odd Sieve (Koskinon) separating primes from composites, and Euclid’s mutual subtraction (antaphairesis) test." />
   <meta property="og:url" content="https://geometor.github.io/nicomachus/introductio_arithmetica/book_01/ch_13/el.html" />
   <meta property="og:image" content="https://geometor.github.io/nicomachus/_static/social/introductio_arithmetica.png" />
@@ -23,7 +23,7 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="Nicomachus of Gerasa — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Book I, Ch. 13: Chapter 13: Relatively Prime Numbers &amp; the Sieve of Eratosthenes — Greek (Hoche 1866) — Introduction to Arithmetic • GEOMETOR" />
+  <meta name="twitter:title" content="Book I, Ch. 13: Κεφάλαιον ιγʹ — Introduction to Arithmetic • GEOMETOR" />
   <meta name="twitter:description" content="Relatively prime odd numbers, Eratosthenes’s Odd Sieve (Koskinon) separating primes from composites, and Euclid’s mutual subtraction (antaphairesis) test." />
   <meta name="twitter:image" content="https://geometor.github.io/nicomachus/_static/social/introductio_arithmetica.png" />
   <meta name="twitter:image:alt" content="Nicomachus of Gerasa — GEOMETOR" />
@@ -95,7 +95,7 @@
             <span class="book-crumb-sep" aria-hidden="true">/</span>
             <a class="book-crumb-link" href="../index.html">Book I</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
-            <a class="book-crumb-link" href="index.html">Ch. 13</a>
+            <a class="book-crumb-link" href="index.html">Κεφάλαιον ιγʹ</a>
           </nav>
           <div class="book-provenance-badges">
             <span class="book-badge folio-badge">Hoche pp. 28–36</span>
@@ -103,7 +103,7 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../ch_12/el.html" title="Chapter 12: Secondary and Composite Numbers">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../ch_12/el.html" title="Chapter XII">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -121,14 +121,14 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../ch_14/el.html" title="Chapter 14: Superabundant Numbers"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../ch_14/el.html" title="Chapter XIV"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <section class="level-1" id="chapter-13-relatively-prime-numbers-the-sieve-of-eratosthenes-greek-hoche-1866">
-        <span id="nicomachus-el-1-13"></span><h1>Chapter 13: Relatively Prime Numbers &amp; the Sieve of Eratosthenes — Greek (Hoche 1866)<a class="headerlink" href="#chapter-13-relatively-prime-numbers-the-sieve-of-eratosthenes-greek-hoche-1866" title="Link to this heading">¶</a></h1>
-        <p class="rubric"><em>Ἀριθμητικὴ Εἰσαγωγή</em>, Book I, Ch. 13 (ed. R. Hoche, Teubner, 1866)</p>
+        <section class="level-1" id="nicomachus-el-1-13">
+        <span id="id1"></span><h1>Κεφάλαιον ιγʹ<a class="headerlink" href="#nicomachus-el-1-13" title="Link to this heading">¶</a></h1>
+        <p class="rubric"><em>Ἀριθμητικὴ Εἰσαγωγή</em>, Βιβλίον Αʹ, Κεφάλαιον ιγʹ (ἔκδ. R. Hoche, Teubner, 1866)</p>
         <p class="greek-source">ιγ. Ἀντικειμένων δὴ ἀλλήλοις τῶν δύο τούτων εἰδῶν τοῦ περισσοῦ τρίτον ἀνὰ μέσον τι θεωρεῖται οἱονεὶ ἐξ ἀμφοτέρων εἰδοποιούμενον τὸ καθʼ αὑτὸ μὲν δεύτερον καὶ σύνθετον, πρὸς ἄλλο δὲ πρῶτον καὶ ἀσύνθετον, ὅταν ἀριθμὸς πρὸς τῷ κοινῷ μέτρῳ τῇ μονάδι ἔτι καὶ ἑτέρῳ μετρεῖταί τινι μέτρῳ καὶ διὰ τοῦτο δυνάμενος καὶ ἑτερώνυμον μέρος ἢ μέρη ἐπιδέξασθαι πρὸς τῷ παρωνύμῳ, πρὸς ἄλλον τινὰ ὁμοίως ἔχοντα ἀντεξεταζόμενος εὑρίσκεται μήτε κοινῷ μέτρῳ μετρηθῆναι δυνάμενος πρὸς ἐκεῖνον, μήτε τὸ αὐτὸ ὁμώνυμον μέρος ἔχων τῶν ἁπλῶς ἐν ἐκείνῳ· οἷον ὁ θ πρὸς τὸν κε· ἑκάτερος γὰρ καθʼ ἑαυτὸν δεύτερός ἐστι καὶ σύνθετος, πρὸς δὲ ἀλλήλους μονάδι μόνῃ κοινῷ μέτρῳ χρῶνται καὶ οὐδὲν μόριον ὁμωνυμεῖ ἐν ἀμφοτέροις, ἀλλὰ τὸ ἐν τούτῳ τρίτον οὐκ ἔστιν ἐν ἐκείνῳ οὐδὲ τὸ ἐν ἐκείνῳ πέμπτον ἐν τούτῳ εὑρίσκεται.</p>
         <p>Ἡ δὲ τούτων γένεσις ὑπὸ Ἐρατοσθένους καλεῖται κόσκινον, ἐπειδὴ ἀναπεφυρμένους τοὺς περισσοὺς λαβόντες καὶ ἀδιακρίτους ἐξ αὐτῶν τῇ τῆς γενέσεως μεθόδῳ ταύτῃ διαχωρίζομεν, ὡς διʼ ὀργάνου ἢ κοσκίνου τινὸς καὶ ἰδίᾳ μὲν τοὺς πρώτους καὶ ἀσυνθέτους, ἰδίᾳ δὲ τοὺς δευτέρους καὶ συνθέτριάδος τους, χωρὶς δὲ τοὺς μικτοὺς εὑρίσκομεν. ἔστι δὲ ὁ τρόπος τοῦ κοσκίνου τοιοῦτος· ἐκθέμενος τοὺς ἀπὸ</p>
         <figure class="photon-picture photon-svg">
@@ -400,7 +400,7 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../ch_12/el.html" title="Chapter 12: Secondary and Composite Numbers">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../ch_12/el.html" title="Chapter XII">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -410,7 +410,7 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../ch_14/el.html" title="Chapter 14: Superabundant Numbers"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../ch_14/el.html" title="Chapter XIV"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
             <span class="book-footer-folios-label">Folios</span>
@@ -507,7 +507,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../_static/documentation_options.js?v=37f418d5"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

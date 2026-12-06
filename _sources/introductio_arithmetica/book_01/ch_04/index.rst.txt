@@ -1,7 +1,7 @@
 :order: 4
 :layout: book
-:breadcrumb_title: Ch. 4: Priority of Arithmetic
-:title: Chapter 4: Ontological Priority of Arithmetic via Co-Removal
+:breadcrumb_title: Chapter IV
+:title: Book I, Chapter IV
 :canonical_id: Book I, Ch. 4
 :original_id: D'Ooge pp. 187–188 · Hoche pp. 9–10
 :folio: introductio_arithmetica:0203
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-1-4:
 
-Chapter 4: Ontological Priority of Arithmetic via Co-Removal
-============================================================
+Chapter IV
+==========
 
 **1.** Which then of these four methods must we first learn? Evidently, the one which naturally exists before them all, is superior and takes the place of origin and root and, as it were, of mother to the others.
 

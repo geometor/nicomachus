@@ -1,7 +1,7 @@
 :order: 16
 :layout: book
-:breadcrumb_title: Ch. 16: Scalene & Parallelepiped Solids
-:title: Chapter 16: Scalene Solids, Wedges, Altars & Parallelepipeds
+:breadcrumb_title: Chapter XVI
+:title: Book II, Chapter XVI
 :canonical_id: Book II, Ch. 16
 :original_id: D'Ooge pp. 254–255 · Hoche pp. 106–108
 :folio: introductio_arithmetica:0270
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-2-16:
 
-Chapter 16: Scalene Solids, Wedges, Altars & Parallelepipeds
-============================================================
+Chapter XVI
+===========
 
 **1.** Since the cube is a solid figure equal-sided throughout—in length, depth, and breadth—and equally dimensioned across the so-called six orientations, it follows directly that opposed to it stands the solid whose dimensions are nowhere equal to one another, having depth unequal to breadth, and length unequal to both of them, such as twice three times four, or twice four times eight, or thrice five times twelve, or arranged by some other inequality of this sort.
 

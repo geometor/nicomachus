@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
-:breadcrumb_title: Ch. 1: Philosophy as Love of Wisdom
-:title: Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality
+:breadcrumb_title: Chapter I
+:title: Book I, Chapter I
 :canonical_id: Book I, Ch. 1
 :original_id: D'Ooge pp. 181–182 · Hoche pp. 1–3
 :folio: introductio_arithmetica:0197
@@ -16,8 +16,8 @@
 .. _sec_01_philosophy_quadrivium_primes-en:
 .. _nicomachus-en-1-1:
 
-Chapter 1: Philosophy as Love of Wisdom & Immaterial Reality
-============================================================
+Chapter I
+=========
 
 **1.** The ancients, who under the leadership of :person:`Pythagoras <pythagoras>` first made science systematic, defined :term:`philosophy <philosophia>` as the love of wisdom. Indeed the name itself means this, and before Pythagoras all who had knowledge were called “wise” indiscriminately—a carpenter, for example, a cobbler, a helmsman, and in a word anyone who was versed in any art or handicraft. Pythagoras, however, restricting the title so as to apply to the knowledge and comprehension of reality, and calling the knowledge of the truth in this the only wisdom, naturally designated the desire and pursuit of this knowledge philosophy, as being desire for wisdom.
 

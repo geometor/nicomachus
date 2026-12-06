@@ -1,7 +1,7 @@
 :order: 25
 :layout: book
-:breadcrumb_title: Ch. 25: The Harmonic Proportion
-:title: Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law
+:breadcrumb_title: Chapter XXV
+:title: Book II, Chapter XXV
 :canonical_id: Book II, Ch. 25
 :original_id: D'Ooge pp. 274–276 · Hoche pp. 131–133
 :folio: introductio_arithmetica:0290
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-25:
 
-Chapter 25: The Harmonic Proportion (Subcontrary) & Extreme-Product Law
-=======================================================================
+Chapter XXV
+===========
 
 **1.** The mean ranked third in order is called the :term:`harmonic <harmonike>`. It occurs among three terms when the middle term stands toward the extremes neither in the same ratio—being consequent to the one and antecedent to the other, as in the geometric—nor with equal intervals and differing ratios, as in the arithmetic. Rather, it occurs when, as the greatest term stands to the least, so stands the difference between the greatest and the middle term to the difference between the middle term and the least—for example, :math:`3, 4, 6`, or again :math:`2, 3, 6`. For :math:`6` exceeds :math:`4` by a third of itself—since :math:`2` is one-third of :math:`6`—and :math:`3` falls short of :math:`4` by a third of itself, for unity is one-third of :math:`3`. In the former example the extremes lie in double ratio, and their differences from the mean stand again to each other in the same double ratio; in the second example each stands in triple ratio.
 

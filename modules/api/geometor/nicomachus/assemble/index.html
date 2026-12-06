@@ -119,8 +119,9 @@
         and cross-folio Greek hyphen/paragraph healing</p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">summary.rst</span></code>: analytical summary compiled from <code class="docutils literal notranslate"><span class="pre">summaries/book_XX/ch_YY.rst</span></code></p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>: scholarly commentary compiled from <code class="docutils literal notranslate"><span class="pre">notes/book_XX/ch_YY.rst</span></code> plus a
-        deterministic <strong>Archival Folio Provenance</strong> table linking both D’Ooge 1926 and Hoche 1866
-        witness scans and transcriptions on Internet Archive and GitHub</p></li>
+        compact zero-table <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">container::</span> <span class="pre">provenance-colophon</span></code> (generated via
+        <code class="docutils literal notranslate"><span class="pre">photon_platform.publish.folio_assemble.render_provenance_colophon</span></code>) linking both
+        D’Ooge 1926 and Hoche 1866 witness assets on GitHub and Internet Archive</p></li>
         </ul>
         </li>
         <li><p>Calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.g&lt;k&gt;.svg</span></code> diagrams synced from both folio layers
@@ -146,6 +147,12 @@
         <td><p></p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.nicomachus.assemble.UNIT_TRACKS" title="geometor.nicomachus.assemble.UNIT_TRACKS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">UNIT_TRACKS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.nicomachus.assemble.ROMAN_NUMERALS" title="geometor.nicomachus.assemble.ROMAN_NUMERALS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ROMAN_NUMERALS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.nicomachus.assemble.GREEK_NUMERALS" title="geometor.nicomachus.assemble.GREEK_NUMERALS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GREEK_NUMERALS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
         </tbody>
@@ -199,6 +206,16 @@
         <dl class="py data">
         <dt class="sig sig-object py" id="geometor.nicomachus.assemble.UNIT_TRACKS">
         <span class="sig-prename descclassname"><span class="pre">geometor.nicomachus.assemble.</span></span><span class="sig-name descname"><span class="pre">UNIT_TRACKS</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'English:</span> <span class="pre">index</span> <span class="pre">|</span> <span class="pre">Greek:</span> <span class="pre">el</span> <span class="pre">|</span> <span class="pre">Summary:</span> <span class="pre">summary</span> <span class="pre">|</span> <span class="pre">Notes:</span> <span class="pre">notes'</span></span><a class="headerlink" href="#geometor.nicomachus.assemble.UNIT_TRACKS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.nicomachus.assemble.ROMAN_NUMERALS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.nicomachus.assemble.</span></span><span class="sig-name descname"><span class="pre">ROMAN_NUMERALS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('',</span> <span class="pre">'I',</span> <span class="pre">'II',</span> <span class="pre">'III',</span> <span class="pre">'IV',</span> <span class="pre">'V',</span> <span class="pre">'VI',</span> <span class="pre">'VII',</span> <span class="pre">'VIII',</span> <span class="pre">'IX',</span> <span class="pre">'X',</span> <span class="pre">'XI',</span> <span class="pre">'XII',</span> <span class="pre">'XIII',</span> <span class="pre">'XIV',...</span></span><a class="headerlink" href="#geometor.nicomachus.assemble.ROMAN_NUMERALS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.nicomachus.assemble.GREEK_NUMERALS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.nicomachus.assemble.</span></span><span class="sig-name descname"><span class="pre">GREEK_NUMERALS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('',</span> <span class="pre">'αʹ',</span> <span class="pre">'βʹ',</span> <span class="pre">'γʹ',</span> <span class="pre">'δʹ',</span> <span class="pre">'εʹ',</span> <span class="pre">'ϛʹ',</span> <span class="pre">'ζʹ',</span> <span class="pre">'ηʹ',</span> <span class="pre">'θʹ',</span> <span class="pre">'ιʹ',</span> <span class="pre">'ιαʹ',</span> <span class="pre">'ιβʹ',</span> <span class="pre">'ιγʹ',</span> <span class="pre">'ιδʹ',...</span></span><a class="headerlink" href="#geometor.nicomachus.assemble.GREEK_NUMERALS" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py function">
@@ -353,7 +370,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../_static/documentation_options.js?v=37f418d5"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

@@ -1,8 +1,8 @@
 :order: 19
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 19: The Superparticular (Summary)
-:title: Chapter 19: Second Species of Inequality: The Superparticular — Summary
+:breadcrumb_title: Chapter XIX (Summary)
+:title: Book I, Chapter XIX — Summary
 :canonical_id: Book I, Ch. 19
 :original_id: D'Ooge pp. 215–220 · Hoche pp. 49–55
 :folio: introductio_arithmetica:0231
@@ -12,8 +12,10 @@
 
 .. _nicomachus-summary-1-19:
 
-Chapter 19: Second Species of Inequality: The Superparticular — Summary
-=======================================================================
+Book I, Chapter XIX — Summary
+=============================
+
+.. rubric:: Second Species of Inequality: The Superparticular
 
 Overview
 --------

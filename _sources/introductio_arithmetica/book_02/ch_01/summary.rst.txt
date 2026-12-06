@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
 :type: summary
-:breadcrumb_title: Ch. 1: Element as Minimum & Equality (Summary)
-:title: Chapter 1: Element as Minimum & Equality as Principle of Relative Number — Summary
+:breadcrumb_title: Chapter I (Summary)
+:title: Book II, Chapter I — Summary
 :canonical_id: Book II, Ch. 1
 :original_id: D'Ooge p. 230 · Hoche pp. 73–74
 :folio: introductio_arithmetica:0246
@@ -14,8 +14,10 @@
 .. _sec_01_figurate_gnomons_cubes-summary:
 .. _nicomachus-summary-2-1:
 
-Chapter 1: Element as Minimum & Equality as Principle of Relative Number — Summary
-==================================================================================
+Book II, Chapter I — Summary
+============================
+
+.. rubric:: Element as Minimum & Equality as Principle of Relative Number
 
 Overview
 --------

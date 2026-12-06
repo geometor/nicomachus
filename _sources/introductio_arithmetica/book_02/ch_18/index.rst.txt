@@ -1,7 +1,7 @@
 :order: 18
 :layout: book
-:breadcrumb_title: Ch. 18: Same and Other in Numbers
-:title: Chapter 18: Pythagorean Dualities of Same (Odd/Square) & Other (Even/Oblong)
+:breadcrumb_title: Chapter XVIII
+:title: Book II, Chapter XVIII
 :canonical_id: Book II, Ch. 18
 :original_id: D'Ooge pp. 257–259 · Hoche pp. 112–114
 :folio: introductio_arithmetica:0273
@@ -12,8 +12,8 @@
 
 .. _nicomachus-en-2-18:
 
-Chapter 18: Pythagorean Dualities of Same (Odd/Square) & Other (Even/Oblong)
-============================================================================
+Chapter XVIII
+=============
 
 .. picture:: /_static/figures/heteromecic-same-other.svg
    :alt: Squares as Plato's Same (Odd Gnomons) vs. Heteromecics as Other (Even Gnomons)

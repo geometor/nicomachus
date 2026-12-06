@@ -1,8 +1,8 @@
 :order: 17
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 17: Heteromecic, Circular & Spherical Numbers (Greek)
-:title: Chapter 17: Heteromecic, Promecic, Circular & Spherical Numbers — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ιζʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ιζʹ
 :canonical_id: Book II, Ch. 17
 :original_id: Hoche pp. 108–112
 :folio: hoche_1866:0126
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-17:
 
-Chapter 17: Heteromecic, Promecic, Circular & Spherical Numbers — Greek (Hoche 1866)
-====================================================================================
+Κεφάλαιον ιζʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 17 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ιζʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

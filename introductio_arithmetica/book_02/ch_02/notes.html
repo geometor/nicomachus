@@ -7,14 +7,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Book II, Ch. 2: Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Notes — Introduction to Arithmetic • GEOMETOR</title>
+  <title>Book II, Ch. 2: Book II, Chapter II — Notes — Introduction to Arithmetic • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/nicomachus/introductio_arithmetica/book_02/ch_02/notes.html" />
   <meta name="description" content="Universal inverse three-subtraction algorithm reducing any three terms in geometric proportion back to primordial Equality (1, 1, 1)." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Book II, Ch. 2: Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Notes — Introduction to Arithmetic • GEOMETOR" />
+  <meta property="og:title" content="Book II, Ch. 2: Book II, Chapter II — Notes — Introduction to Arithmetic • GEOMETOR" />
   <meta property="og:description" content="Universal inverse three-subtraction algorithm reducing any three terms in geometric proportion back to primordial Equality (1, 1, 1)." />
   <meta property="og:url" content="https://geometor.github.io/nicomachus/introductio_arithmetica/book_02/ch_02/notes.html" />
   <meta property="og:image" content="https://geometor.github.io/nicomachus/_static/social/introductio_arithmetica.png" />
@@ -23,7 +23,7 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="Nicomachus of Gerasa — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Book II, Ch. 2: Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Notes — Introduction to Arithmetic • GEOMETOR" />
+  <meta name="twitter:title" content="Book II, Ch. 2: Book II, Chapter II — Notes — Introduction to Arithmetic • GEOMETOR" />
   <meta name="twitter:description" content="Universal inverse three-subtraction algorithm reducing any three terms in geometric proportion back to primordial Equality (1, 1, 1)." />
   <meta name="twitter:image" content="https://geometor.github.io/nicomachus/_static/social/introductio_arithmetica.png" />
   <meta name="twitter:image:alt" content="Nicomachus of Gerasa — GEOMETOR" />
@@ -95,7 +95,7 @@
             <span class="book-crumb-sep" aria-hidden="true">/</span>
             <a class="book-crumb-link" href="../index.html">Book II</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
-            <a class="book-crumb-link" href="index.html">Ch. 2</a>
+            <a class="book-crumb-link" href="index.html">Chapter II (Notes)</a>
           </nav>
           <div class="book-provenance-badges">
             <span class="book-badge folio-badge">D’Ooge pp. 230–232 · Hoche pp. 74–75</span>
@@ -103,7 +103,7 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../ch_01/notes.html" title="Chapter 1: Element as Minimum &amp; Equality as Principle of Relative Number">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../ch_01/notes.html" title="Chapter I">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -121,13 +121,14 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../ch_03/notes.html" title="Chapter 3: Multiples Generating Corresponding Superparticular Ratios"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../ch_03/notes.html" title="Chapter III"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <section class="level-1" id="chapter-2-inverse-three-subtraction-reduction-to-equality-1-1-1-notes">
-        <span id="nicomachus-notes-2-2"></span><h1>Chapter 2: Inverse Three-Subtraction Reduction to Equality (1, 1, 1) — Notes<a class="headerlink" href="#chapter-2-inverse-three-subtraction-reduction-to-equality-1-1-1-notes" title="Link to this heading">¶</a></h1>
+        <section class="level-1" id="book-ii-chapter-ii-notes">
+        <span id="nicomachus-notes-2-2"></span><h1>Book II, Chapter II — Notes<a class="headerlink" href="#book-ii-chapter-ii-notes" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Inverse Three-Subtraction Reduction to Equality (1, 1, 1)</p>
         <section class="level-2" id="archival-witnesses-apparatus">
         <h2>Archival Witnesses &amp; Apparatus<a class="headerlink" href="#archival-witnesses-apparatus" title="Link to this heading">¶</a></h2>
         <ul class="simple">
@@ -142,59 +143,10 @@
         <li><p><strong>Quadratic Anthyphairesis</strong>: Applied to any coprime geometric progression <span class="math notranslate nohighlight">\((p^2, pq, q^2)\)</span> with <span class="math notranslate nohighlight">\(0 &lt; p &lt; q\)</span>, the three subtractions yield <span class="math notranslate nohighlight">\((p^2, p(q-p), (q-p)^2)\)</span>—executing Euclid’s reciprocal subtraction (<em>Elements</em> VII.1–2) on the generating roots <span class="math notranslate nohighlight">\((p, q)\)</span> until <span class="math notranslate nohighlight">\(\gcd(p, q) = 1\)</span> reaches <span class="math notranslate nohighlight">\((1, 1)\)</span> and hence <span class="math notranslate nohighlight">\((1, 1, 1)\)</span> (verified symbolically in <code class="docutils literal notranslate"><span class="pre">geometor.nicomachus.reduce_to_equality</span></code>).</p></li>
         <li><p><strong>Transition to Chapters 3–5</strong>: The concluding remark on constructing consecutive <a class="term-ref glossary-term" id="occ-term-hemiolios-1" href="../../glossary.html#term-hemiolios" data-term="hemiolios" title="Glossary of Greek &amp; Latin Arithmetical Terms: Systematic lexicon of 27 technical concepts governing discrete multitude (poson), continuous magnitude (pēlikon), the four mathemata…">sesquialter</a>, <a class="term-ref glossary-term" id="occ-term-epitritos-1" href="../../glossary.html#term-epitritos" data-term="epitritos" title="Glossary of Greek &amp; Latin Arithmetical Terms: Systematic lexicon of 27 technical concepts governing discrete multitude (poson), continuous magnitude (pēlikon), the four mathemata…">sesquitertian</a>, and <a class="term-ref glossary-term" id="occ-term-epogdoos-1" href="../../glossary.html#term-epogdoos" data-term="epogdoos" title="Glossary of Greek &amp; Latin Arithmetical Terms: Systematic lexicon of 27 technical concepts governing discrete multitude (poson), continuous magnitude (pēlikon), the four mathemata…">epogdoos</a> ratios motivates the multiple–superparticular tables of Chapters 3–4.</p></li>
         </ul>
-        </section>
-        <section class="level-2" id="archival-folio-provenance">
-        <h2>Archival Folio Provenance<a class="headerlink" href="#archival-folio-provenance" title="Link to this heading">¶</a></h2>
-        <p>Primary witnesses: Richard Hoche (ed.), <em>Nicomachi Geraseni Pythagorei Introductionis Arithmeticae Libri II</em> (Leipzig: B. G. Teubner, 1866; Internet Archive <a class="reference external" href="https://archive.org/details/introductionisar00nicouoft">introductionisar00nicouoft</a>) and Martin Luther D’Ooge (trans.), <em>Nicomachus of Gerasa: Introduction to Arithmetic</em> (New York: Macmillan / University of Michigan Studies, Vol. XVI, 1926; Internet Archive <a class="reference external" href="https://archive.org/details/NicomachusIntroToArithmetic">NicomachusIntroToArithmetic</a>).</p>
-        <table class="docutils align-default">
-        <colgroup>
-        <col style="width: 16.0%" />
-        <col style="width: 10.0%" />
-        <col style="width: 10.0%" />
-        <col style="width: 20.0%" />
-        <col style="width: 44.0%" />
-        </colgroup>
-        <thead>
-        <tr class="row-odd"><th class="head"><p>Witness</p></th>
-        <th class="head"><p>Folio</p></th>
-        <th class="head"><p>Page</p></th>
-        <th class="head"><p>Internet Archive</p></th>
-        <th class="head"><p>GitHub Witness Assets</p></th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr class="row-even"><td><p>D’Ooge 1926</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0246</span></code></p></td>
-        <td><p>230</p></td>
-        <td><p><a class="reference external" href="https://archive.org/details/NicomachusIntroToArithmetic/page/n245/mode/1up">leaf n245</a></p></td>
-        <td><p><a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0246.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0246.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0246.notes.rst">Notes (.notes.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0246.json">Manifest (.json)</a></p></td>
-        </tr>
-        <tr class="row-odd"><td><p>D’Ooge 1926</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0247</span></code></p></td>
-        <td><p>231</p></td>
-        <td><p><a class="reference external" href="https://archive.org/details/NicomachusIntroToArithmetic/page/n246/mode/1up">leaf n246</a></p></td>
-        <td><p><a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0247.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0247.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0247.notes.rst">Notes (.notes.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0247.json">Manifest (.json)</a></p></td>
-        </tr>
-        <tr class="row-even"><td><p>D’Ooge 1926</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0248</span></code></p></td>
-        <td><p>232</p></td>
-        <td><p><a class="reference external" href="https://archive.org/details/NicomachusIntroToArithmetic/page/n247/mode/1up">leaf n247</a></p></td>
-        <td><p><a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0248.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0248.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0248.notes.rst">Notes (.notes.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/introductio_arithmetica/folios/0248.json">Manifest (.json)</a></p></td>
-        </tr>
-        <tr class="row-odd"><td><p>Hoche 1866</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0092</span></code></p></td>
-        <td><p>74</p></td>
-        <td><p><a class="reference external" href="https://archive.org/details/introductionisar00nicouoft/page/n91/mode/1up">leaf n91</a></p></td>
-        <td><p><a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0092.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0092.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0092.notes.rst">Notes (.notes.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0092.json">Manifest (.json)</a></p></td>
-        </tr>
-        <tr class="row-even"><td><p>Hoche 1866</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0093</span></code></p></td>
-        <td><p>75</p></td>
-        <td><p><a class="reference external" href="https://archive.org/details/introductionisar00nicouoft/page/n92/mode/1up">leaf n92</a></p></td>
-        <td><p><a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0093.png">Scan (.png)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0093.rst">Transcription (.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0093.notes.rst">Notes (.notes.rst)</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/blob/main/resources/hoche_1866/folios/0093.json">Manifest (.json)</a></p></td>
-        </tr>
-        </tbody>
-        </table>
+        <div class="provenance-colophon docutils container">
+        <p><strong>Archival Provenance (D’Ooge 1926):</strong> Folios <code class="docutils literal notranslate"><span class="pre">0246</span></code>–<code class="docutils literal notranslate"><span class="pre">0248</span></code> (pp. 230–232) · <a class="reference external" href="https://github.com/geometor/nicomachus/tree/main/resources/introductio_arithmetica/folios">D’Ooge 1926 witness on GitHub</a> · <a class="reference external" href="https://github.com/geometor/nicomachus/tree/main/docsrc/introductio_arithmetica/book_02/ch_02">Edit this unit</a> · <a class="reference external" href="https://archive.org/details/NicomachusIntroToArithmetic/page/n245/mode/1up">Internet Archive (D’Ooge 1926)</a>.</p>
+        <p><strong>Archival Provenance (Hoche 1866):</strong> Folios <code class="docutils literal notranslate"><span class="pre">0092</span></code>–<code class="docutils literal notranslate"><span class="pre">0093</span></code> (pp. 74–75) · <a class="reference external" href="https://github.com/geometor/nicomachus/tree/main/resources/hoche_1866/folios">Hoche 1866 witness on GitHub</a> · <a class="reference external" href="https://archive.org/details/introductionisar00nicouoft/page/n91/mode/1up">Internet Archive (Hoche 1866)</a>.</p>
+        </div>
         </section>
         </section>
 
@@ -203,7 +155,7 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../ch_01/notes.html" title="Chapter 1: Element as Minimum &amp; Equality as Principle of Relative Number">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../ch_01/notes.html" title="Chapter I">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -213,7 +165,7 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../ch_03/notes.html" title="Chapter 3: Multiples Generating Corresponding Superparticular Ratios"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../ch_03/notes.html" title="Chapter III"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
             <span class="book-footer-folios-label">Folios</span>
@@ -304,7 +256,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../_static/documentation_options.js?v=37f418d5"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

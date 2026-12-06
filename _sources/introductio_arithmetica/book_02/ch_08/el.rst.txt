@@ -1,8 +1,8 @@
 :order: 8
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 8: Triangular Numbers (Greek)
-:title: Chapter 8: Triangular Numbers and Natural-Number Gnomons — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον ηʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον ηʹ
 :canonical_id: Book II, Ch. 8
 :original_id: Hoche pp. 87–89
 :folio: hoche_1866:0105
@@ -13,10 +13,10 @@
 
 .. _nicomachus-el-2-8:
 
-Chapter 8: Triangular Numbers and Natural-Number Gnomons — Greek (Hoche 1866)
-=============================================================================
+Κεφάλαιον ηʹ
+============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 8 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον ηʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 

@@ -1,7 +1,7 @@
 :order: 19
 :layout: book
-:breadcrumb_title: Ch. 19: Squares & Oblongs Interwoven
-:title: Chapter 19: Alternating Weave & Harmonic Identities of Squares and Oblongs
+:breadcrumb_title: Chapter XIX
+:title: Book II, Chapter XIX
 :canonical_id: Book II, Ch. 19
 :original_id: D'Ooge pp. 259–261 · Hoche pp. 114–117
 :folio: introductio_arithmetica:0275
@@ -11,8 +11,8 @@
 
 .. _nicomachus-en-2-19:
 
-Chapter 19: Alternating Weave & Harmonic Identities of Squares and Oblongs
-==========================================================================
+Chapter XIX
+===========
 
 **1.** That we may also be vividly persuaded of what has been stated—that existing things were framed out of warring and contrary elements and rightly received harmony (for harmony always arises from opposites, being a union of diverse elements and a concord of disagreeing minds)—let us set out in two parallel horizontal rows no longer the even numbers from 2 and the odd numbers from 1 by themselves, as just now, but the figures formed by summing those very numbers: squares from the odd numbers, and heteromecics from the even. As we study their display, we shall marvel at their mutual friendliness and joint cooperation in bringing forth and completing all other things, so that we may justly conclude that in the nature of the whole cosmos as well, something of this sort is brought to pass by cosmic providence.
 

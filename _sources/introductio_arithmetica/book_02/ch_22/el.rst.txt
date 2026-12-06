@@ -1,8 +1,8 @@
 :order: 22
 :layout: book
 :language: el
-:breadcrumb_title: Ch. 22: The Ten Means & Priority (Greek)
-:title: Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean — Greek (Hoche 1866)
+:breadcrumb_title: Κεφάλαιον κβʹ
+:title: Βιβλίον Βʹ, Κεφάλαιον κβʹ
 :canonical_id: Book II, Ch. 22
 :original_id: Hoche pp. 122–123
 :folio: hoche_1866:0140
@@ -12,10 +12,10 @@
 
 .. _nicomachus-el-2-22:
 
-Chapter 22: The Ten Proportions & Natural Priority of the Arithmetic Mean — Greek (Hoche 1866)
-==============================================================================================
+Κεφάλαιον κβʹ
+=============
 
-.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Book II, Ch. 22 (ed. R. Hoche, Teubner, 1866)
+.. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον κβʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
 .. rst-class:: greek-source
 
