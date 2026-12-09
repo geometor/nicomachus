@@ -28,6 +28,14 @@ and no fractional part shares the same name in both—the third that lies in 9 i
 **3.** The working of the sieve is this: setting out in order all the odd numbers from :g:`3 <sieve-perfect-numbers:P3>` in as long a row as possible, I start from the first term and examine which ones it is able to measure, and I find that it can :g:`measure those that skip two intervening places <sieve-perfect-numbers:SIEVE3>` as far as we care to go—not measuring at random or carelessly, but measuring the very first reached (passing over two terms) according to the quantity of the first number in the row, namely itself, three times;
 the one skipping two places beyond that according to the second term in order, five times; the one again skipping two places further according to the third, seven times; the one lying still two places beyond according to the fourth, nine times; and so onward without end.
 
+.. picture:: 0048.g1.svg
+   :alt: Calibrated vector diagram for Sieve of Eratosthenes linear arrays (0048.g1)
+   :caption: Sieve of Eratosthenes linear arrays (Codex G).
+
+.. picture:: 0049.g1.svg
+   :alt: Calibrated vector diagram for Sieve of Eratosthenes (0049.g1)
+   :caption: Sieve of Eratosthenes (τὸ Ἐρατοσθένειον κόσκινον).
+
 **4.** Next, turning afresh to the second term, :g:`5 <sieve-perfect-numbers:P5>`, I inspect which numbers it can measure, and I find :g:`all those skipping four intervening places <sieve-perfect-numbers:SIEVE5>`: the first according to the quantity of the first in the row, three times;
 the second according to the second, five times; the third according to the third, seven times; and so on forever.
 
