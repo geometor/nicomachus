@@ -20,7 +20,6 @@
 :card_image: _static/figures/cube-most-perfect-proportion.svg
 :book_theme: classical-serif
 :hero: /_static/figures/quadrivium-tetrad.svg
-:media_style: vector
 
 .. _introductio-arithmetica:
 .. _introductio-arithmetica-index:
@@ -53,7 +52,6 @@ Scholarly Apparatus
 -------------------
 
 .. toctree::
-   :hidden:
    :maxdepth: 1
    :caption: Scholarly Apparatus
 

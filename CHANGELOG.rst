@@ -2,6 +2,12 @@
 changelog
 =========
 
+
+0.2.2 (2026-12-08)
+------------------
+
+- **fixed**: Added ``0048.g1.svg`` and ``0049.g1.svg`` to ``introductio_arithmetica/folios/0220.rst`` and updated ``assemble.py`` so ``thematic_block`` items emit on the Greek ``el.rst`` track; verified zero-diff ``publish assemble --check`` and clean HTML.
+
 0.2.1 (2026-12-06)
 ------------------
 

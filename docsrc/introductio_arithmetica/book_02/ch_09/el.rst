@@ -18,6 +18,10 @@
 
 .. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον Βʹ, Κεφάλαιον θʹ (ἔκδ. R. Hoche, Teubner, 1866)
 
+.. picture:: /_static/figures/polygonal-alpha-gnomons.svg
+   :alt: Polygonal Numbers Built by Alpha-Pebble Gnomons and Decomposed into Triangles
+   :caption: Book II, Chs. 8–10: Alpha-pebble (α) layouts of Triangular (d=1), Square (d=2), and Pentagonal (d=3) numbers built by successive arithmetic gnomons.
+
 .. rst-class:: greek-source
 
 θ. Τετράγωνος δέ ἐστιν ἀριθμὸς ὁ συνεχὴς τούτῳ καὶ μηκέτι τρεῖς, ὡς ὁ πρόσθεν, ἀλλὰ τέσσαρας ἐν τῇ καταγραφῇ γωνίας ἀποδιδούς, ἐν ἰσοπλεύρῳ μέντοι καὶ αὐτὸς σχηματισμῷ, οἷον α, δ, θ, ιϚ, κε, λϚ, μθ, ξδ, πα, ρ· τούτων γὰρ αἱ καταγραφαὶ ἰσόπλευροι τετραγωνισμοὶ οὕτω πως γίνονται·

@@ -745,6 +745,8 @@ def assemble_edition(
         el_parts.append(
             f".. rubric:: *Ἀριθμητικὴ Εἰσαγωγή*, Βιβλίον {b_el}, {el_heading} (ἔκδ. R. Hoche, Teubner, 1866)"
         )
+        if thematic_block:
+            el_parts.append(thematic_block)
         el_parts.append(".. rst-class:: greek-source")
         el_parts.append(el_body)
         rendered_el = "\n\n".join(p for p in el_parts if p).rstrip() + "\n"
