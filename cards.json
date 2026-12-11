@@ -5025,7 +5025,8 @@
       "description": "Complete structural concordance mapping all 20 canonical chapter groups across Books I–II of Nicomachus of Gerasa’s Introductio Arithmetica to Richard Hoche’s Teubner Greek pagination (hoche:1866), Martin Luther D’Ooge’s English…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
-      "image_alt": "Concordance — Master Chapter, Boethius & Canon Concordance",
+      "image": "https://geometor.github.io/nicomachus/_static/figures/cube-most-perfect-proportion.svg",
+      "image_alt": "Introduction to Arithmetic",
       "labels": [
         "concordance"
       ]
@@ -5040,7 +5041,8 @@
       "description": "Systematic lexicon of 27 technical concepts governing discrete multitude (poson), continuous magnitude (pēlikon), the four mathemata (quadrivium), ratio species, figurate gnomons, Same and Other, and the Ten Means.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/nicomachus/_static/medallion.svg",
-      "image_alt": "Glossary of Greek & Latin Arithmetical Terms",
+      "image": "https://geometor.github.io/nicomachus/_static/figures/cube-most-perfect-proportion.svg",
+      "image_alt": "Introduction to Arithmetic",
       "labels": [
         "glossary",
         "term-philosophia",
